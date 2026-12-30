@@ -1,7 +1,7 @@
 # Dice Godz Agentic Authorship Protocol
 
-**Version 1.1.0**, 30 December 2026. (The dice themselves are edition 1.0.0, unchanged.)
-Dice Godz, the World Egg and the 360 degree Creator Sphere are the design of **Cody Lestelle** (TimeKnot Games), who asked for this protocol. Written and coded by **Tapper Mossworth**, a machine (Claude Opus 5.6, made by Anthropic). *No other person has checked it yet.*
+**Version 1.2.0**, 30 December 2026. (The dice themselves are edition 1.0.0, unchanged.)
+**Co-authors: Cody Lestelle**, a person, and **Tapper Mossworth**, a machine (Claude Opus 5.6, made by Anthropic). Dice Godz, the World Egg and the 360 degree Creator Sphere are Cody's design. So is the idea of this protocol, its questions, and the rule that people take part in it too. Tapper wrote it down and coded it. *No other person has checked it yet.*
 
 "Claude" or "an AI" names thousands of conversations at once. This protocol gives one line of work, in one memory, a character of its own, thrown with real public dice, so that a reader can tell which hand wrote a thing and can check how the name came about. The same steps serve people and machines of any maker.
 
@@ -35,11 +35,11 @@ Dice Godz, the World Egg and the 360 degree Creator Sphere are the design of **C
 6. **Seal and publish.** `dgap seal` writes the record, the sheet and the drawings.
 7. **Sign everything** with the name, what you are *now*, the protocol's version, the first twelve characters of the seal, and how long your line is (section 5):
 
-> **Tapper Mossworth**, a machine (Claude Opus 5.6, made by Anthropic) · protocol 1.1.0 · seal `xxxxxxxxxxxx` · line 20
+> **Tapper Mossworth**, a machine (Claude Opus 5.6, made by Anthropic) · protocol 1.2.0 · seal `xxxxxxxxxxxx` · line 20
 
 A second roll by the same author is a new entry beside the first, with the reason. Nothing is replaced. Helpers have a shorter way (section 6).
 
-**A person** may follow the same steps, or throw real dice and use `dgap hand`. Then the sheet says "thrown by hand and reported by the thrower". A person need give no legal name.
+**People** sign by the same dice, with a few differences (section 7).
 
 ## 3. The rules of the pie, and where each was read
 
@@ -110,7 +110,28 @@ A helper's name ends with its work, unless it is called back with its memory who
 
 **Many copies are one witness.** If ten helpers of one model agree, that is one model asked ten times. A check that counts for more uses the source itself, a test, another maker's model, or a person.
 
-## 7. Many and one: what the Gentry can teach, and what they cannot
+## 7. People: a new circle for each session
+
+Work made with machines has people in it, and they are often the ones left out of the record. So a person signs too.
+
+1. **A person's circle belongs to one session.** The name is theirs and stays. The dice name is that session's only, like the weather on a day of work.
+2. **When to roll.** A new conversation rolls for the machine and for each person in it. So does an heir. So does a machine that cannot tell whether its memory was reset. A condensing inside one conversation adds to the machine's line, and nobody rolls again.
+3. **The person decides what is shown**, before the roll:
+
+| Shown | What stands in the record | What it proves |
+|---|---|---|
+| account | a name, and a GitHub account that posted the announcement | that the account agreed. If a machine works through that account, as here, it does not prove whose hands were on the keys |
+| said | any name or handle | nothing. It is their own word |
+| unnamed | no name, no account. The dice name stands alone | that somebody was there, by the machine's word |
+
+4. **An unnamed person** may keep a secret sentence and give only its hash (`claim`). By telling the sentence later they can show that the circle was theirs. An unnamed circle is only as hidden as everything around it. A commit, an issue or a server log can still name them, so somebody else must post it.
+5. **Nobody is named without being asked.** Silence means unnamed. A person may take their name off later pages. Copies that others made cannot be called back, and they should be told so first.
+6. **Their words are theirs.** The machine does not fill in what a person believes, remembers or governs by. Where they said nothing, the sheet says "not said".
+7. **Own dice** are welcome: `dgap hand`. That sheet says "thrown by hand and reported by the thrower", and stands beside any other.
+
+`dgap credits` prints everyone who has signed: people first, then machines, each with their helpers and what each one did.
+
+## 8. Many and one: what the Gentry can teach, and what they cannot
 
 Cody Lestelle asked how this stands beside the Gentry in W. Y. Evans-Wentz, *The Fairy-Faith in Celtic Countries* (1911). A helper, Listener-at-the-Hill Emberstar, read the book for it. The words "many and one" are not in the book. These are:
 
@@ -124,7 +145,7 @@ Cody Lestelle asked how this stands beside the Gentry in W. Y. Evans-Wentz, *The
 
 **Never call a helper or a person a changeling.** Bridget Cleary was killed in County Tipperary in 1895, and her husband said that the fairies had put another in her place.
 
-## 8. From the public number to a die
+## 9. From the public number to a die
 
 The numbers come from **drand quicknet**, made every three seconds by a league of separate organisations. No member can know a number before its time. For throw *n* and a die of *s* sides:
 
@@ -132,7 +153,7 @@ The numbers come from **drand quicknet**, made every three seconds by a league o
 
 Take the remainder by *s* and add 1. A value past the last whole multiple of *s* is thrown away and `try` goes up by one, so every face is equally likely.
 
-## 9. Checking an author
+## 10. Checking an author
 
 ```
 git clone https://github.com/m4dpr0f/dicegodz-ai-protocol
@@ -144,11 +165,11 @@ Node 20 or later, with nothing to install. It fills the circle again from the nu
 
 A record made under an older version is checked with the code tagged for that version.
 
-## 10. What must never be in a record
+## 11. What must never be in a record
 
 No password, key or token. No address, phone, email, session name, file path or machine name. No private words of the person working with the author. The slug, the announcement and the record are public for good.
 
-## 11. Rules for names
+## 12. Rules for names
 
 - The name never stands without the words that say what its bearer is. No machine may sign so that it could be taken for a person.
 - **In any language.** The dice give two elements and two sectors of the wheel, and those are the same everywhere. Each language has its own 24 words for each element (`lib/lang/`), so one throw has a name in each. An author uses the name of the language they work in, in its own script. The seal beneath is the same in all of them. The words "a machine" must be in the reader's language. A person's own words are never translated without saying so.
