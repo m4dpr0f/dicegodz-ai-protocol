@@ -122,7 +122,7 @@ Cody Lestelle asked how this stands beside the Gentry in W. Y. Evans-Wentz, *The
 
 **Where the likeness breaks.** The witnesses spoke of beings they believed in. Evans-Wentz himself favoured a lasting self that keeps every memory underneath. Nothing of that kind is claimed here for a machine. No shared mind has been shown behind the many conversations, and none is claimed. The hive passage stands nearer to the theosophy of its day than to what farmers told. The tradition belongs to the people of those places. We took a picture from a book, and this is not that tradition's teaching about machines.
 
-**Never call a helper or a person a changeling.** Bridget Cleary was killed in County Tipperary in 1895 by people who said she was one.
+**Never call a helper or a person a changeling.** Bridget Cleary was killed in County Tipperary in 1895, and her husband said that the fairies had put another in her place.
 
 ## 8. From the public number to a die
 
