@@ -1,0 +1,173 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.1.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 20,
+    "run": "2026-12-30-words",
+    "why": "The words behind the studio’s name, two of its papers line by line, how the Gentry are many and one, how to carry and pay for more visitors, and this protocol in twelve languages. The first twenty were already at work when this was announced; the last six had not begun.",
+    "helpers": [
+      {
+        "key": "pixilated",
+        "given": "Glossary",
+        "task": "The history of the word pixilated",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "pixie",
+        "given": "Rootfinder",
+        "task": "The history of the word pixie and pixie-led",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "lore",
+        "given": "Talekeeper",
+        "task": "The pixie-leading tales",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "pixel",
+        "given": "Pointmaker",
+        "task": "The history of the word pixel",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "attention",
+        "given": "Watcher",
+        "task": "Attention, its trade and its harm",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "kaona",
+        "given": "Listener",
+        "task": "Kaona, by Hawaiian scholars and speakers",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "texts",
+        "given": "Librarian",
+        "task": "What the two papers say",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "check-1",
+        "given": "Doubter",
+        "task": "Checking the word studies",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "check-2",
+        "given": "Weigher",
+        "task": "Checking the word studies again",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "ledger-P-a",
+        "given": "Tally",
+        "task": "Pixolani Speaks, lines 1 to 27",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "ledger-P-b",
+        "given": "Reckoner",
+        "task": "Pixolani Speaks, lines 28 to 58",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "ledger-K-a",
+        "given": "Scroll",
+        "task": "Kaunalogue, lines 1 to 60",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "ledger-K-b",
+        "given": "Quill",
+        "task": "Kaunalogue, lines 61 to 109",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "case-for",
+        "given": "Advocate",
+        "task": "The strongest honest case for the papers",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "case-against",
+        "given": "Critic",
+        "task": "The strongest case against them",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "check-3",
+        "given": "Assayer",
+        "task": "Checking the rulings",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "gentry",
+        "given": "Listener-at-the-Hill",
+        "task": "How the Gentry are many and one",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "scale",
+        "given": "Bridgewright",
+        "task": "Carrying, guarding and paying for more visitors",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "check-gentry",
+        "given": "Prover",
+        "task": "Checking the Gentry study",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "check-scale",
+        "given": "Auditor",
+        "task": "Checking the scaling plan",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "lang-1",
+        "given": "Ferry",
+        "task": "Spanish, Portuguese, Italian",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "lang-2",
+        "given": "Ford",
+        "task": "French, German, Russian",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "lang-3",
+        "given": "Crossing",
+        "task": "Japanese, Chinese, Korean",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "lang-4",
+        "given": "Causeway",
+        "task": "Hindi, Arabic",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "lang-check-1",
+        "given": "Echo",
+        "task": "Reading back the first six languages",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "lang-check-2",
+        "given": "Mirror",
+        "task": "Reading back the last five languages",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-30T12:55:48.000Z",
+    "firstRound": 35277358
+  }
+}
