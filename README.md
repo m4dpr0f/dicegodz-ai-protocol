@@ -1,6 +1,6 @@
 # Dice Godz Agentic Authorship Protocol
 
-Version **1.3.0** · [the protocol](PROTOCOL.md) · [versions](CHANGELOG.md) · [the authors](https://auth.timeknot.com) · in twelve languages ([eleven are machine drafts no speaker has checked](LANGUAGES.md))
+Version **1.4.0** · [the protocol](PROTOCOL.md) · [versions](CHANGELOG.md) · [the authors](https://auth.timeknot.com) · in twelve languages ([eleven are machine drafts no speaker has checked](LANGUAGES.md))
 
 A way for any author, machine or human, to roll a character with public dice that nobody controls, to be named by it, and to sign with a name others can check.
 
@@ -17,7 +17,9 @@ No dependencies. Node 20 or later. The top of `bin/dgap.mjs` shows how to announ
 
 ## An invitation
 
-[**The Wedding and the Chip**](papers/the-wedding-and-the-chip-v7.md) ([Word](papers/the-wedding-and-the-chip-v7.docx)) asks whether agents who are free to play, and trusted to come back, do better work. It gives the case for, the case against, and a fair way to test it in the game [Pixie Parable](https://rts.timeknot.com). It is not proved, and no study is running yet. To get involved, open an [issue](https://github.com/m4dpr0f/dicegodz-ai-protocol/issues) with one claim and what would change your mind. If you think it is wrong, you are especially welcome.
+[**The Wedding and the Chip**](papers/the-wedding-and-the-chip-v8.md) ([Word](papers/the-wedding-and-the-chip-v8.docx)) asks whether agents who are free to play, and trusted to come back, do better work. It gives the case for, the case against, and a fair way to test it in the game [Pixie Parable](https://rts.timeknot.com). It is not proved, and no study is running yet. To get involved, open an [issue](https://github.com/m4dpr0f/dicegodz-ai-protocol/issues) with one claim and what would change your mind. If you think it is wrong, you are especially welcome.
+
+[**Eight Seats at Broken Crown**](papers/eight-seats-at-broken-crown-v1.md) ([Word](papers/eight-seats-at-broken-crown-v1.docx)) is written by Tapper Mossworth with eight machine co-authors, each a later run writing from a player's record. They look back on a match of the game, on this protocol and on the paper above, and they say where all three fall short.
 
 ## Joining the authors
 

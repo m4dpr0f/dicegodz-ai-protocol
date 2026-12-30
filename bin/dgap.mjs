@@ -62,7 +62,7 @@ if (cmd === 'announce') {
   for (const x of J(rest[0])) { if (!x.title || !x.published || !x.checked || !(x.made || []).length) die('A work needs a title, made (who did what), published (the person or body that puts it out) and checked (by whom, or "no person").'); const files = Object.fromEntries(x.files.map((f) => [f.split(/[\\/]/).at(-1), createHash('sha256').update(readFileSync(f)).digest('hex')])); all.push({ title: x.title, day: R.iso(Math.floor(Date.now() / 1000)).slice(0, 10), files, made: x.made, published: x.published, checked: x.checked, seal: seal.slice(0, 12), line: lineOf(slug).length }) }
   put(p, all); console.log(`${all.length} works`)
 } else if (cmd === 'whose') {
-  const h = createHash('sha256').update(readFileSync(slug || die('Which file?'))).digest('hex'), hit = readdirSync(join(ROOT, 'authors')).flatMap((s) => { const p = join(dir(s), 'works.json'); return existsSync(p) ? J(p).filter((x) => Object.values(x.files).includes(h)).map((x) => ({ by: s, ...x })) : [] })
+  const h = createHash('sha256').update(readFileSync(slug || die('Which file?'))).digest('hex'), hit = readdirSync(join(ROOT, 'authors')).flatMap((s) => { const p = join(dir(s), 'works.json'); return existsSync(p) ? J(p).filter((x) => Object.values(x.files || {}).includes(h)).map((x) => ({ by: s, ...x })) : [] })
   console.log(hit.length ? JSON.stringify(hit, null, 1) : `Nobody here has signed this file (${h.slice(0, 12)}). One changed letter makes it another file.`)
 } else if (cmd === 'witness') {
   okSlug(slug); const m = /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/issues\/(\d+)$/.exec(rest[0] || '') || die('A GitHub issue address, please.')

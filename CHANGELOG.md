@@ -2,6 +2,10 @@
 
 Numbers follow this rule: the first changes when old records would be read differently, the second when something is added, the third when words or drawings are mended.
 
+## 1.4.0, 30 December 2026
+
+**From the record** (section 6): a later run that carries on a helper's name says so beside the name, every time, and the host lists the runs. Eight later runs asked for this in the paper *Eight Seats at Broken Crown*, and each said that our own invitation had bent the rule. `whose` no longer stops with an error when an author's list holds recent work without files; the later run writing for Canticle Jasperbramble found that. A correction to 1.3.0: the portraits took two later runs each, and three of the painters (for Kestrel, Eddy and Folio) had no first sketch to work from. The dice are unchanged.
+
 ## 1.3.0, 30 December 2026
 
 **Portraits**: a signer may have a face beside the pie, drawn in code with the small pixel kit in `art/`, so anyone can draw it again and get the same picture. It is kept out of the seal: a portrait is a drawing, not evidence. A signer may also list recent work (`works.json`). The third company, the eight of Broken Crown, is the first with portraits; each was painted by a fresh run carrying the performer's name, dice and first sketch. The dice are unchanged.
