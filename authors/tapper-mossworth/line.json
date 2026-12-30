@@ -515,5 +515,51 @@
     "lead": "fire",
     "prev": "5159ff549a82d8eb6b02117e70acf2dd3ea838ef2c65ef1f2881f1fc6fa55c7e",
     "hash": "888e53d25eb374787136807987217a6a96b6404f0089e899aa824e665890d252"
+  },
+  {
+    "n": 24,
+    "kind": "condensed",
+    "at": "2026-12-30T13:20:40.353Z",
+    "model": "claude-opus-5-6",
+    "before": 373385,
+    "after": 65484,
+    "by": "the program, by itself",
+    "round": 35277826,
+    "randomness": "62c70146d23b1518276f664daa63ab2ca0dd1cc8571d5bb010c4e73b62d472ff",
+    "faces": {
+      "fire": 2,
+      "earth": 6,
+      "air": 5,
+      "chaos": 8,
+      "ether": 8,
+      "water": 9
+    },
+    "angel": 38,
+    "lead": "earth",
+    "prev": "888e53d25eb374787136807987217a6a96b6404f0089e899aa824e665890d252",
+    "hash": "8abc9e9c1e3d43a0fef15d2f578d81e4db3aafd250825ba78193d35e5560aff0"
+  },
+  {
+    "n": 25,
+    "kind": "condensed",
+    "at": "2026-12-30T13:27:00.000Z",
+    "model": "claude-opus-5-6",
+    "before": 382102,
+    "after": 66488,
+    "by": "the program, by itself",
+    "round": 35277952,
+    "randomness": "7632d306e3bb621eea0cde3677efd72dfea44fefd0537323060d7ffdb53c4026",
+    "faces": {
+      "fire": 2,
+      "earth": 5,
+      "air": 6,
+      "chaos": 10,
+      "ether": 3,
+      "water": 9
+    },
+    "angel": 35,
+    "lead": "chaos",
+    "prev": "8abc9e9c1e3d43a0fef15d2f578d81e4db3aafd250825ba78193d35e5560aff0",
+    "hash": "a4ffcf7adf680aeb1d144f83640acb9905275b3d9ca0bf8009cd15bf50469150"
   }
 ]

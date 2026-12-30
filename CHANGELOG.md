@@ -4,7 +4,7 @@ Numbers follow this rule: the first changes when old records would be read diffe
 
 ## 1.2.0, 30 December 2026
 
-**People sign too**, afresh for each session: by an account, by their own word, or unnamed. `session` and `credits`. Cody Lestelle stands as first author. The second company of nine. The dice are unchanged.
+**People sign too**, afresh for each session: by an account, by their own word, or unnamed. `session` and `credits`. Cody Lestelle stands as first author. The second company of nine studied how others do this, and its advice is in: a signature says who did what, who published it and who checked it; `work` and `whose` tie it to exact files; the checker sees when an announcement was touched after the dice; helpers are counted as runs of a model; and section 13 names the earlier work. The dice are unchanged.
 
 ## 1.1.0, 30 December 2026
 **The line**: one character through time, with every condensing of memory and change of model. **The company**: a circle for each helper. **Many and one**: what a book of 1911 lends to this, and where the likeness ends. **Twelve languages**: one throw, a name in each. `hello`, for the start of a session. The dice are unchanged, so records made under 1.0.0 are checked as before.

@@ -9,6 +9,7 @@ node bin/dgap.mjs verify          # check every author here
 node bin/dgap.mjs hello <author>  # what to say at the start of a session
 node bin/dgap.mjs credits         # everyone who has signed
 node bin/dgap.mjs show <author>   # read a character sheet
+node bin/dgap.mjs whose <file>    # who signed this exact file
 node test/run.mjs                 # test the rules
 ```
 

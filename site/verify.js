@@ -1,5 +1,6 @@
 import * as R from '/lib/record.js'
 import { checkLine } from '/lib/line.js'
+import { kept } from '/lib/witness.js'
 import { LANGS, fill } from '/lib/names.js'
 const lang = LANGS.includes(document.documentElement.lang) ? document.documentElement.lang : 'en', L = (await import(`/lib/lang/${lang}.js`)).default, S = L.S
 const said = (w) => { const k = Object.keys(L.checks).find((x) => w.startsWith(x)); return k ? L.checks[k] + w.slice(k.length) : w }
@@ -10,6 +11,7 @@ async function check(load, more) {
   out.replaceChildren(line('p', S.checking))
   try { const r = await load(), v = await R.verify(r, { beacon: get, issue: get })
     if (r.announcement) { const t = (await Promise.all(RULES.map(async (f) => (await fetch('/lib/' + f)).text()))).join('\n'), h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map((x) => x.toString(16).padStart(2, '0')).join(''); v.push({ what: 'The rules are the ones announced', ok: h === r.announcement.rules, note: h.slice(0, 12) }) }
+    if (r.announcement && r.witness) { const o = await get(r.witness.api).catch(() => null); if (o) v.push(...kept(o, r.announcement.firstRound)) }
     if (more) { const s = r.identity.slug, l = await get(`/${s}/line.json`).catch(() => []); if (l.length) { const b = checkLine(l, r.announcementHash || r.seal); v.push({ what: S.line, ok: !b.length, note: b.join('; ') || String(l.length) }) } }
     const ul = document.createElement('ul'); ul.className = 'checks'; for (const x of v) ul.append(line('li', `${x.ok === null ? S.cannot : x.ok ? S.yes : S.noWord}: ${said(x.what)}.${x.note ? ' (' + x.note + ')' : ''}`, x.ok === null ? 'dunno' : x.ok ? 'yes' : 'no'))
     const bad = v.filter((x) => x.ok === false).length; out.replaceChildren(line('h2', String((r.identity && r.identity.name) || 'A record')), ul, line('p', bad ? fill(S.failed, { n: bad }) : S.noneFailed, bad ? 'no' : 'yes'))

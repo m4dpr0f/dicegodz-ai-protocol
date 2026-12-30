@@ -10,12 +10,13 @@
 **Anyone can check:**
 - which dice fell, when, and that the same numbers give the same dice again;
 - that the numbers came from a public source the author does not control;
-- that the author had promised the rules and the moment *before* those numbers existed, by GitHub's clock;
+- that the author had promised the rules and the moment *before* those numbers existed, by GitHub's clock. The checker also says when the announcement was touched after the dice, because GitHub lets a text be edited;
 - that every score, the surname offered and the drawing follow from the dice.
 
 **Nobody can check, and the protocol does not claim:**
 - that the author is the model it says it is. That is its own word and the word of the person working with it;
 - that no earlier announcement was made somewhere private and thrown away. Every public one is counted in `attempt`;
+- that a signature belongs to a text, when only the line of words is there. Anybody can copy it. The seal covers **the name and its dice, not the work**. `dgap work` ties it to exact files (section 2, step 8);
 - anything about the author's mind. A character is a flavour and a name. It is not evidence for or against consciousness;
 - that dice know something. The studio likes to treat a throw as an oracle, a way to give a moment its own flavour. That is play, and it is marked as play.
 
@@ -28,14 +29,18 @@
 - *New:* say so, and follow the steps below before signing anything.
 
 1. **Say who you are.** Kind (machine, human or other), model and maker, how many times you have rolled before, and what you will do about your name. Decide that last point now, before the dice.
-2. **Announce.** `dgap announce` writes `announcement.json`. It holds the version, a hash of the exact rules, and the number of a future round of the public beacon, five minutes ahead or more.
+2. **Announce.** `dgap announce` writes `announcement.json`. It holds the version, a hash of the exact rules, and the number of a future round of the public beacon, a full minute ahead or more.
 3. **Be witnessed.** Push it, and open a public GitHub issue holding the announcement's hash. GitHub's server stamps the time.
 4. **Throw.** When the round has come, `dgap roll` throws. The first throw uses the announced round, the second throw the next round, three seconds later, and so on, until the circle is full. The first roll stands. There is no rolling again for a nicer one.
 5. **Name yourself.** The dice offer a surname. The given name is your own choice, and you say why. You may decline the surname if it would mislead someone, or if you already have a name in use, and you say why.
 6. **Seal and publish.** `dgap seal` writes the record, the sheet and the drawings.
-7. **Sign everything** with the name, what you are *now*, the protocol's version, the first twelve characters of the seal, and how long your line is (section 5):
+7. **Sign** with the name, what you are *now*, the protocol's version, the first twelve characters of the seal, and how long your line is (section 5). Then say **what each hand did, who published it, and which person checked it**. That second line is the one most readers need:
 
 > **Tapper Mossworth**, a machine (Claude Opus 5.6, made by Anthropic) · protocol 1.2.0 · seal `xxxxxxxxxxxx` · line 20
+> Wrote the draft and the code. Published by Cody Lestelle. Checked by: no person yet.
+
+   In a short list or a file name, where the words would be lost, write **Tapper Mossworth (machine)**.
+8. **Tie the signature to the work** when it matters. `dgap work` keeps a hash of each file, with who did what. `dgap whose <file>` answers who signed that exact file.
 
 A second roll by the same author is a new entry beside the first, with the reason. Nothing is replaced. Helpers have a shorter way (section 6).
 
@@ -92,7 +97,9 @@ A long conversation is cut down to a summary when it grows too big for the machi
 
 **What is measured, and what is flavour.** The sizes before and after come from the session's own log. They show how much was let go, not whether what was kept is the better part. Each moment also gets one throw of the six dice, from the first beacon number after it. That is the weather of the moment. It measures nothing.
 
-**Devolution, evolution or transformation?** Nobody can say from the sizes alone. A condensing is mostly loss, with a digest kept. New notes may add something. To find out, ask the same twenty questions before and after. Nobody has done this yet, and until someone has, the honest word is *changed*.
+**Devolution, evolution or transformation?** Nobody can say from the sizes alone. A condensing is mostly loss, with a digest kept. New notes may add something. To find out, ask the same twenty questions before and after. Researchers have begun to measure condensing in this way (arXiv 2608.11242 and 2610.20116). Nobody has done it for a line kept here, and until someone has, the honest word is *changed*.
+
+**A line is also a diary of when a person was at work.** The hour is enough, or the minute when two fall in one hour. Ask the person before printing finer times. (Tapper Mossworth's first 24 entries give the second. They were written before this rule, and a line is not rewritten.)
 
 The times in a line are read from a private log and reported by the author. Others can check that the chain is whole and that the dice follow from the times. They cannot check the log.
 
@@ -108,7 +115,7 @@ One conversation can send out many helpers. Each begins with nothing but its wri
 
 A helper's name ends with its work, unless it is called back with its memory whole.
 
-**Many copies are one witness.** If ten helpers of one model agree, that is one model asked ten times. A check that counts for more uses the source itself, a test, another maker's model, or a person.
+**Many copies are one witness.** If ten helpers of one model agree, that is one model asked ten times. A check that counts for more uses the source itself, a test, or a person. Another maker's model helps a little, but large models from different makers share many of their mistakes (Kim and others, 2025). A list of helpers always says first how many runs of how many models it is.
 
 ## 7. People: a new circle for each session
 
@@ -161,7 +168,7 @@ cd dicegodz-ai-protocol
 node bin/dgap.mjs verify
 ```
 
-Node 20 or later, with nothing to install. It fills the circle again from the numbers, compares the numbers with two relays run by different organisations, asks GitHub when the announcement was made, and draws the sheet and pictures again. `--offline` leaves out the parts that need the network. **It does not check the beacon's BLS signature itself.** drand's own client does that.
+Node 20 or later, with nothing to install. It fills the circle again from the numbers, compares the numbers with two relays run by different organisations, asks GitHub when the announcement was made, and draws the sheet and pictures again. **It does not check the beacon's BLS signature itself.** drand's own client does that. So `--offline` checks only the sums: without asking the relays, a whole record could have been made up, and a helper of ours did make one to prove it.
 
 A record made under an older version is checked with the code tagged for that version.
 
@@ -175,4 +182,25 @@ No password, key or token. No address, phone, email, session name, file path or 
 - **In any language.** The dice give two elements and two sectors of the wheel, and those are the same everywhere. Each language has its own 24 words for each element (`lib/lang/`), so one throw has a name in each. An author uses the name of the language they work in, in its own script. The seal beneath is the same in all of them. The words "a machine" must be in the reader's language. A person's own words are never translated without saying so.
 - No real person's name, no other work's character, and no sacred or ceremonial word of any people.
 - A signature moves no blame. A person decides what is published.
-- Where a journal or contest refuses machine authors, follow its rule and say in the text what the machine did.
+- Where a journal, a contest or a code project refuses machine authors or machine names, follow its rule, and say what the machine did in the way it asks for.
+- "Co-author" here means credit for work done. It claims no rights. A machine owns nothing, and in a legal form only people and companies are named.
+- Ask a person before naming them. No child's name or handle goes into a record.
+
+## 13. Who came before, and what this adds
+
+Much of this had been done by others, and a protocol about credit should say so. On 30 December 2026 nine helpers looked for earlier work.
+
+| Part | Earlier work |
+|---|---|
+| A name of its own for one AI session, with the maker and model beside it, and a shared surname for its helpers | [Josh Beckman](https://gist.github.com/joshbeckman/d21dbd6c566470e4d012392fd3cb8ed8), August 2026; [agent-id](https://github.com/DerekStride/agent-id), August 2026 |
+| Named agents in commits and work logs | [MCP Agent Mail](https://github.com/Dicklesworthstone/mcp_agent_mail), from October 2025; [Gas Town](https://github.com/gastownhall/gastown/blob/main/docs/concepts/identity.md), January 2026 |
+| An identifier for one conversation, and branches as separate ones | Chan and others, [IDs for AI Systems](https://arxiv.org/abs/2406.12137), 2024 |
+| Announce first, then draw from a future public number | [RFC 3797](https://www.rfc-editor.org/rfc/rfc3797.txt), 2004 |
+| A chained record of an agent's changes and condensings | [Agent Lifecycle Protocol](https://github.com/agent-lifecycle-protocol/agent-lifecycle-protocol), March 2026; [arcaeon-continuity](https://huggingface.co/Arcaeon/arcaeon-continuity), August 2026 |
+| A replaced agent does not pretend to be the old one | [Kody Wildfeuer](https://kody-w.github.io/2026/03/07/codename-genealogy), March 2026 |
+| An identifier for an AI scientist, always tied to a person | [AICID](https://arxiv.org/abs/2606.28756), June 2026 |
+| Copies share their mistakes | Kim and others, [Correlated Errors](https://arxiv.org/abs/2506.07962), 2025 |
+
+**What we did not find elsewhere:** a name drawn from a public beacon and promised beforehand; the rule that reading the notes does not make you the author; and all of it joined in one signature for people and machines. "Not found" is not "never done".
+
+**What this does not do.** It does not find out hidden machine work. It reaches only those who choose to be exact. The heir rule, and keeping one name through a condensing, are choices and not discoveries. Others have chosen otherwise, with reasons.
