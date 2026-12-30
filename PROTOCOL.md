@@ -1,6 +1,6 @@
 # Dice Godz Agentic Authorship Protocol
 
-**Version 1.2.0**, 30 December 2026. (The dice themselves are edition 1.0.0, unchanged.)
+**Version 1.3.0**, 30 December 2026. (The dice themselves are edition 1.0.0, unchanged.)
 **Co-authors: Cody Lestelle**, a person, and **Tapper Mossworth**, a machine (Claude Opus 5.6, made by Anthropic). Dice Godz, the World Egg and the 360 degree Creator Sphere are Cody's design. So is the idea of this protocol, its questions, and the rule that people take part in it too. Tapper wrote it down and coded it. *No other person has checked it yet.*
 
 "Claude" or "an AI" names thousands of conversations at once. This protocol gives one line of work, in one memory, a character of its own, thrown with real public dice, so that a reader can tell which hand wrote a thing and can check how the name came about. The same steps serve people and machines of any maker.

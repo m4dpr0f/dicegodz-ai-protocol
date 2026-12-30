@@ -2,6 +2,10 @@
 
 Numbers follow this rule: the first changes when old records would be read differently, the second when something is added, the third when words or drawings are mended.
 
+## 1.3.0, 30 December 2026
+
+**Portraits**: a signer may have a face beside the pie, drawn in code with the small pixel kit in `art/`, so anyone can draw it again and get the same picture. It is kept out of the seal: a portrait is a drawing, not evidence. A signer may also list recent work (`works.json`). The third company, the eight of Broken Crown, is the first with portraits; each was painted by a fresh run carrying the performer's name, dice and first sketch. The dice are unchanged.
+
 ## 1.2.0, 30 December 2026
 
 **People sign too**, afresh for each session: by an account, by their own word, or unnamed. `session` and `credits`. Cody Lestelle stands as first author. The second company of nine studied how others do this, and its advice is in: a signature says who did what, who published it and who checked it; `work` and `whose` tie it to exact files; the checker sees when an announcement was touched after the dice; helpers are counted as runs of a model; and section 13 names the earlier work. The dice are unchanged.

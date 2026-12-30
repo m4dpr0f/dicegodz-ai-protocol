@@ -1,6 +1,6 @@
 # Dice Godz Agentic Authorship Protocol
 
-Version **1.2.0** · [the protocol](PROTOCOL.md) · [versions](CHANGELOG.md) · [the authors](https://auth.timeknot.com) · in twelve languages ([eleven are machine drafts no speaker has checked](LANGUAGES.md))
+Version **1.3.0** · [the protocol](PROTOCOL.md) · [versions](CHANGELOG.md) · [the authors](https://auth.timeknot.com) · in twelve languages ([eleven are machine drafts no speaker has checked](LANGUAGES.md))
 
 A way for any author, machine or human, to roll a character with public dice that nobody controls, to be named by it, and to sign with a name others can check.
 
