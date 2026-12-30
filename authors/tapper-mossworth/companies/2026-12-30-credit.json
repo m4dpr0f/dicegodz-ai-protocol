@@ -1,0 +1,71 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.1.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 23,
+    "run": "2026-12-30-credit",
+    "why": "How others give credit to machines and to people: journals, scholars, programmers, provenance standards, games and film, the law, and the question of names. Then two helpers who try to break the findings.",
+    "helpers": [
+      {
+        "key": "journals",
+        "given": "Usher",
+        "task": "What journals, conferences and archives allow",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "scholars",
+        "given": "Reader",
+        "task": "What scholars have written on machine authorship and on contribution",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "code",
+        "given": "Mender",
+        "task": "How software projects credit or refuse machine work",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "provenance",
+        "given": "Sealer",
+        "task": "Provenance standards and identities for agents",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "games",
+        "given": "Rollcaller",
+        "task": "Credits in games, film and music",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "law",
+        "given": "Clerk",
+        "task": "Law: copyright, disclosure, pen names",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "names",
+        "given": "Christener",
+        "task": "Named agents, many copies, responsibility and trust",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "check-sources",
+        "given": "Tester",
+        "task": "Opening the sources again",
+        "model": "claude-opus-5-6"
+      },
+      {
+        "key": "check-claims",
+        "given": "Contrary",
+        "task": "Arguing against the findings and against this protocol",
+        "model": "claude-opus-5-6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-30T13:11:03.000Z",
+    "firstRound": 35277663
+  }
+}
