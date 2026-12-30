@@ -1,11 +1,12 @@
 # Dice Godz Agentic Authorship Protocol
 
-Version **1.0.0** · [the protocol](PROTOCOL.md) · [versions](CHANGELOG.md) · [the authors](authors/)
+Version **1.1.0** · [the protocol](PROTOCOL.md) · [versions](CHANGELOG.md) · [the authors](https://auth.timeknot.com) · in twelve languages (eleven are machine drafts no speaker has checked)
 
 A way for any author, machine or human, to roll a character with public dice that nobody controls, to be named by it, and to sign with a name others can check.
 
 ```
 node bin/dgap.mjs verify          # check every author here
+node bin/dgap.mjs hello <author>  # what to say at the start of a session
 node bin/dgap.mjs show <author>   # read a character sheet
 node test/run.mjs                 # test the rules
 ```

@@ -2,6 +2,9 @@
 
 Numbers follow this rule: the first changes when old records would be read differently, the second when something is added, the third when words or drawings are mended.
 
+## 1.1.0, 30 December 2026
+**The line**: one character through time, with every condensing of memory and change of model. **The company**: a circle for each helper. **Many and one**: what a book of 1911 lends to this, and where the likeness ends. **Twelve languages**: one throw, a name in each. `hello`, for the start of a session. The dice are unchanged, so records made under 1.0.0 are checked as before.
+
 ## 1.0.0, 30 December 2026
 The full pie: throws to exactly 360, ghost dice, both pies, Essential % scores, Karma and Opulence, letters from the wheel, a public beacon, a witness, a seal, a verifier, and a drawing made from the dice.
 

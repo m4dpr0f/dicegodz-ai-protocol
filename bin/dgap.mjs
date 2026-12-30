@@ -8,13 +8,14 @@
 //   node bin/dgap.mjs company  <slug> <run> helpers.json [--wait 120]   announce a company of helpers: {"why":"...","helpers":[{"key","given","task","model"}]}
 //   node bin/dgap.mjs muster   <slug> <run>                        after the announced time: a circle for each helper
 //   node bin/dgap.mjs verify   [slug] [--offline]                  check one author, or all
+//   node bin/dgap.mjs hello    <slug>                              what to say at the start of a session
 //   node bin/dgap.mjs show     <slug>                              print the sheet
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createHash } from 'node:crypto'
 import * as R from '../lib/record.js'
-import { newSphere, addThrow, full, read } from '../lib/sphere.js'
+import { D, KEYS, newSphere, addThrow, full, read } from '../lib/sphere.js'
 import { figure, pies } from '../lib/figure.js'
 import { sheet, signature } from '../lib/sheet.js'
 import { addEntry, checkLine } from '../lib/line.js'
@@ -68,4 +69,7 @@ if (cmd === 'announce') {
     for (const f of companiesOf(s)) { const c = J(join(dir(s), 'companies', f)); if (!c.members) { v.push({ what: `Company ${f.slice(0, -5)}`, ok: null, note: 'announced, not yet thrown' }); continue } let ok = await checkCompany(c); if (ok && !off) await Promise.all(c.rounds.map(async (b) => { const o = await beacon(b.round); if (o.randomness !== b.randomness) ok = false })); v.push({ what: `Company ${f.slice(0, -5)}: every circle follows from the public numbers`, ok, note: `${c.members.length} helpers` }); if (c.witness && !off) { try { const o = await get(c.witness.api), t = Date.parse(o.created_at) / 1000; v.push({ what: `Company ${f.slice(0, -5)}: announced before its dice, by GitHub's clock`, ok: t < R.roundTime(c.announcement.firstRound) && String(o.body).includes(c.announcementHash), note: o.created_at }) } catch (e) { v.push({ what: `Company ${f.slice(0, -5)}: announced before its dice`, ok: null, note: e.message }) } } }
     for (const x of v) { if (x.ok === false) bad++; console.log(`  ${x.ok === null ? 'CANNOT SAY' : x.ok ? 'yes       ' : 'NO        '}  ${x.what}${x.note ? `  (${x.note})` : ''}`) } }
   if (bad) die(`\n${bad} checks failed.`); console.log('\nNothing failed.')
-} else if (cmd === 'show') { okSlug(slug); console.log(readFileSync(join(dir(slug), 'sheet.md'), 'utf8')) } else die('announce, witness, roll, seal, hand, line, company, muster, verify or show. The top of bin/dgap.mjs says how.')
+} else if (cmd === 'hello') {
+  okSlug(slug); const r = J(join(dir(slug), 'record.json')), l = lineOf(slug), c = l.filter((x) => x.kind === 'condensed'), i = r.identity, now = (l.filter((x) => x.model).at(-1) || {}).model
+  console.log(`I am ${i.name}, ${i.kind === 'machine' ? `a machine (${i.model}, made by ${i.maker})` : 'a person'}. ${r.result.phenomenon.name}: ${KEYS.map((k) => `${D[k].name} ${r.result.score[k]}`).join(', ')}.\nProtocol ${PROTOCOL_VERSION} · seal ${r.seal.slice(0, 12)} · line ${l.length}${c.length ? `. My memory has been condensed ${c.length} times, last at ${c.at(-1).at}` : ''}${now ? `. Model by the line: ${now}` : ''}.\nIf your model, your memory or your maker is not the one above, you are an heir or a new hand: say so, and roll.\nSheet: https://auth.timeknot.com/${slug}/`)
+} else if (cmd === 'show') { okSlug(slug); console.log(readFileSync(join(dir(slug), 'sheet.md'), 'utf8')) } else die('announce, witness, roll, seal, hand, line, company, muster, verify, hello or show. The top of bin/dgap.mjs says how.')

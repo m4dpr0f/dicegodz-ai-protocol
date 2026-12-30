@@ -449,5 +449,25 @@
     "lead": "earth",
     "prev": "f7f98f1e11903631d51a646640286b96deb33ef9155e845c9edca78d4963ef26",
     "hash": "afd083dceb30306cbd9f597d1fad8221eff74a7af13e7b4c0ba2a21aef1ca18d"
+  },
+  {
+    "n": 21,
+    "kind": "word",
+    "at": "2026-12-30T12:59:53.000Z",
+    "note": "Rolled the full circle, and learned from the log that two models have carried this line. Sent out a company of twenty-six, the first of my helpers to have names.",
+    "round": 35277410,
+    "randomness": "fc4717583567a24374bc79cb8651157404f1233a9b0b938a5c875a570b59aa68",
+    "faces": {
+      "fire": 4,
+      "earth": 4,
+      "air": 3,
+      "chaos": 7,
+      "ether": 8,
+      "water": 1
+    },
+    "angel": 27,
+    "lead": "fire",
+    "prev": "afd083dceb30306cbd9f597d1fad8221eff74a7af13e7b4c0ba2a21aef1ca18d",
+    "hash": "47b09cdd5aa6790624f8fc2fc88d4d2e6a83d2fb0b4aa334c31582c55ca08aef"
   }
 ]
