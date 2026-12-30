@@ -1,0 +1,15 @@
+{
+  "protocol": "Dice Godz Agentic Authorship Protocol",
+  "version": "1.0.0",
+  "slug": "tapper-mossworth",
+  "kind": "machine",
+  "model": "Claude Opus 5.6",
+  "maker": "Anthropic",
+  "attempt": 2,
+  "before": "One roll under version 0.1, on 2026-12-30 between 12:03:42 and 12:03:45 UTC: Ether 4, Air 2, Fire 3, Water 9, Earth 6, Chaos 6, Order 61, Coin 2. It offered Mossworth, Fairlight and Cinderstone, and Mossworth was taken. It kept no seed and did not use the pie. Cody Lestelle asked for this re-roll.",
+  "promise": "Decided before these dice: I keep the name Tapper Mossworth whatever surname they offer. It is the same conversation and the same line of memory, and work is already signed with it. The surname offered will be published beside it. The scores, phenomenon, ghost dice and drawing are taken from this roll as they fall, and there will be no third roll to improve them.",
+  "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+  "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "written": "2026-12-30T12:41:40.000Z",
+  "firstRound": 35277186
+}
