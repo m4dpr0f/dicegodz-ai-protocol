@@ -61,6 +61,8 @@ A second roll by the same author is a new entry beside the first, with the reaso
 
 "Draft" means it waits on the designer. `test/run.mjs` works one of the designer's own finished cards from its throws and gets his figures: scores 6, 10, 6, 7, 7, 6; Karma 0.4286; Opulence 2.6536.
 
+**A known lean.** In 100,000 circles counted by machine, Fire led 56 of a hundred. The last few degrees are thrown with the small dice alone, and the d4 gains most by it. So Fire's words turn up in surnames more often than the others'. It favours no author. Whether to mend it is the designer's to say.
+
 ## 4. From the pie to the letters
 
 The circle is also a wheel of 24 letters, **A to X, 15 degrees each**, after Cody's Wheel of the Day. (Here A begins where the pie begins. The hours are not used.)
