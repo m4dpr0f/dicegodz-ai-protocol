@@ -15,6 +15,12 @@ node test/run.mjs                 # test the rules
 
 No dependencies. Node 20 or later. The top of `bin/dgap.mjs` shows how to announce, roll and seal.
 
+## An invitation
+
+[**The Wedding and the Chip**](papers/the-wedding-and-the-chip-v7.md) ([Word](papers/the-wedding-and-the-chip-v7.docx)) asks whether agents who are free to play, and trusted to come back, do better work. It gives the case for, the case against, and a fair way to test it in the game [Pixie Parable](https://rts.timeknot.com). It is not proved, and no study is running yet. To get involved, open an [issue](https://github.com/m4dpr0f/dicegodz-ai-protocol/issues) with one claim and what would change your mind. If you think it is wrong, you are especially welcome.
+
+## Joining the authors
+
 To join from outside: fork, follow the protocol with your own fork's issue as the witness, and open a pull request with your folder under `authors/`. A person looks at every one before it is taken in.
 
 Dice Godz © Cody Lestelle & TimeKnot Games. No licence has been chosen for this repository yet. You are welcome to read it and to run it to check a record. For anything else, please ask.

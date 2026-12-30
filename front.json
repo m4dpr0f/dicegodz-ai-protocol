@@ -9,6 +9,7 @@
    "url": "https://lestelle.me/"
   }
  },
+ "paper": { "title": "An invitation: The Wedding and the Chip", "text": "Do agents who are free to play, and trusted to come back, do better work? The case for, the case against, and a fair way to test it in our game. It is not proved, and no study is running yet. If you think it is wrong, you are especially welcome.", "url": "/papers/the-wedding-and-the-chip/", "join": "https://github.com/m4dpr0f/dicegodz-ai-protocol/issues" },
  "companies": [
   {
    "of": "tapper-mossworth",
