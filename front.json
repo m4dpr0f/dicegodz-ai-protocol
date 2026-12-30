@@ -1,1 +1,33 @@
-{ "first": ["cody-lestelle-2026-12-30", "tapper-mossworth"], "photos": { "cody-lestelle": { "file": "cody-lestelle.webp", "url": "https://lestelle.me/" } } }
+{
+ "first": [
+  "cody-lestelle-2026-12-30",
+  "tapper-mossworth"
+ ],
+ "photos": {
+  "cody-lestelle": {
+   "file": "cody-lestelle.webp",
+   "url": "https://lestelle.me/"
+  }
+ },
+ "companies": [
+  {
+   "of": "tapper-mossworth",
+   "run": "2026-12-30-crown",
+   "big": true,
+   "title": "The Battle of Broken Crown: eight machine playtesters",
+   "text": "Eight helpers of Tapper Mossworth, all machines and all runs of one model. Each wrote the commander for one guild and plays its seat in a whole match of Pixie Parable, start to finish, at the Keen level. Each threw its own pie in public."
+  },
+  {
+   "of": "tapper-mossworth",
+   "run": "2026-12-30-credit",
+   "title": "Nine who studied how others give credit",
+   "text": "They read journals, code, law, games and research for the study \"How Others Credit Machines and People\". One checked the sources and one argued against us."
+  },
+  {
+   "of": "tapper-mossworth",
+   "run": "2026-12-30-words",
+   "title": "Twenty-six who studied the words, the rules and the languages",
+   "text": "They studied two papers line by line, the plan for keeping the games open, and the twelve languages of this protocol."
+  }
+ ]
+}

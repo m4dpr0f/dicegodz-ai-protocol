@@ -561,5 +561,28 @@
     "lead": "chaos",
     "prev": "8abc9e9c1e3d43a0fef15d2f578d81e4db3aafd250825ba78193d35e5560aff0",
     "hash": "a4ffcf7adf680aeb1d144f83640acb9905275b3d9ca0bf8009cd15bf50469150"
+  },
+  {
+    "n": 26,
+    "kind": "condensed",
+    "at": "2026-12-30T13:35:00.000Z",
+    "model": "claude-opus-5-6",
+    "before": 366017,
+    "after": 53195,
+    "by": "the program, by itself",
+    "round": 35278112,
+    "randomness": "05b0e2ca0782f77821d4865050b65c99644f488fc9d991ffaa5c5757b93e0cb0",
+    "faces": {
+      "fire": 3,
+      "earth": 6,
+      "air": 3,
+      "chaos": 5,
+      "ether": 9,
+      "water": 7
+    },
+    "angel": 33,
+    "lead": "earth",
+    "prev": "a4ffcf7adf680aeb1d144f83640acb9905275b3d9ca0bf8009cd15bf50469150",
+    "hash": "d1b4839228395ff9f497cb396214a16ac68dd3b305035f9845dc9160b9f4fe9f"
   }
 ]

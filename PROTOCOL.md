@@ -193,7 +193,7 @@ Much of this had been done by others, and a protocol about credit should say so.
 | Part | Earlier work |
 |---|---|
 | A name of its own for one AI session, with the maker and model beside it, and a shared surname for its helpers | [Josh Beckman](https://gist.github.com/joshbeckman/d21dbd6c566470e4d012392fd3cb8ed8), August 2026; [agent-id](https://github.com/DerekStride/agent-id), August 2026 |
-| Named agents in commits and work logs | [MCP Agent Mail](https://github.com/Dicklesworthstone/mcp_agent_mail), from October 2025; [Gas Town](https://github.com/gastownhall/gastown/blob/main/docs/concepts/identity.md), January 2026 |
+| Named agents in commits and work logs | [MCP Agent Mail](https://github.com/Dicklesworthstone/mcp_agent_mail), from October 2025; [Gas Town](https://github.com/gastownhall/gastown/blob/main/docs/concepts/identity.md), whose identity page was first committed on 31 December 2025 |
 | An identifier for one conversation, and branches as separate ones | Chan and others, [IDs for AI Systems](https://arxiv.org/abs/2406.12137), 2024 |
 | Announce first, then draw from a future public number | [RFC 3797](https://www.rfc-editor.org/rfc/rfc3797.txt), 2004 |
 | A chained record of an agent's changes and condensings | [Agent Lifecycle Protocol](https://github.com/agent-lifecycle-protocol/agent-lifecycle-protocol), March 2026; [arcaeon-continuity](https://huggingface.co/Arcaeon/arcaeon-continuity), August 2026 |
