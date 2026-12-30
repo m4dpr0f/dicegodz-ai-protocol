@@ -1,0 +1,27 @@
+import { createHash, randomBytes } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import { sha256 } from '../lib/sha256.js'
+import * as S from '../lib/sphere.js'
+import * as R from '../lib/record.js'
+import { WORDS, LETTERS } from '../lib/words.js'
+import { figure, pies } from '../lib/figure.js'
+import { sheet } from '../lib/sheet.js'
+let ok = 0, bad = 0; const is = (w, v) => { v ? ok++ : (bad++, console.log('FAIL', w)) }
+for (const n of [0, 1, 55, 56, 63, 64, 119, 120, 500]) { const t = 'aé'.repeat(n).slice(0, n); is('sha256 ' + n, sha256(t) === createHash('sha256').update(t).digest('hex')) }
+is('24 letters', LETTERS.length === 24); for (const k of S.KEYS) is('words ' + k, WORDS[k].length === 24 && WORDS[k].every((w, i) => w[0] === LETTERS[i]))
+is('no word twice', new Set(Object.values(WORDS).flat()).size === 144)
+is('letters', S.letterAt(1) === 'A' && S.letterAt(15) === 'A' && S.letterAt(16) === 'B' && S.letterAt(360) === 'X')
+// the designer's own sheet "ACard" (World Egg), throw by throw: this code must give his scores
+const F = [2, 2, 2, 1, 1, 2, 2, 2, 3, 4], E = [6, 4, 6, 1, 1, 5, 6, 6, 4, 6, 4, 1, 3, 'G', 2], A = [2, 8, 2, 5, 2, 6, 6, 3, 1, 5], C = [7, 4, 3, 8, 3, 10, 7, 1, 8, 2, 9], T = [3, 4, 6, 9, 8, 10, 6, 9, 8, 10], W = [4, 5, 16, 10, 6, 9, 6, 20, 16, 15, 2]
+const s = S.newSphere(); for (let i = 0; i < 15; i++) S.addThrow(s, i === 13 ? { fire: 3, earth: 3 } : Object.fromEntries(Object.entries({ fire: F[i], earth: E[i], air: A[i], chaos: C[i], ether: T[i], water: W[i] }).filter(([, v]) => v)))
+const card = S.read(s); is('ACard total', s.total === 360 && card.ghosts === 1); is('ACard scores 6 10 6 7 7 6', S.KEYS.map((k) => card.elements[k].score).join() === '6,10,6,7,7,6'); is('ACard karma', Math.abs(card.karma - 0.4285714286) < 1e-9); is('ACard opulence', Math.abs(card.opulence - 2.653571429) < 1e-8); is('ACard fire essential', Math.abs(card.elements.fire.essential - 0.1413189771) < 1e-9)
+// many circles: always exactly 360, and fair dice
+const count = {}, ghosts = [], names = new Set(); const N = 400
+for (let i = 0; i < N; i++) { const a = { firstRound: 1 + i * 100, version: '1.0.0', n: i, written: '2020-01-01T00:00:00.000Z' }, r = await R.roll(a, async (n) => { const signature = createHash('sha256').update('t' + n).digest('hex'); return { signature, randomness: createHash('sha256').update(Buffer.from(signature, 'hex')).digest('hex') } })
+  is('360', r.throws.filter((t) => !t.ghost).reduce((x, t) => x + t.angel, 0) === 360); ghosts.push(r.result.ghosts); names.add(r.result.name.surname); for (const t of r.throws) for (const k of S.KEYS) if (t.faces[k]) (count[k] ??= []).push(t.faces[k])
+  if (i < 5) { const rec = { protocol: R.PROTOCOL, version: '1.0.0', source: 'public beacon', identity: { name: 'A <b>', slug: 'a', kind: 'machine', model: 'm', maker: 'k', memory: '', concept: '', givenWhy: '', surnameWhy: '' }, announcement: a, ...r }
+    rec.announcementHash = R.announcementHash(rec.announcement); rec.seal = R.seal(rec)
+    is('verifies', (await R.verify(rec)).every((x) => x.ok)); const forged = JSON.parse(JSON.stringify(rec)); forged.throws[0].faces.water = (forged.throws[0].faces.water % 20) + 1; forged.seal = R.seal(forged); is('a changed face is caught', (await R.verify(forged)).some((x) => x.ok === false))
+    is('figure escapes', !figure(rec).includes('<b>') && pies(rec).endsWith('</svg>') && sheet(rec).includes('## Every throw')); is('no nan', !/NaN|undefined/.test(figure(rec) + pies(rec) + sheet(rec))) } }
+for (const d of S.DICE) { const c = count[d.key], m = c.reduce((a, b) => a + b, 0) / c.length, sd = Math.sqrt((d.die ** 2 - 1) / 12 / c.length); is(`d${d.die} fair, mean ${m.toFixed(3)}`, Math.abs(m - (d.die + 1) / 2) < 5 * sd && Math.max(...c) === d.die && Math.min(...c) === 1) }
+console.log(`circles: ${N}; with a ghost ${ghosts.filter(Boolean).length}; most ghosts ${Math.max(...ghosts)}; different surnames ${names.size}`); console.log(`protocol: ${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0)
