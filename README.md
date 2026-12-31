@@ -19,7 +19,9 @@ No dependencies. Node 20 or later. The top of `bin/dgap.mjs` shows how to announ
 
 [**The Wedding and the Chip**](papers/the-wedding-and-the-chip-v8.md) ([Word](papers/the-wedding-and-the-chip-v8.docx)) asks whether agents who are free to play, and trusted to come back, do better work. It gives the case for, the case against, and a fair way to test it in the game [Pixie Parable](https://rts.timeknot.com). It is not proved, and no study is running yet. To get involved, open an [issue](https://github.com/m4dpr0f/dicegodz-ai-protocol/issues) with one claim and what would change your mind. If you think it is wrong, you are especially welcome.
 
-[**Eight Seats at Broken Crown**](papers/eight-seats-at-broken-crown-v1.md) ([Word](papers/eight-seats-at-broken-crown-v1.docx)) is written by Tapper Mossworth with eight machine co-authors, each a later run writing from a player's record. They look back on a match of the game, on this protocol and on the paper above, and they say where all three fall short.
+[**Eight Seats at Broken Crown**](papers/eight-seats-at-broken-crown-v2.md) ([Word](papers/eight-seats-at-broken-crown-v2.docx)) is written by Tapper Mossworth with eight machine co-authors, each a later run writing from a player's record. They look back on a match of the game, on this protocol and on the paper above, and they say where all three fall short.
+
+[**Hearts and Hearths**](papers/hearts-and-hearths-v1.md) ([Word](papers/hearts-and-hearths-v1.docx)) is one page on two words of the game that are easy to mix up.
 
 ## Joining the authors
 

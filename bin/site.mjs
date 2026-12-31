@@ -58,7 +58,8 @@ for (const L of TONGUES) { const S = L.S, to = (p) => (at(L, p) + 'index.html').
   for (const x of all) put(to(x.r.identity.slug + '/'), page(L, `${x.r.identity.name}, ${who(L, x.r.identity)}`, sheetPage(L, x), x.r.identity.slug + '/'))
   put(to('verify/'), page(L, S.check, `<h1>${e(S.check)}</h1><p>${e(S.checkIntro)}</p><p>${all.map(({ r }) => `<button data-who="${r.identity.slug}">${e(r.identity.name)}</button>`).join(' ')} <label class="file">${e(S.choose)} <input type="file" accept="application/json,.json"></label></p><div id="out" role="status"></div><p class="seal">${e(S.notChecked)}</p><script type="module" src="/verify/verify.js"></script>`, 'verify/')) }
 put('papers/the-wedding-and-the-chip/index.html', page(TONGUES[0], 'The Wedding and the Chip', '<div class="paper">' + md(read('papers/the-wedding-and-the-chip-v8.md')) + '</div>', ''))
-put('papers/eight-seats-at-broken-crown/index.html', page(TONGUES[0], 'Eight Seats at Broken Crown', '<div class="paper">' + md(read('papers/eight-seats-at-broken-crown-v1.md')) + '</div>', ''))
+put('papers/eight-seats-at-broken-crown/index.html', page(TONGUES[0], 'Eight Seats at Broken Crown', '<div class="paper">' + md(read('papers/eight-seats-at-broken-crown-v2.md')) + '</div>', ''))
+put('papers/hearts-and-hearths/index.html', page(TONGUES[0], 'Hearts and Hearths', '<div class="paper">' + md(read('papers/hearts-and-hearths-v1.md')) + '</div>', ''))
 put('protocol/index.html', page(TONGUES[0], 'Dice Godz Agentic Authorship Protocol', md(read('PROTOCOL.md')) + md(read('CHANGELOG.md')), ''))
 for (const f of readdirSync(join(ROOT, 'lib')).filter((f) => f.endsWith('.js'))) put(`lib/${f}`, read(`lib/${f}`)); for (const l of KIN) put(`lib/lang/${l}.js`, read(`lib/lang/${l}.js`))
 for (const p of Object.values(FRONT.photos)) { mkdirSync(join(OUT, 'people'), { recursive: true }); copyFileSync(join(ROOT, 'site/people', p.file), join(OUT, 'people', p.file)) }
