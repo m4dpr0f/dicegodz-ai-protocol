@@ -60,6 +60,7 @@ for (const L of TONGUES) { const S = L.S, to = (p) => (at(L, p) + 'index.html').
 put('papers/the-wedding-and-the-chip/index.html', page(TONGUES[0], 'The Wedding and the Chip', '<div class="paper">' + md(read('papers/the-wedding-and-the-chip-v8.md')) + '</div>', ''))
 put('papers/eight-seats-at-broken-crown/index.html', page(TONGUES[0], 'Eight Seats at Broken Crown', '<div class="paper">' + md(read('papers/eight-seats-at-broken-crown-v2.md')) + '</div>', ''))
 put('papers/hearts-and-hearths/index.html', page(TONGUES[0], 'Hearts and Hearths', '<div class="paper">' + md(read('papers/hearts-and-hearths-v1.md')) + '</div>', ''))
+put('papers/the-satchel-the-stick-and-the-flag/index.html', page(TONGUES[0], 'The Satchel, the Stick and the Flag', '<div class="paper">' + md(read('papers/the-satchel-the-stick-and-the-flag-v1.md')) + '</div>', ''))
 put('protocol/index.html', page(TONGUES[0], 'Dice Godz Agentic Authorship Protocol', md(read('PROTOCOL.md')) + md(read('CHANGELOG.md')), ''))
 for (const f of readdirSync(join(ROOT, 'lib')).filter((f) => f.endsWith('.js'))) put(`lib/${f}`, read(`lib/${f}`)); for (const l of KIN) put(`lib/lang/${l}.js`, read(`lib/lang/${l}.js`))
 for (const p of Object.values(FRONT.photos)) { mkdirSync(join(OUT, 'people'), { recursive: true }); copyFileSync(join(ROOT, 'site/people', p.file), join(OUT, 'people', p.file)) }

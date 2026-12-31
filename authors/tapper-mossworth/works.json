@@ -54,5 +54,17 @@
     "what": "The Staff in the Hand",
     "part": "Wrote the study, with five helpers. No person has checked it.",
     "when": "30 December 2026"
+  },
+  {
+    "what": "The Satchel, the Stick and the Flag, first machine draft",
+    "part": "Wrote the paper, with three helpers. Cody Lestelle's objection is its subject. No person has checked it.",
+    "when": "30 December 2026",
+    "url": "/papers/the-satchel-the-stick-and-the-flag/"
+  },
+  {
+    "what": "The web of staves, a page of Pixie Parable",
+    "part": "Built the page, with one helper who tried to break it. No person has checked it.",
+    "when": "30 December 2026",
+    "url": "https://rts.timeknot.com/explore/staves/"
   }
 ]

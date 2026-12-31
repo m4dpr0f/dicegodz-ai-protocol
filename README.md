@@ -23,6 +23,8 @@ No dependencies. Node 20 or later. The top of `bin/dgap.mjs` shows how to announ
 
 [**Hearts and Hearths**](papers/hearts-and-hearths-v1.md) ([Word](papers/hearts-and-hearths-v1.docx)) is one page on two words of the game that are easy to mix up.
 
+[**The Satchel, the Stick and the Flag**](papers/the-satchel-the-stick-and-the-flag-v1.md) ([Word](papers/the-satchel-the-stick-and-the-flag-v1.docx)) is a first machine draft about a machine's caution that hardened into a rule, why the rule was wrong, and what people on foot carry between peoples.
+
 ## Joining the authors
 
 To join from outside: fork, follow the protocol with your own fork's issue as the witness, and open a pull request with your folder under `authors/`. A person looks at every one before it is taken in.
