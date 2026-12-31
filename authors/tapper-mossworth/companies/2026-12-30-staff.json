@@ -1,0 +1,77 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 34,
+    "run": "2026-12-30-staff",
+    "why": "Twin studies for a staff carried in a game and a staff carried in the hand: staves, decks and a bindle for Pixie Parable; a modular Halfball stick with an open radio; and a model of the second inside the first. Announced before any of them began.",
+    "helpers": [
+      {
+        "key": "staves",
+        "given": "Dowel",
+        "task": "Staves and decks for Champions: the sources, the rules and a design",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "bindle",
+        "given": "Satchel",
+        "task": "The history of the bindle, and whose staffs are whose",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "art",
+        "given": "Easel",
+        "task": "Drawing the bindle, its cargo, the staves and the cards in code",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "relay",
+        "given": "Relay",
+        "task": "A model of staves that pass messages, measured on the game's own maps",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "mesh",
+        "given": "Lattice",
+        "task": "Reticulum: what it is, its licence, its software and its limits",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "radio",
+        "given": "Antenna",
+        "task": "Radio law, range and an antenna inside a stick",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "stick",
+        "given": "Ferrule",
+        "task": "The stick itself: joints, weight, batteries and what may break",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "phone",
+        "given": "Handset",
+        "task": "Open telephones and networks run by the people who use them",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "checkgame",
+        "given": "Caliper",
+        "task": "Trying to refute the game half",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "checkhand",
+        "given": "Plumbline",
+        "task": "Trying to refute the hand-held half",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T02:26:26.000Z",
+    "firstRound": 35293571
+  }
+}
