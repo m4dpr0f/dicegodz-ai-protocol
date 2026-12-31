@@ -7,11 +7,13 @@ import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { escape as e, figure } from '../lib/figure.js'
 import { D, KEYS } from '../lib/sphere.js'
+import { allLacks } from '../lib/ready.js'
 import { blocks, render, unchecked } from './paper.mjs'
 import { LANGS, fill, nameIn, wordAt, coordinates } from '../lib/names.js'
 // a portrait, if one was drawn: authors/<who>/portrait.png, and authors/<who>/companies/<run>/<key>.png for a helper (art/pixel.mjs paints them)
 const hasFace = (slug, f, m) => existsSync(join(ROOT, 'authors', slug, 'companies', f.slice(0, -5), m.key + '.png'))
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), OUT = process.argv[2] || join(ROOT, 'dist'), REPO = 'https://github.com/m4dpr0f/dicegodz-ai-protocol'
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'); { const l = allLacks(ROOT); if (l.length) { console.error('Not built. A step was missed:\n' + l.map(([w, x]) => '  ' + w + ' lacks: ' + x.join('; ')).join('\n')); process.exit(1) } } // no page is made while anyone lacks a step
+const OUT = process.argv[2] || join(ROOT, 'dist'), REPO = 'https://github.com/m4dpr0f/dicegodz-ai-protocol'
 const read = (p) => readFileSync(join(ROOT, p), 'utf8').replace(/\r\n/g, '\n'), put = (p, t) => { mkdirSync(dirname(join(OUT, p)), { recursive: true }); writeFileSync(join(OUT, p), t) }
 // a small Markdown reader: only what our own documents use, everything escaped first
 const inline = (t, base) => e(t).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/!\[([^\]]*)\]\(([\w./-]+)\)/g, `<img src="${base}$2" alt="$1">`).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+|[\w./-]+)\)/g, (_, a, b) => `<a href="${b.startsWith('https') ? b : REPO + '/blob/main/' + b}">${a}</a>`).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*]+)\*/g, '$1<em>$2</em>').replace(/(^|\s)(https:\/\/[^\s<]+[^\s<.])/g, '$1<a href="$2">$2</a>')

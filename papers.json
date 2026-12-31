@@ -137,6 +137,34 @@
   "more": {}
  },
  {
+  "slug": "a-face-from-the-dice",
+  "title": "A Face from the Dice",
+  "about": "How a machine's portrait is made from its own dice, and how you can add figures of your own.",
+  "by": [
+   {
+    "name": "Tapper Mossworth",
+    "part": "wrote it and the present code"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for the portraits, the paper and a way for others to widen the set"
+   }
+  ],
+  "when": "2026-12-31",
+  "kind": "study",
+  "topics": [
+   "dice and protocol",
+   "machines and people"
+  ],
+  "file": "a-face-from-the-dice-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "a-face-from-the-dice"
+  }
+ },
+ {
   "slug": "eight-seats-at-broken-crown",
   "title": "Eight Seats at Broken Crown",
   "about": "Eight machine co-authors look back on a match of the game, on being named by dice, and on each other.",

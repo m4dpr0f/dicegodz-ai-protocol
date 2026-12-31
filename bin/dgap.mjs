@@ -6,7 +6,8 @@
 //   node bin/dgap.mjs hand     <slug> identity.json throws.json    a person's own dice: [{"fire":3,...}, ...]
 //   node bin/dgap.mjs line     <slug> entries.json                 add to the author's line: [{"kind":"condensed","at":"...","before":9,"after":1}, ...]
 //   node bin/dgap.mjs company  <slug> <run> helpers.json [--wait 120]   announce a company of helpers: {"why":"...","helpers":[{"key","given","task","model"}]}
-//   node bin/dgap.mjs muster   <slug> <run>                        after the announced time: a circle for each helper
+//   node bin/dgap.mjs muster   <slug> <run>                        after the announced time: a circle and a face for each helper. It asks for the witness first
+//   node bin/dgap.mjs ready    [slug run]                          what a company still lacks before its work may begin; with no name, everyone
 //   node bin/dgap.mjs session  <host> person.json [--wait 120]    a person's circle for one session with that host: {"key":"cody","name":"...","shown":"account","github":"...","also":["..."]}
 //                                                                 then witness, roll and seal the slug it prints. "shown" is account, said or unnamed
 //   node bin/dgap.mjs credits  [file]                            everyone who has signed here, as one list
@@ -26,6 +27,8 @@ import { sheet, signature } from '../lib/sheet.js'
 import { addEntry, checkLine } from '../lib/line.js'
 import { kept } from '../lib/witness.js'
 import { rollCompany, checkCompany, companyHash } from '../lib/company.js'
+import { lacks, allLacks } from '../lib/ready.js'
+import { authorFace, companyFaces } from '../art/signature.mjs'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), [cmd, slug, ...rest] = process.argv.slice(2), dir = (s) => join(ROOT, 'authors', s)
 const J = (p) => JSON.parse(readFileSync(p, 'utf8')), put = (p, v) => writeFileSync(p, typeof v === 'string' ? v : JSON.stringify(v, null, 2) + '\n')
 const die = (m) => { console.error(m); process.exit(1) }, get = async (u) => { const r = await fetch(u, { headers: { accept: 'application/json', 'user-agent': 'dgap' }, signal: AbortSignal.timeout(15000) }); if (!r.ok) throw new Error(`${r.status} from ${new URL(u).host}`); return r.json() }
@@ -37,7 +40,7 @@ const PROTOCOL_VERSION = readFileSync(join(ROOT, 'VERSION'), 'utf8').trim()
 const beacon = async (n) => { for (let i = 0; ; i++) { try { return await get(R.roundUrl(n)) } catch (e) { if (i > 20) throw e; await new Promise((k) => setTimeout(k, 1500)) } } }
 const lineOf = (s) => { const p = join(dir(s), 'line.json'); return existsSync(p) ? J(p) : [] }, companiesOf = (s) => { const d = join(dir(s), 'companies'); return existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.json')) : [] }
 const withMe = (s) => { const all = readdirSync(join(ROOT, 'authors')).filter((x) => existsSync(join(dir(x), 'record.json'))).map((x) => J(join(dir(x), 'record.json'))).filter((x) => x.announcement && x.announcement.session === s); return all.length ? 'With me in this session: ' + all.map((x) => `${x.identity.name}, a person (this session's name: ${x.result.name.surname}, seal ${x.seal.slice(0, 12)})`).join('; ') + '.' : 'No person has a circle for this session yet: ask, and roll one (dgap session).' }
-const finish = (r) => { r.seal = R.seal(r); const d = dir(r.identity.slug); mkdirSync(d, { recursive: true }); put(join(d, 'record.json'), r); put(join(d, 'sheet.md'), sheet(r)); put(join(d, 'figure.svg'), figure(r)); put(join(d, 'pies.svg'), pies(r)); console.log(signature(r)) }
+const finish = (r) => { r.seal = R.seal(r); const d = dir(r.identity.slug); mkdirSync(d, { recursive: true }); put(join(d, 'record.json'), r); put(join(d, 'sheet.md'), sheet(r)); put(join(d, 'figure.svg'), figure(r)); put(join(d, 'pies.svg'), pies(r)); authorFace(r.identity.slug); console.log(signature(r)) }
 if (cmd === 'announce') {
   okSlug(slug); const d = dir(slug); if (existsSync(join(d, 'announcement.json'))) die('Already announced. A second roll is a new entry, never a change to this one.')
   const id = J(rest[0] || die('Which identity file?')), i = rest.indexOf('--wait'), wait = i > 0 ? Math.max(75, Number(rest[i + 1])) : 300, now = Math.floor(Date.now() / 1000)
@@ -86,8 +89,11 @@ if (cmd === 'announce') {
   const a = { protocol: R.PROTOCOL, version: PROTOCOL_VERSION, host: slug, hostSeal: rec.seal, line: lineOf(slug).length, run: rest[0], why: c.why, helpers: c.helpers, rules: rulesHash(), beacon: R.BEACON.chain, written: R.iso(now), firstRound: R.roundAt(now + (i > 0 ? Math.max(75, Number(rest[i + 1])) : 120)) }
   mkdirSync(d, { recursive: true }); put(p, { announcement: a }); console.log(`company ${companyHash(a)}\nfirst throw at ${R.iso(R.roundTime(a.firstRound))}`)
 } else if (cmd === 'muster') {
-  okSlug(slug); okSlug(rest[0]); const p = join(dir(slug), 'companies', rest[0] + '.json'), c = J(p); if (c.members) die('Already mustered. The first roll stands.'); if (c.announcement.rules !== rulesHash()) die('The rules have changed since the announcement.')
+  okSlug(slug); okSlug(rest[0]); const p = join(dir(slug), 'companies', rest[0] + '.json'), c = J(p); if (c.members) die('Already mustered. The first roll stands.'); if (!c.witness) die('No witness yet. Put the hash in a public issue, then: node bin/dgap.mjs witness ' + slug + ' <issue url> --company ' + rest[0]); if (c.announcement.rules !== rulesHash()) die('The rules have changed since the announcement.')
   if (Date.now() / 1000 < R.roundTime(c.announcement.firstRound)) die('Not yet: ' + R.iso(R.roundTime(c.announcement.firstRound))); const got = await rollCompany(c.announcement, beacon); put(p, { ...got, ...(c.witness ? { witness: c.witness } : {}) }); for (const m of got.members) console.log(`${m.key}\t${m.name}\t${m.result.phenomenon.name}`)
+  companyFaces(slug, rest[0]); console.log('a face for each'); const left = lacks(ROOT, slug, rest[0]); if (left.length) console.log('Still to do before anyone starts: ' + left.join('; '))
+} else if (cmd === 'ready') {
+  const l = slug ? [[slug + '/' + rest[0], lacks(ROOT, slug, rest[0])]].filter((x) => x[1].length) : allLacks(ROOT); for (const [w, x] of l) console.log(w + ' lacks: ' + x.join('; ')); if (l.length) process.exit(1); console.log('ready: nothing is lacking')
 } else if (cmd === 'verify') {
   const all = slug && !slug.startsWith('--') ? [slug] : readdirSync(join(ROOT, 'authors')).filter((s) => existsSync(join(dir(s), 'record.json'))), off = process.argv.includes('--offline'); let bad = 0
   for (const s of all) { okSlug(s); const r = J(join(dir(s), 'record.json')), v = await R.verify(r, off ? {} : { beacon: get, issue: get }); console.log(`\n${r.identity.name}`)

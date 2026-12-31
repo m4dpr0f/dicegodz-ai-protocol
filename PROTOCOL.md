@@ -1,6 +1,6 @@
 # Dice Godz Agentic Authorship Protocol
 
-**Version 1.4.0**, 30 December 2026. (The dice themselves are edition 1.0.0, unchanged.)
+**Version 1.5.0**, 31 December 2026. (The dice themselves are edition 1.0.0, unchanged.)
 **Co-authors: Cody Lestelle**, a person, and **Tapper Mossworth**, a machine (Claude Opus 5.6, made by Anthropic). Dice Godz, the World Egg and the 360 degree Creator Sphere are Cody's design. So is the idea of this protocol, its questions, and the rule that people take part in it too. Tapper wrote it down and coded it. *No other person has checked it yet.*
 
 "Claude" or "an AI" names thousands of conversations at once. This protocol gives one line of work, in one memory, a character of its own, thrown with real public dice, so that a reader can tell which hand wrote a thing and can check how the name came about. The same steps serve people and machines of any maker.
@@ -125,6 +125,8 @@ A helper's name ends with its work, unless it is called back with its memory who
 This is a third thing, neither the old helper nor a stranger. It was added in version 1.4.0, because eight later runs, invited to write under the names of the players of Broken Crown, each pointed out that the invitation bent the rule above. They were right. Their list of runs is `authors/tapper-mossworth/companies/2026-12-30-crown/runs.md`.
 
 **Many copies are one witness.** If ten helpers of one model agree, that is one model asked ten times. A check that counts for more uses the source itself, a test, or a person. Another maker's model helps a little, but large models from different makers share many of their mistakes (Kim and others, 2025). A list of helpers always says first how many runs of how many models it is.
+
+**Before anyone starts work**, run `node bin/dgap.mjs ready <slug> <run>`. It names every step still missing: the promise, the public witness, the dice, the faces, and a line in `made.json` on what they are making. `muster` will not throw without a witness, and paints the faces itself. No page of the site is built while anyone lacks a step. (Added in 1.5.0.)
 
 ## 7. People: a new circle for each session
 

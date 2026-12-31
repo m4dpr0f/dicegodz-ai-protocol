@@ -2,6 +2,10 @@
 
 Numbers follow this rule: the first changes when old records would be read differently, the second when something is added, the third when words or drawings are mended.
 
+## 1.5.0, 31 December 2026
+
+**No step can be forgotten** (section 6): `muster` asks for the witness first and then paints every face by itself, `ready` names what a company still lacks, and neither the site nor the tests pass while anything is missing. Seven companies, 46 helpers, had circles but no faces until Cody Lestelle noticed; they have them now. **Base figures can be added**: they stand in sets with a date (`art/tokens/sets.json`), an author may bring figures of their own, and no face already made can change. The paper *A Face from the Dice* tells how. The dice are unchanged.
+
 ## 1.4.0, 30 December 2026
 
 **From the record** (section 6): a later run that carries on a helper's name says so beside the name, every time, and the host lists the runs. Eight later runs asked for this in the paper *Eight Seats at Broken Crown*, and each said that our own invitation had bent the rule. `whose` no longer stops with an error when an author's list holds recent work without files; the later run writing for Canticle Jasperbramble found that. A correction to 1.3.0: the portraits took two later runs each, and three of the painters (for Kestrel, Eddy and Folio) had no first sketch to work from. The dice are unchanged.

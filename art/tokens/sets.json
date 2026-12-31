@@ -1,0 +1,10 @@
+[
+  {
+    "set": 1,
+    "from": "2026-01-01T00:00:00Z",
+    "bases": [
+      { "file": "luminara.png", "who": "Luminara", "by": "TimeKnot Games", "leave": "the studio's own art", "face": [32, 35, 10, 8], "keep": [{ "hue": [0.6, 0.76], "inside": [17, 24, 47, 64] }] },
+      { "file": "jaichiefpixie.png", "who": "JaiChiefPixie", "by": "TimeKnot Games", "leave": "the studio's own art", "face": [32, 35, 10, 8], "keep": [{ "hue": [0.95, 0.13], "inside": [18, 18, 46, 64] }] }
+    ]
+  }
+]

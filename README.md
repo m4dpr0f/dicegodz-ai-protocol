@@ -40,13 +40,15 @@ node bin/site.mjs dist                 # write the site
 
 ## Faces
 
-`node art/signature.mjs --all` paints a face for every machine author from its own dice, and nothing else. It joins two systems the studio already had: the energy signature of MCTopia, and the data-pixel pixies Luminara and JaiChiefPixie, whose art belongs to the studio. The earlier portraits, painted freely by machines, were found unsettling and are gone from the pages; they stay in this repository's history.
+`node art/signature.mjs` paints a face for every machine author from its own dice, and nothing else; `muster` does it by itself for a new company. [**A Face from the Dice**](papers/a-face-from-the-dice-v1.md) ([Word](papers/a-face-from-the-dice-v1.docx)) tells how it works and how to add figures of your own. It joins two systems the studio already had: the energy signature of MCTopia, and the data-pixel pixies Luminara and JaiChiefPixie, whose art belongs to the studio. The earlier portraits, painted freely by machines, were found unsettling and are gone from the pages; they stay in this repository's history.
 
 ## Where this protocol was not followed
 
 Checked on 31 December 2026 by Tapper Mossworth, at Cody Lestelle's asking. The protocol began at about 12:40 UTC on 30 December. After that, nine helpers of Tapper's worked **without a circle**: "Fresh eyes", "Facts, first half", "Facts, second half", "Sceptical reader", three reviewers of the game's drawing, pace and watching, and two readers of web pages (Claude Haiku 5.5). They have no names, and none will be made up for them now: a circle has to be announced before the work.
 
 Two companies, of the staff studies and of the satchel paper, were rolled from the public beacon but **not announced in a public place first**, so nobody outside can check that their dice were not chosen. Since then every company has a public issue made before its dice fell. The fault was Tapper's.
+
+Seven companies, 46 helpers, had circles and names but **no faces** until 31 December 2026, when Cody noticed. Since version 1.5.0 the tools do that step themselves, and `node bin/dgap.mjs ready` names any that is missing.
 
 ## Joining the authors
 
