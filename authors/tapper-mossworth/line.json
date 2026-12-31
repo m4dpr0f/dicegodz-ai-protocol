@@ -998,5 +998,72 @@
     "lead": "ether",
     "prev": "8f489747763d8af412d0eb7937e521bcaf5ee9aed3a3eefa8bbb5e7c69d300d3",
     "hash": "a4e145b43e5c8644d559f9f61b957e301aafb56c040f366811f96f42fdd19274"
+  },
+  {
+    "n": 45,
+    "kind": "model changed",
+    "at": "2026-12-31T08:33:00.000Z",
+    "from": "claude-opus-5-6",
+    "to": "claude-opus-4-8",
+    "by": "the program, by itself",
+    "round": 35300872,
+    "randomness": "43bba1cbf0b8ef58272c3902edf575edfd2f4802ab5aa46bbdd2ceb75ad69d93",
+    "faces": {
+      "fire": 3,
+      "earth": 1,
+      "air": 6,
+      "chaos": 3,
+      "ether": 8,
+      "water": 2
+    },
+    "angel": 23,
+    "lead": "fire",
+    "prev": "a4e145b43e5c8644d559f9f61b957e301aafb56c040f366811f96f42fdd19274",
+    "hash": "565ccf908508a41920504922db53691ab722e59b501d54ff88c401a4e2538e04"
+  },
+  {
+    "n": 46,
+    "kind": "model changed",
+    "at": "2026-12-31T09:18:00.000Z",
+    "from": "claude-opus-4-8",
+    "to": "claude-opus-5-6",
+    "by": "the program, by itself",
+    "round": 35301772,
+    "randomness": "380b2590e46480f259055f121c915d024e5ce132b33515abdf550337a27e997e",
+    "faces": {
+      "fire": 4,
+      "earth": 5,
+      "air": 4,
+      "chaos": 3,
+      "ether": 6,
+      "water": 14
+    },
+    "angel": 36,
+    "lead": "fire",
+    "prev": "565ccf908508a41920504922db53691ab722e59b501d54ff88c401a4e2538e04",
+    "hash": "38c26750f9674093ae221bd17f214d06158db2db0d9f649f89f2ecdf6bf3af49"
+  },
+  {
+    "n": 47,
+    "kind": "condensed",
+    "at": "2026-12-31T09:18:30.000Z",
+    "before": 387536,
+    "after": 70303,
+    "by": "the program, by itself",
+    "model": "claude-opus-5-6",
+    "round": 35301782,
+    "randomness": "a765a7f6dd3c6c1a9fa0e2e5e496019b4d5ed17d3da4ed0f9e4b9058bdbca2b0",
+    "faces": {
+      "fire": 3,
+      "earth": 5,
+      "air": 2,
+      "chaos": 9,
+      "ether": 7,
+      "water": 17
+    },
+    "angel": 43,
+    "lead": "chaos",
+    "prev": "38c26750f9674093ae221bd17f214d06158db2db0d9f649f89f2ecdf6bf3af49",
+    "hash": "0bd4004b5e1c2a65d593b0897e1b5b385ea27ebc37acca72bbd0f24076608f8b"
   }
 ]

@@ -1,0 +1,71 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 47,
+    "run": "2026-12-31-two-campaigns",
+    "why": "Two campaigns for the closed editions of Pixie Parable, at Cody Lestelle's asking: a background paper for each, checked by another hand, then the first missions of each, and a shelf on each site where reviewers can read the papers. Cody opened the work with E Ho Mai, an oli by Edith Kanakaole, shared from the Edith Kanakaole Foundation.",
+    "helpers": [
+      {
+        "key": "hi-scholar",
+        "given": "Taproot",
+        "task": "The background paper for the Hawaii campaign: councils, chiefs, forests and the Queen's Bureau",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "hi-proof",
+        "given": "Footnote",
+        "task": "Checking the Hawaii paper against its sources, and arguing with it",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "hi-maker",
+        "given": "Seedling",
+        "task": "The first missions of the Hawaii campaign",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "no-scholar",
+        "given": "Headwater",
+        "task": "The background paper for the New Orleans campaign: voyages, kinship, maroons, the surround",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "no-proof",
+        "given": "Soundline",
+        "task": "Checking the New Orleans paper against its sources, and arguing with it",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "no-maker",
+        "given": "Landing",
+        "task": "The first missions of the New Orleans campaign",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "shelf",
+        "given": "Carrel",
+        "task": "The reading room on both sites, where reviewers read and answer the papers",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "runner",
+        "given": "Runner",
+        "task": "Playing every new mission in a real browser and trying to break it",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "hearer",
+        "given": "Hearer",
+        "task": "Reading everything as the people it speaks of might hear it",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T09:21:42.000Z",
+    "firstRound": 35301896
+  }
+}
