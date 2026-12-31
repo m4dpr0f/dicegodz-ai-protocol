@@ -1,0 +1,59 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 51,
+    "run": "2026-12-31-diamonds",
+    "why": "Every blox a diamond: at Cody Lestelle's asking, the strategy game in Dice Godz: The Legend of Halfball is won only by playing Halfball. The company makes the diamonds, the stadiums that grow and are never destroyed, the wall field beside the distance field, rivals who can play, and the match on screen, and then tries to break it. The rules of Halfball are by Thomas Cosmo Harper and Cody Lestelle.",
+    "helpers": [
+      {
+        "key": "field",
+        "given": "Fairpole",
+        "task": "The two fields: one table of odds for the distance game and the wall game, shared by the lane and the diamonds",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "rule",
+        "given": "Homeplate",
+        "task": "The rule: diamonds, matches, investing, and the one way to win",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "rivals",
+        "given": "Bullpen",
+        "task": "Written-rule rivals who train players, choose their matches and invest, and the machine games that measure it all",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "page",
+        "given": "Bleacher",
+        "task": "The match and the diamonds on screen, for a phone, a desk and a keyboard",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "art",
+        "given": "Bunting",
+        "task": "The stadiums, level by level, and the ballplayers",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "critic",
+        "given": "Backstop",
+        "task": "Trying to break the rule: unfair odds, lost diamonds, games that never end",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "stranger",
+        "given": "Walkon",
+        "task": "Playing it as a stranger who has never heard of Halfball",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T10:41:02.000Z",
+    "firstRound": 35303483
+  }
+}
