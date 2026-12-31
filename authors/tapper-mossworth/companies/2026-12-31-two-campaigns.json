@@ -67,5 +67,3274 @@
     "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
     "written": "2026-12-31T09:21:42.000Z",
     "firstRound": 35301896
+  },
+  "announcementHash": "1f8c27648211dc2b48c10c3080db257a094dbb5a440d010f44a2fb6e32aaf1c1",
+  "rounds": [
+    {
+      "round": 35301896,
+      "randomness": "260fc07cb0ebef289abf935dc6ae41df8d8c15d84b8f8c824acf7d25249c3356",
+      "signature": "a814f99d3c9883be5d4fc8f3dbd500a080c832b1782959517d536c12cb52136ea1fa338c7bdf417b7721e44321195a99"
+    },
+    {
+      "round": 35301897,
+      "randomness": "5e1bc71f6ba14d79e0635a913aae211726c24c02d71272d7cf9fb71a52d15197",
+      "signature": "938d7a6870813fd1bc632a7b00e5524ee6555cc101254cc8e7bc2ae3a074db5dc26cc5a2cfc4ded07db90fb62527e646"
+    },
+    {
+      "round": 35301898,
+      "randomness": "3a6114605076d05c9aee77f35d15e0fdd12beeb9c775b12a84ec9139c6d64ec5",
+      "signature": "a41606e86a4a62a75bae0bc9c4041bf3d3d47ff9e24e67a6e3d71786a0e568968963cae8145990b993980568e5684b00"
+    },
+    {
+      "round": 35301899,
+      "randomness": "07e0b0908069aa6bf38bf8ce325f851719248d91fd3f3e5f9760b6a736ff68d7",
+      "signature": "a813023af766a7ee8c0189052cc329a94fa6e694ea79034c0128a67e5d189a595feac224f2fa8bf3f67179d34469ab79"
+    },
+    {
+      "round": 35301900,
+      "randomness": "88deb7210a134b32264cb5ec21a7eb1f9bd50a30d3179ee7c180952f4e8e2197",
+      "signature": "8a2d522d26866245f0caac6f9da8631f932f84c71526b33b37110c737ebfe651c8a5c9751672c5edd3ecdd49a4157b13"
+    },
+    {
+      "round": 35301901,
+      "randomness": "52c78d38797d48f81f339bd2f2b902ade8d5663df5581473ed67b62920466f5d",
+      "signature": "a165e63d81b710cec77f2101f0e1acf25b45d0b1247950067838106ace018657dd6c4475e9dd2331866994a7e7e45083"
+    },
+    {
+      "round": 35301902,
+      "randomness": "231095b5fc392ba3a27be7de85b13aac104bb233688514c333977a29a2413cbd",
+      "signature": "b23eacba887cf0c37b543673e28eaa627c7cfb28cbf13283d2948807cf54526a1f0f863236c53ced754ae7314d286b3a"
+    },
+    {
+      "round": 35301903,
+      "randomness": "542ed6d20e90e30dafd5f06f94a9478da0faa96dd5a4c18d51f68188028f581b",
+      "signature": "ad64a41ae960902969b38032a57542a4abc3e6f7e0a6c137e41d4b76e4b883ea13f9acddf5e01742d720a22b7e415ea2"
+    },
+    {
+      "round": 35301904,
+      "randomness": "1c620751f10cb2f518750ef782afda12e34da33d3df712e373fd5623ae7d9731",
+      "signature": "88a18ebde92f20d5a6a28f14d108937a29a6532ba026df97ea737868ebd065cc462cae32e74278f31ce88448904d2ed0"
+    },
+    {
+      "round": 35301905,
+      "randomness": "4e1af3ac414090247ee4799cb188c065214b98292339e67faa506531784da021",
+      "signature": "b04b8376c545761ef567a3ab7bf26b424624ec87ab259d810c6563d0f63866f445cd45db97c647d3bbc48afa43aafc43"
+    },
+    {
+      "round": 35301906,
+      "randomness": "2d880b2838108eaf4261d62160774c56794bb7cc818d13ba89006aca924c5770",
+      "signature": "a61235fb63bac60fee782422a9c0380b2505a78b599a057d1b3739b525aaea28a9533e6f7a631ff156da9266616f1215"
+    },
+    {
+      "round": 35301907,
+      "randomness": "ec403b0b37bb0f553fdbc51d350904e39d2bc68706f23483ba5947eee3a46315",
+      "signature": "af3bd63a219d6b5714fdef5ad3aa1d2f06a64fe480141e1764727a14bb94b72d2ed2beeec8ade177a51399b9787ecb81"
+    },
+    {
+      "round": 35301908,
+      "randomness": "823d23bd3a57d3dac6c75dddb8066e2314a2174821949acf4fa65621a36f0e0a",
+      "signature": "86d05056e3da78ddd2161ae080af57e89e583de34ba0c40ad5f29e18281b4c131ab5863b548c6360b36d2d463399388c"
+    },
+    {
+      "round": 35301909,
+      "randomness": "aebb9264628974f3cf12114d5932e16486dbe72d1dac01eaaf66dc0b3996edf9",
+      "signature": "89bdfe98ca7c1cf38e9f1116ad2746fc7552fe6734d04b2fbabb2735087e96fee5f2d5edd1baed4fff38b51bf3673889"
+    },
+    {
+      "round": 35301910,
+      "randomness": "f761eb2c119646561223fdae9180e73b55c7d421e544b65dc19dbaf52cb8ab81",
+      "signature": "8f81b0ec6188eea838dc20083ad0eb6cfc113e06651f3d6fb9de9ef46c0666df7d8c4b223b1e1fd8827f0eecd1c0cdc7"
+    },
+    {
+      "round": 35301911,
+      "randomness": "4a7d3bc1765ce1ebb0c97b4ea49fcb8b4a62fcb95eba33700ab8def3779ed650",
+      "signature": "8ea1fe244d5aae132a4de28b5c23c805198681658b20420c4b4667cd1ff1a235b10ad752d8f093bc822b8414f0c5f32c"
+    },
+    {
+      "round": 35301912,
+      "randomness": "b3c741b93927e1da70ae2294d1747059a2215eada91eeafbab5236077ca93502",
+      "signature": "8ca88c2732bbb7020a1423313852275884dde9210b6ce57bf2c600a52dc10bdf2875084a3afca124d9a97328545745e3"
+    },
+    {
+      "round": 35301913,
+      "randomness": "77baebcaf0b464e861f751c79e50a44314b8fe8bd79552af1b5392a1138679a0",
+      "signature": "b2b23c16b23ad8afe16794057153c767b786919561fe85f532d8ea28a200fdb4576c9c9e140e1bd44de9596e82a4e745"
+    },
+    {
+      "round": 35301914,
+      "randomness": "b354ab0849d739e273af21994c57ac64e64ad403fc0ef2a6ccc01e05db7d6379",
+      "signature": "8c0bdb664ca4b917286c78f1b4e58d7b25f381f22ce523d6dcfee18658145e14255298a6ea92d65091d646029eded778"
+    }
+  ],
+  "members": [
+    {
+      "key": "hi-scholar",
+      "given": "Taproot",
+      "task": "The background paper for the Hawaii campaign: councils, chiefs, forests and the Queen's Bureau",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 8,
+            "chaos": 2,
+            "ether": 4,
+            "water": 19
+          },
+          "angel": 38,
+          "ghost": false,
+          "end": 38,
+          "letter": "C",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 4,
+            "earth": 3,
+            "air": 7,
+            "chaos": 8,
+            "ether": 4,
+            "water": 1
+          },
+          "angel": 27,
+          "ghost": false,
+          "end": 65,
+          "letter": "E",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 2,
+            "earth": 1,
+            "air": 6,
+            "chaos": 1,
+            "ether": 3,
+            "water": 20
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 98,
+          "letter": "G",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 4,
+            "chaos": 7,
+            "ether": 12,
+            "water": 2
+          },
+          "angel": 30,
+          "ghost": false,
+          "end": 128,
+          "letter": "I",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 3,
+            "earth": 1,
+            "air": 6,
+            "chaos": 1,
+            "ether": 7,
+            "water": 15
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 161,
+          "letter": "K",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 4,
+            "earth": 4,
+            "air": 4,
+            "chaos": 3,
+            "ether": 12,
+            "water": 10
+          },
+          "angel": 37,
+          "ghost": false,
+          "end": 198,
+          "letter": "N",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 1,
+            "earth": 4,
+            "air": 5,
+            "chaos": 5,
+            "ether": 11,
+            "water": 5
+          },
+          "angel": 31,
+          "ghost": false,
+          "end": 229,
+          "letter": "P",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 3,
+            "earth": 3,
+            "air": 8,
+            "chaos": 6,
+            "ether": 4,
+            "water": 2
+          },
+          "angel": 26,
+          "ghost": false,
+          "end": 255,
+          "letter": "Q",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 3,
+            "earth": 4,
+            "air": 6,
+            "chaos": 4,
+            "ether": 4,
+            "water": 9
+          },
+          "angel": 30,
+          "ghost": false,
+          "end": 285,
+          "letter": "S",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 1,
+            "chaos": 2,
+            "ether": 9,
+            "water": 19
+          },
+          "angel": 41,
+          "ghost": false,
+          "end": 326,
+          "letter": "V",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "fire": 4,
+            "earth": 2,
+            "air": 6,
+            "chaos": 10,
+            "ether": 10,
+            "water": 3
+          },
+          "angel": 35,
+          "ghost": true,
+          "end": 326,
+          "letter": null,
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 8,
+            "chaos": 9,
+            "ether": 4,
+            "water": 18
+          },
+          "angel": 49,
+          "ghost": true,
+          "end": 326,
+          "letter": null,
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        },
+        {
+          "n": 13,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 1,
+            "chaos": 7,
+            "ether": 8,
+            "water": 2
+          },
+          "angel": 28,
+          "ghost": false,
+          "end": 354,
+          "letter": "X",
+          "round": 35301908,
+          "at": "2026-12-31T09:24:48.000Z"
+        },
+        {
+          "n": 14,
+          "faces": {
+            "earth": 6
+          },
+          "angel": 6,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301909,
+          "at": "2026-12-31T09:24:51.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301910,
+        "at": "2026-12-31T09:24:54.000Z",
+        "order": 99,
+        "coin": 1
+      },
+      "result": {
+        "kept": 12,
+        "ghosts": 2,
+        "elements": {
+          "fire": {
+            "T": 34,
+            "P": 48,
+            "share": 0.7083333333333334,
+            "essential": 0.2190721649484536,
+            "score": 9
+          },
+          "earth": {
+            "T": 42,
+            "P": 72,
+            "share": 0.5833333333333334,
+            "essential": 0.18041237113402062,
+            "score": 8
+          },
+          "air": {
+            "T": 56,
+            "P": 96,
+            "share": 0.5833333333333334,
+            "essential": 0.18041237113402062,
+            "score": 8
+          },
+          "chaos": {
+            "T": 46,
+            "P": 120,
+            "share": 0.38333333333333336,
+            "essential": 0.11855670103092784,
+            "score": 5
+          },
+          "ether": {
+            "T": 78,
+            "P": 144,
+            "share": 0.5416666666666666,
+            "essential": 0.16752577319587628,
+            "score": 7
+          },
+          "water": {
+            "T": 104,
+            "P": 240,
+            "share": 0.43333333333333335,
+            "essential": 0.13402061855670103,
+            "score": 6
+          }
+        },
+        "opulence": 3.2333333333333334,
+        "karma": 0.5,
+        "points": 5,
+        "bonus": {
+          "fire": 2,
+          "earth": 1,
+          "air": 1,
+          "chaos": 0,
+          "ether": 1,
+          "water": 0
+        },
+        "score": {
+          "fire": 11,
+          "earth": 9,
+          "air": 9,
+          "chaos": 5,
+          "ether": 8,
+          "water": 6
+        },
+        "lead": [
+          "fire",
+          "earth",
+          "air",
+          "ether",
+          "water",
+          "chaos"
+        ],
+        "actions": 10,
+        "phenomenon": {
+          "no": 37,
+          "name": "Galactic Fortress",
+          "of": [
+            "fire",
+            "earth",
+            "air",
+            "ether"
+          ]
+        },
+        "name": {
+          "surname": "Embervine",
+          "halves": [
+            {
+              "el": "fire",
+              "throw": 2,
+              "face": 4,
+              "end": 65,
+              "letter": "E",
+              "word": "Ember"
+            },
+            {
+              "el": "earth",
+              "throw": 10,
+              "face": 6,
+              "end": 326,
+              "letter": "V",
+              "word": "Vine"
+            }
+          ]
+        },
+        "quests": [
+          {
+            "throw": 11,
+            "el": "fire",
+            "face": 4,
+            "imbalance": "Excess of passion, energy, or aggression",
+            "quest": "Mediate a conflict between two civilizations"
+          },
+          {
+            "throw": 11,
+            "el": "earth",
+            "face": 2,
+            "imbalance": "Overabundance of material possessions or stagnation",
+            "quest": "Organize a grand feast or festival"
+          },
+          {
+            "throw": 11,
+            "el": "air",
+            "face": 6,
+            "imbalance": "Overthinking, indecision, or lack of grounding",
+            "quest": "Establish a school or university"
+          },
+          {
+            "throw": 11,
+            "el": "chaos",
+            "face": 10,
+            "imbalance": "Overcomplication, confusion, or miscommunication",
+            "quest": "Solve a complex riddle or mystery"
+          },
+          {
+            "throw": 11,
+            "el": "ether",
+            "face": 10,
+            "imbalance": "Disconnection from reality or imbalance in spirituality",
+            "quest": "Construct a temple or place of worship"
+          },
+          {
+            "throw": 11,
+            "el": "water",
+            "face": 3,
+            "imbalance": "Emotional instability or disconnection from emotions",
+            "quest": "Host a ceremony of reconciliation or healing"
+          },
+          {
+            "throw": 12,
+            "el": "fire",
+            "face": 4,
+            "imbalance": "Excess of passion, energy, or aggression",
+            "quest": "Mediate a conflict between two civilizations"
+          },
+          {
+            "throw": 12,
+            "el": "earth",
+            "face": 6,
+            "imbalance": "Overabundance of material possessions or stagnation",
+            "quest": "Organize a grand feast or festival"
+          },
+          {
+            "throw": 12,
+            "el": "air",
+            "face": 8,
+            "imbalance": "Overthinking, indecision, or lack of grounding",
+            "quest": "Establish a school or university"
+          },
+          {
+            "throw": 12,
+            "el": "chaos",
+            "face": 9,
+            "imbalance": "Overcomplication, confusion, or miscommunication",
+            "quest": "Solve a complex riddle or mystery"
+          },
+          {
+            "throw": 12,
+            "el": "ether",
+            "face": 4,
+            "imbalance": "Disconnection from reality or imbalance in spirituality",
+            "quest": "Construct a temple or place of worship"
+          },
+          {
+            "throw": 12,
+            "el": "water",
+            "face": 18,
+            "imbalance": "Emotional instability or disconnection from emotions",
+            "quest": "Host a ceremony of reconciliation or healing"
+          }
+        ]
+      },
+      "name": "Taproot Embervine"
+    },
+    {
+      "key": "hi-proof",
+      "given": "Footnote",
+      "task": "Checking the Hawaii paper against its sources, and arguing with it",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 8,
+            "chaos": 4,
+            "ether": 2,
+            "water": 1
+          },
+          "angel": 20,
+          "ghost": false,
+          "end": 20,
+          "letter": "B",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 2,
+            "earth": 2,
+            "air": 3,
+            "chaos": 3,
+            "ether": 12,
+            "water": 1
+          },
+          "angel": 23,
+          "ghost": false,
+          "end": 43,
+          "letter": "C",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 1,
+            "earth": 6,
+            "air": 3,
+            "chaos": 4,
+            "ether": 9,
+            "water": 15
+          },
+          "angel": 38,
+          "ghost": false,
+          "end": 81,
+          "letter": "F",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 3,
+            "chaos": 9,
+            "ether": 5,
+            "water": 2
+          },
+          "angel": 29,
+          "ghost": false,
+          "end": 110,
+          "letter": "H",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 3,
+            "earth": 5,
+            "air": 3,
+            "chaos": 5,
+            "ether": 11,
+            "water": 13
+          },
+          "angel": 40,
+          "ghost": false,
+          "end": 150,
+          "letter": "J",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 7,
+            "chaos": 2,
+            "ether": 7,
+            "water": 7
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 183,
+          "letter": "M",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 1,
+            "chaos": 10,
+            "ether": 3,
+            "water": 2
+          },
+          "angel": 26,
+          "ghost": false,
+          "end": 209,
+          "letter": "N",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 2,
+            "earth": 4,
+            "air": 2,
+            "chaos": 4,
+            "ether": 8,
+            "water": 18
+          },
+          "angel": 38,
+          "ghost": false,
+          "end": 247,
+          "letter": "Q",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 4,
+            "earth": 1,
+            "air": 7,
+            "chaos": 2,
+            "ether": 1,
+            "water": 16
+          },
+          "angel": 31,
+          "ghost": false,
+          "end": 278,
+          "letter": "S",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 1,
+            "earth": 5,
+            "air": 1,
+            "chaos": 10,
+            "ether": 4,
+            "water": 19
+          },
+          "angel": 40,
+          "ghost": false,
+          "end": 318,
+          "letter": "V",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "fire": 3,
+            "earth": 5,
+            "air": 1,
+            "chaos": 3,
+            "ether": 4,
+            "water": 17
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 351,
+          "letter": "X",
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "air": 1
+          },
+          "angel": 1,
+          "ghost": false,
+          "end": 352,
+          "letter": "X",
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        },
+        {
+          "n": 13,
+          "faces": {
+            "air": 1
+          },
+          "angel": 1,
+          "ghost": false,
+          "end": 353,
+          "letter": "X",
+          "round": 35301908,
+          "at": "2026-12-31T09:24:48.000Z"
+        },
+        {
+          "n": 14,
+          "faces": {
+            "earth": 5
+          },
+          "angel": 5,
+          "ghost": false,
+          "end": 358,
+          "letter": "X",
+          "round": 35301909,
+          "at": "2026-12-31T09:24:51.000Z"
+        },
+        {
+          "n": 15,
+          "faces": {
+            "fire": 3
+          },
+          "angel": 3,
+          "ghost": true,
+          "end": 358,
+          "letter": null,
+          "round": 35301910,
+          "at": "2026-12-31T09:24:54.000Z"
+        },
+        {
+          "n": 16,
+          "faces": {
+            "fire": 4
+          },
+          "angel": 4,
+          "ghost": true,
+          "end": 358,
+          "letter": null,
+          "round": 35301911,
+          "at": "2026-12-31T09:24:57.000Z"
+        },
+        {
+          "n": 17,
+          "faces": {
+            "fire": 3
+          },
+          "angel": 3,
+          "ghost": true,
+          "end": 358,
+          "letter": null,
+          "round": 35301912,
+          "at": "2026-12-31T09:25:00.000Z"
+        },
+        {
+          "n": 18,
+          "faces": {
+            "fire": 2
+          },
+          "angel": 2,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301913,
+          "at": "2026-12-31T09:25:03.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301914,
+        "at": "2026-12-31T09:25:06.000Z",
+        "order": 58,
+        "coin": 1
+      },
+      "result": {
+        "kept": 15,
+        "ghosts": 3,
+        "elements": {
+          "fire": {
+            "T": 33,
+            "P": 60,
+            "share": 0.55,
+            "essential": 0.21230967188505256,
+            "score": 9
+          },
+          "earth": {
+            "T": 53,
+            "P": 90,
+            "share": 0.5888888888888889,
+            "essential": 0.22732146686682395,
+            "score": 10
+          },
+          "air": {
+            "T": 41,
+            "P": 120,
+            "share": 0.3416666666666667,
+            "essential": 0.13188934162556296,
+            "score": 6
+          },
+          "chaos": {
+            "T": 56,
+            "P": 150,
+            "share": 0.37333333333333335,
+            "essential": 0.14411323182500538,
+            "score": 6
+          },
+          "ether": {
+            "T": 66,
+            "P": 180,
+            "share": 0.36666666666666664,
+            "essential": 0.1415397812567017,
+            "score": 6
+          },
+          "water": {
+            "T": 111,
+            "P": 300,
+            "share": 0.37,
+            "essential": 0.14282650654085352,
+            "score": 6
+          }
+        },
+        "opulence": 2.5905555555555555,
+        "karma": 0.4,
+        "points": 4,
+        "bonus": {
+          "fire": 2,
+          "earth": 2,
+          "air": 0,
+          "chaos": 0,
+          "ether": 0,
+          "water": 0
+        },
+        "score": {
+          "fire": 11,
+          "earth": 12,
+          "air": 6,
+          "chaos": 6,
+          "ether": 6,
+          "water": 6
+        },
+        "lead": [
+          "earth",
+          "fire",
+          "chaos",
+          "water",
+          "ether",
+          "air"
+        ],
+        "actions": 8,
+        "phenomenon": {
+          "no": 1,
+          "name": "Magma Flow",
+          "of": [
+            "fire",
+            "earth"
+          ]
+        },
+        "name": {
+          "surname": "Fernhearth",
+          "halves": [
+            {
+              "el": "earth",
+              "throw": 3,
+              "face": 6,
+              "end": 81,
+              "letter": "F",
+              "word": "Fern"
+            },
+            {
+              "el": "fire",
+              "throw": 4,
+              "face": 4,
+              "end": 110,
+              "letter": "H",
+              "word": "Hearth"
+            }
+          ]
+        },
+        "quests": [
+          {
+            "throw": 15,
+            "el": "fire",
+            "face": 3,
+            "imbalance": "Excess of passion, energy, or aggression",
+            "quest": "Mediate a conflict between two civilizations"
+          },
+          {
+            "throw": 16,
+            "el": "fire",
+            "face": 4,
+            "imbalance": "Excess of passion, energy, or aggression",
+            "quest": "Mediate a conflict between two civilizations"
+          },
+          {
+            "throw": 17,
+            "el": "fire",
+            "face": 3,
+            "imbalance": "Excess of passion, energy, or aggression",
+            "quest": "Mediate a conflict between two civilizations"
+          }
+        ]
+      },
+      "name": "Footnote Fernhearth"
+    },
+    {
+      "key": "hi-maker",
+      "given": "Seedling",
+      "task": "The first missions of the Hawaii campaign",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 4,
+            "earth": 3,
+            "air": 8,
+            "chaos": 3,
+            "ether": 5,
+            "water": 11
+          },
+          "angel": 34,
+          "ghost": false,
+          "end": 34,
+          "letter": "C",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 2,
+            "earth": 4,
+            "air": 2,
+            "chaos": 8,
+            "ether": 12,
+            "water": 16
+          },
+          "angel": 44,
+          "ghost": false,
+          "end": 78,
+          "letter": "F",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 3,
+            "earth": 1,
+            "air": 1,
+            "chaos": 9,
+            "ether": 5,
+            "water": 18
+          },
+          "angel": 37,
+          "ghost": false,
+          "end": 115,
+          "letter": "H",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 1,
+            "chaos": 1,
+            "ether": 3,
+            "water": 1
+          },
+          "angel": 16,
+          "ghost": false,
+          "end": 131,
+          "letter": "I",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 2,
+            "earth": 5,
+            "air": 7,
+            "chaos": 9,
+            "ether": 4,
+            "water": 3
+          },
+          "angel": 30,
+          "ghost": false,
+          "end": 161,
+          "letter": "K",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 3,
+            "earth": 3,
+            "air": 3,
+            "chaos": 2,
+            "ether": 4,
+            "water": 8
+          },
+          "angel": 23,
+          "ghost": false,
+          "end": 184,
+          "letter": "M",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 1,
+            "earth": 4,
+            "air": 4,
+            "chaos": 7,
+            "ether": 10,
+            "water": 10
+          },
+          "angel": 36,
+          "ghost": false,
+          "end": 220,
+          "letter": "O",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 1,
+            "earth": 4,
+            "air": 2,
+            "chaos": 3,
+            "ether": 4,
+            "water": 19
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 253,
+          "letter": "Q",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 1,
+            "earth": 2,
+            "air": 3,
+            "chaos": 5,
+            "ether": 10,
+            "water": 18
+          },
+          "angel": 39,
+          "ghost": false,
+          "end": 292,
+          "letter": "T",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 1,
+            "earth": 3,
+            "air": 3,
+            "chaos": 9,
+            "ether": 1,
+            "water": 13
+          },
+          "angel": 30,
+          "ghost": false,
+          "end": 322,
+          "letter": "V",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "fire": 1,
+            "earth": 6,
+            "air": 4,
+            "chaos": 2,
+            "ether": 9,
+            "water": 12
+          },
+          "angel": 34,
+          "ghost": false,
+          "end": 356,
+          "letter": "X",
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "fire": 4
+          },
+          "angel": 4,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301908,
+        "at": "2026-12-31T09:24:48.000Z",
+        "order": 54,
+        "coin": 2
+      },
+      "result": {
+        "kept": 12,
+        "ghosts": 0,
+        "elements": {
+          "fire": {
+            "T": 27,
+            "P": 48,
+            "share": 0.5625,
+            "essential": 0.18663594470046083,
+            "score": 8
+          },
+          "earth": {
+            "T": 41,
+            "P": 72,
+            "share": 0.5694444444444444,
+            "essential": 0.1889400921658986,
+            "score": 8
+          },
+          "air": {
+            "T": 38,
+            "P": 96,
+            "share": 0.3958333333333333,
+            "essential": 0.1313364055299539,
+            "score": 6
+          },
+          "chaos": {
+            "T": 58,
+            "P": 120,
+            "share": 0.48333333333333334,
+            "essential": 0.16036866359447005,
+            "score": 7
+          },
+          "ether": {
+            "T": 67,
+            "P": 144,
+            "share": 0.4652777777777778,
+            "essential": 0.1543778801843318,
+            "score": 6
+          },
+          "water": {
+            "T": 129,
+            "P": 240,
+            "share": 0.5375,
+            "essential": 0.1783410138248848,
+            "score": 7
+          }
+        },
+        "opulence": 3.013888888888889,
+        "karma": 0.5,
+        "points": 5,
+        "bonus": {
+          "fire": 2,
+          "earth": 2,
+          "air": 0,
+          "chaos": 0,
+          "ether": 0,
+          "water": 1
+        },
+        "score": {
+          "fire": 10,
+          "earth": 10,
+          "air": 6,
+          "chaos": 7,
+          "ether": 6,
+          "water": 8
+        },
+        "lead": [
+          "earth",
+          "fire",
+          "water",
+          "chaos",
+          "ether",
+          "air"
+        ],
+        "actions": 8,
+        "phenomenon": {
+          "no": 17,
+          "name": "Geothermal Geyser",
+          "of": [
+            "fire",
+            "earth",
+            "water"
+          ]
+        },
+        "name": {
+          "surname": "Ivycinder",
+          "halves": [
+            {
+              "el": "earth",
+              "throw": 4,
+              "face": 6,
+              "end": 131,
+              "letter": "I",
+              "word": "Ivy"
+            },
+            {
+              "el": "fire",
+              "throw": 1,
+              "face": 4,
+              "end": 34,
+              "letter": "C",
+              "word": "Cinder"
+            }
+          ]
+        },
+        "quests": []
+      },
+      "name": "Seedling Ivycinder"
+    },
+    {
+      "key": "no-scholar",
+      "given": "Headwater",
+      "task": "The background paper for the New Orleans campaign: voyages, kinship, maroons, the surround",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 3,
+            "earth": 1,
+            "air": 8,
+            "chaos": 3,
+            "ether": 6,
+            "water": 3
+          },
+          "angel": 24,
+          "ghost": false,
+          "end": 24,
+          "letter": "B",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 4,
+            "earth": 3,
+            "air": 3,
+            "chaos": 9,
+            "ether": 3,
+            "water": 8
+          },
+          "angel": 30,
+          "ghost": false,
+          "end": 54,
+          "letter": "D",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 4,
+            "earth": 4,
+            "air": 6,
+            "chaos": 5,
+            "ether": 9,
+            "water": 7
+          },
+          "angel": 35,
+          "ghost": false,
+          "end": 89,
+          "letter": "F",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 2,
+            "earth": 4,
+            "air": 3,
+            "chaos": 4,
+            "ether": 5,
+            "water": 4
+          },
+          "angel": 22,
+          "ghost": false,
+          "end": 111,
+          "letter": "H",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 8,
+            "chaos": 5,
+            "ether": 5,
+            "water": 18
+          },
+          "angel": 41,
+          "ghost": false,
+          "end": 152,
+          "letter": "K",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 4,
+            "earth": 3,
+            "air": 6,
+            "chaos": 5,
+            "ether": 10,
+            "water": 6
+          },
+          "angel": 34,
+          "ghost": false,
+          "end": 186,
+          "letter": "M",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 1,
+            "earth": 4,
+            "air": 7,
+            "chaos": 8,
+            "ether": 6,
+            "water": 2
+          },
+          "angel": 28,
+          "ghost": false,
+          "end": 214,
+          "letter": "O",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 2,
+            "earth": 3,
+            "air": 1,
+            "chaos": 10,
+            "ether": 1,
+            "water": 10
+          },
+          "angel": 27,
+          "ghost": false,
+          "end": 241,
+          "letter": "Q",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 3,
+            "chaos": 7,
+            "ether": 7,
+            "water": 13
+          },
+          "angel": 35,
+          "ghost": false,
+          "end": 276,
+          "letter": "S",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 3,
+            "earth": 4,
+            "air": 5,
+            "chaos": 5,
+            "ether": 10,
+            "water": 18
+          },
+          "angel": 45,
+          "ghost": false,
+          "end": 321,
+          "letter": "V",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "fire": 3,
+            "earth": 1,
+            "air": 8,
+            "chaos": 2,
+            "ether": 6,
+            "water": 16
+          },
+          "angel": 36,
+          "ghost": false,
+          "end": 357,
+          "letter": "X",
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "fire": 3
+          },
+          "angel": 3,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301908,
+        "at": "2026-12-31T09:24:48.000Z",
+        "order": 64,
+        "coin": 2
+      },
+      "result": {
+        "kept": 12,
+        "ghosts": 0,
+        "elements": {
+          "fire": {
+            "T": 35,
+            "P": 48,
+            "share": 0.7291666666666666,
+            "essential": 0.22796352583586627,
+            "score": 10
+          },
+          "earth": {
+            "T": 31,
+            "P": 72,
+            "share": 0.4305555555555556,
+            "essential": 0.13460703430308293,
+            "score": 6
+          },
+          "air": {
+            "T": 58,
+            "P": 96,
+            "share": 0.6041666666666666,
+            "essential": 0.18888406426400348,
+            "score": 8
+          },
+          "chaos": {
+            "T": 63,
+            "P": 120,
+            "share": 0.525,
+            "essential": 0.16413373860182373,
+            "score": 7
+          },
+          "ether": {
+            "T": 68,
+            "P": 144,
+            "share": 0.4722222222222222,
+            "essential": 0.14763352149370387,
+            "score": 6
+          },
+          "water": {
+            "T": 105,
+            "P": 240,
+            "share": 0.4375,
+            "essential": 0.13677811550151975,
+            "score": 6
+          }
+        },
+        "opulence": 3.198611111111111,
+        "karma": 0.5,
+        "points": 5,
+        "bonus": {
+          "fire": 3,
+          "earth": 0,
+          "air": 2,
+          "chaos": 0,
+          "ether": 0,
+          "water": 0
+        },
+        "score": {
+          "fire": 13,
+          "earth": 6,
+          "air": 10,
+          "chaos": 7,
+          "ether": 6,
+          "water": 6
+        },
+        "lead": [
+          "fire",
+          "air",
+          "chaos",
+          "ether",
+          "water",
+          "earth"
+        ],
+        "actions": 11,
+        "phenomenon": {
+          "no": 2,
+          "name": "Heatwaves",
+          "of": [
+            "fire",
+            "air"
+          ]
+        },
+        "name": {
+          "surname": "Dawnbreeze",
+          "halves": [
+            {
+              "el": "fire",
+              "throw": 2,
+              "face": 4,
+              "end": 54,
+              "letter": "D",
+              "word": "Dawn"
+            },
+            {
+              "el": "air",
+              "throw": 1,
+              "face": 8,
+              "end": 24,
+              "letter": "B",
+              "word": "Breeze"
+            }
+          ]
+        },
+        "quests": []
+      },
+      "name": "Headwater Dawnbreeze"
+    },
+    {
+      "key": "no-proof",
+      "given": "Soundline",
+      "task": "Checking the New Orleans paper against its sources, and arguing with it",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 2,
+            "earth": 2,
+            "air": 5,
+            "chaos": 3,
+            "ether": 8,
+            "water": 16
+          },
+          "angel": 36,
+          "ghost": false,
+          "end": 36,
+          "letter": "C",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 3,
+            "earth": 4,
+            "air": 7,
+            "chaos": 1,
+            "ether": 9,
+            "water": 5
+          },
+          "angel": 29,
+          "ghost": false,
+          "end": 65,
+          "letter": "E",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 2,
+            "earth": 4,
+            "air": 5,
+            "chaos": 10,
+            "ether": 6,
+            "water": 5
+          },
+          "angel": 32,
+          "ghost": false,
+          "end": 97,
+          "letter": "G",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 2,
+            "earth": 5,
+            "air": 7,
+            "chaos": 10,
+            "ether": 5,
+            "water": 2
+          },
+          "angel": 31,
+          "ghost": false,
+          "end": 128,
+          "letter": "I",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 4,
+            "earth": 1,
+            "air": 3,
+            "chaos": 10,
+            "ether": 2,
+            "water": 20
+          },
+          "angel": 40,
+          "ghost": false,
+          "end": 168,
+          "letter": "L",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 1,
+            "earth": 2,
+            "air": 6,
+            "chaos": 3,
+            "ether": 9,
+            "water": 1
+          },
+          "angel": 22,
+          "ghost": false,
+          "end": 190,
+          "letter": "M",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 3,
+            "earth": 4,
+            "air": 8,
+            "chaos": 3,
+            "ether": 4,
+            "water": 8
+          },
+          "angel": 30,
+          "ghost": false,
+          "end": 220,
+          "letter": "O",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 3,
+            "earth": 4,
+            "air": 6,
+            "chaos": 2,
+            "ether": 11,
+            "water": 2
+          },
+          "angel": 28,
+          "ghost": false,
+          "end": 248,
+          "letter": "Q",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 2,
+            "earth": 1,
+            "air": 7,
+            "chaos": 9,
+            "ether": 10,
+            "water": 12
+          },
+          "angel": 41,
+          "ghost": false,
+          "end": 289,
+          "letter": "T",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 1,
+            "earth": 5,
+            "air": 6,
+            "chaos": 8,
+            "ether": 3,
+            "water": 14
+          },
+          "angel": 37,
+          "ghost": false,
+          "end": 326,
+          "letter": "V",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "fire": 1,
+            "earth": 1,
+            "air": 1,
+            "chaos": 9,
+            "ether": 11,
+            "water": 18
+          },
+          "angel": 41,
+          "ghost": true,
+          "end": 326,
+          "letter": null,
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 5,
+            "chaos": 1,
+            "ether": 8,
+            "water": 15
+          },
+          "angel": 34,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301908,
+        "at": "2026-12-31T09:24:48.000Z",
+        "order": 8,
+        "coin": 2
+      },
+      "result": {
+        "kept": 11,
+        "ghosts": 1,
+        "elements": {
+          "fire": {
+            "T": 26,
+            "P": 44,
+            "share": 0.5909090909090909,
+            "essential": 0.17314095449500555,
+            "score": 7
+          },
+          "earth": {
+            "T": 34,
+            "P": 66,
+            "share": 0.5151515151515151,
+            "essential": 0.1509433962264151,
+            "score": 6
+          },
+          "air": {
+            "T": 65,
+            "P": 88,
+            "share": 0.7386363636363636,
+            "essential": 0.21642619311875694,
+            "score": 9
+          },
+          "chaos": {
+            "T": 60,
+            "P": 110,
+            "share": 0.5454545454545454,
+            "essential": 0.15982241953385126,
+            "score": 7
+          },
+          "ether": {
+            "T": 75,
+            "P": 132,
+            "share": 0.5681818181818182,
+            "essential": 0.16648168701442842,
+            "score": 7
+          },
+          "water": {
+            "T": 100,
+            "P": 220,
+            "share": 0.45454545454545453,
+            "essential": 0.1331853496115427,
+            "score": 6
+          }
+        },
+        "opulence": 3.412878787878788,
+        "karma": 0.5454545454545454,
+        "points": 5,
+        "bonus": {
+          "fire": 2,
+          "earth": 0,
+          "air": 3,
+          "chaos": 0,
+          "ether": 0,
+          "water": 0
+        },
+        "score": {
+          "fire": 9,
+          "earth": 6,
+          "air": 12,
+          "chaos": 7,
+          "ether": 7,
+          "water": 6
+        },
+        "lead": [
+          "air",
+          "fire",
+          "ether",
+          "chaos",
+          "earth",
+          "water"
+        ],
+        "actions": 10,
+        "phenomenon": {
+          "no": 2,
+          "name": "Heatwaves",
+          "of": [
+            "fire",
+            "air"
+          ]
+        },
+        "name": {
+          "surname": "Ospreylantern",
+          "halves": [
+            {
+              "el": "air",
+              "throw": 7,
+              "face": 8,
+              "end": 220,
+              "letter": "O",
+              "word": "Osprey"
+            },
+            {
+              "el": "fire",
+              "throw": 5,
+              "face": 4,
+              "end": 168,
+              "letter": "L",
+              "word": "Lantern"
+            }
+          ]
+        },
+        "quests": [
+          {
+            "throw": 11,
+            "el": "fire",
+            "face": 1,
+            "imbalance": "Excess of passion, energy, or aggression",
+            "quest": "Mediate a conflict between two civilizations"
+          },
+          {
+            "throw": 11,
+            "el": "earth",
+            "face": 1,
+            "imbalance": "Overabundance of material possessions or stagnation",
+            "quest": "Organize a grand feast or festival"
+          },
+          {
+            "throw": 11,
+            "el": "air",
+            "face": 1,
+            "imbalance": "Overthinking, indecision, or lack of grounding",
+            "quest": "Establish a school or university"
+          },
+          {
+            "throw": 11,
+            "el": "chaos",
+            "face": 9,
+            "imbalance": "Overcomplication, confusion, or miscommunication",
+            "quest": "Solve a complex riddle or mystery"
+          },
+          {
+            "throw": 11,
+            "el": "ether",
+            "face": 11,
+            "imbalance": "Disconnection from reality or imbalance in spirituality",
+            "quest": "Construct a temple or place of worship"
+          },
+          {
+            "throw": 11,
+            "el": "water",
+            "face": 18,
+            "imbalance": "Emotional instability or disconnection from emotions",
+            "quest": "Host a ceremony of reconciliation or healing"
+          }
+        ]
+      },
+      "name": "Soundline Ospreylantern"
+    },
+    {
+      "key": "no-maker",
+      "given": "Landing",
+      "task": "The first missions of the New Orleans campaign",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 3,
+            "earth": 5,
+            "air": 4,
+            "chaos": 5,
+            "ether": 1,
+            "water": 19
+          },
+          "angel": 37,
+          "ghost": false,
+          "end": 37,
+          "letter": "C",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 1,
+            "earth": 5,
+            "air": 3,
+            "chaos": 9,
+            "ether": 9,
+            "water": 8
+          },
+          "angel": 35,
+          "ghost": false,
+          "end": 72,
+          "letter": "E",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 2,
+            "earth": 3,
+            "air": 2,
+            "chaos": 5,
+            "ether": 4,
+            "water": 4
+          },
+          "angel": 20,
+          "ghost": false,
+          "end": 92,
+          "letter": "G",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 3,
+            "earth": 4,
+            "air": 3,
+            "chaos": 9,
+            "ether": 11,
+            "water": 3
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 125,
+          "letter": "I",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 7,
+            "chaos": 10,
+            "ether": 12,
+            "water": 18
+          },
+          "angel": 52,
+          "ghost": false,
+          "end": 177,
+          "letter": "L",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 1,
+            "chaos": 7,
+            "ether": 11,
+            "water": 8
+          },
+          "angel": 37,
+          "ghost": false,
+          "end": 214,
+          "letter": "O",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 2,
+            "earth": 3,
+            "air": 6,
+            "chaos": 1,
+            "ether": 7,
+            "water": 4
+          },
+          "angel": 23,
+          "ghost": false,
+          "end": 237,
+          "letter": "P",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 4,
+            "earth": 2,
+            "air": 5,
+            "chaos": 9,
+            "ether": 4,
+            "water": 12
+          },
+          "angel": 36,
+          "ghost": false,
+          "end": 273,
+          "letter": "S",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 4,
+            "earth": 1,
+            "air": 3,
+            "chaos": 5,
+            "ether": 8,
+            "water": 10
+          },
+          "angel": 31,
+          "ghost": false,
+          "end": 304,
+          "letter": "U",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 2,
+            "earth": 2,
+            "air": 4,
+            "chaos": 7,
+            "ether": 9,
+            "water": 18
+          },
+          "angel": 42,
+          "ghost": false,
+          "end": 346,
+          "letter": "X",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "ether": 11
+          },
+          "angel": 11,
+          "ghost": false,
+          "end": 357,
+          "letter": "X",
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "fire": 3
+          },
+          "angel": 3,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301908,
+        "at": "2026-12-31T09:24:48.000Z",
+        "order": 27,
+        "coin": 1
+      },
+      "result": {
+        "kept": 12,
+        "ghosts": 0,
+        "elements": {
+          "fire": {
+            "T": 31,
+            "P": 48,
+            "share": 0.6458333333333334,
+            "essential": 0.20861372812920595,
+            "score": 9
+          },
+          "earth": {
+            "T": 33,
+            "P": 72,
+            "share": 0.4583333333333333,
+            "essential": 0.1480484522207268,
+            "score": 6
+          },
+          "air": {
+            "T": 38,
+            "P": 96,
+            "share": 0.3958333333333333,
+            "essential": 0.1278600269179004,
+            "score": 5
+          },
+          "chaos": {
+            "T": 67,
+            "P": 120,
+            "share": 0.5583333333333333,
+            "essential": 0.180349932705249,
+            "score": 8
+          },
+          "ether": {
+            "T": 87,
+            "P": 144,
+            "share": 0.6041666666666666,
+            "essential": 0.19515477792732167,
+            "score": 8
+          },
+          "water": {
+            "T": 104,
+            "P": 240,
+            "share": 0.43333333333333335,
+            "essential": 0.13997308209959625,
+            "score": 6
+          }
+        },
+        "opulence": 3.095833333333333,
+        "karma": 0.5,
+        "points": 5,
+        "bonus": {
+          "fire": 2,
+          "earth": 0,
+          "air": 0,
+          "chaos": 1,
+          "ether": 2,
+          "water": 0
+        },
+        "score": {
+          "fire": 11,
+          "earth": 6,
+          "air": 5,
+          "chaos": 9,
+          "ether": 10,
+          "water": 6
+        },
+        "lead": [
+          "fire",
+          "ether",
+          "chaos",
+          "earth",
+          "water",
+          "air"
+        ],
+        "actions": 8,
+        "phenomenon": {
+          "no": 25,
+          "name": "Flickering Void",
+          "of": [
+            "fire",
+            "chaos",
+            "ether"
+          ]
+        },
+        "name": {
+          "surname": "Ovenlull",
+          "halves": [
+            {
+              "el": "fire",
+              "throw": 6,
+              "face": 4,
+              "end": 214,
+              "letter": "O",
+              "word": "Oven"
+            },
+            {
+              "el": "ether",
+              "throw": 5,
+              "face": 12,
+              "end": 177,
+              "letter": "L",
+              "word": "Lull"
+            }
+          ]
+        },
+        "quests": []
+      },
+      "name": "Landing Ovenlull"
+    },
+    {
+      "key": "shelf",
+      "given": "Carrel",
+      "task": "The reading room on both sites, where reviewers read and answer the papers",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 3,
+            "earth": 6,
+            "air": 4,
+            "chaos": 5,
+            "ether": 7,
+            "water": 11
+          },
+          "angel": 36,
+          "ghost": false,
+          "end": 36,
+          "letter": "C",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 3,
+            "earth": 2,
+            "air": 3,
+            "chaos": 10,
+            "ether": 9,
+            "water": 6
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 69,
+          "letter": "E",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 3,
+            "earth": 4,
+            "air": 5,
+            "chaos": 9,
+            "ether": 6,
+            "water": 1
+          },
+          "angel": 28,
+          "ghost": false,
+          "end": 97,
+          "letter": "G",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 4,
+            "earth": 5,
+            "air": 6,
+            "chaos": 7,
+            "ether": 10,
+            "water": 13
+          },
+          "angel": 45,
+          "ghost": false,
+          "end": 142,
+          "letter": "J",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 1,
+            "earth": 6,
+            "air": 1,
+            "chaos": 8,
+            "ether": 4,
+            "water": 8
+          },
+          "angel": 28,
+          "ghost": false,
+          "end": 170,
+          "letter": "L",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 1,
+            "earth": 6,
+            "air": 3,
+            "chaos": 4,
+            "ether": 9,
+            "water": 13
+          },
+          "angel": 36,
+          "ghost": false,
+          "end": 206,
+          "letter": "N",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 4,
+            "earth": 1,
+            "air": 7,
+            "chaos": 6,
+            "ether": 7,
+            "water": 16
+          },
+          "angel": 41,
+          "ghost": false,
+          "end": 247,
+          "letter": "Q",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 1,
+            "earth": 1,
+            "air": 6,
+            "chaos": 8,
+            "ether": 1,
+            "water": 10
+          },
+          "angel": 27,
+          "ghost": false,
+          "end": 274,
+          "letter": "S",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 3,
+            "earth": 6,
+            "air": 2,
+            "chaos": 2,
+            "ether": 4,
+            "water": 15
+          },
+          "angel": 32,
+          "ghost": false,
+          "end": 306,
+          "letter": "U",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 1,
+            "earth": 4,
+            "air": 4,
+            "chaos": 7,
+            "ether": 1,
+            "water": 8
+          },
+          "angel": 25,
+          "ghost": false,
+          "end": 331,
+          "letter": "W",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "air": 4,
+            "water": 7
+          },
+          "angel": 11,
+          "ghost": false,
+          "end": 342,
+          "letter": "W",
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "earth": 5,
+            "ether": 6
+          },
+          "angel": 11,
+          "ghost": false,
+          "end": 353,
+          "letter": "X",
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        },
+        {
+          "n": 13,
+          "faces": {
+            "earth": 1
+          },
+          "angel": 1,
+          "ghost": false,
+          "end": 354,
+          "letter": "X",
+          "round": 35301908,
+          "at": "2026-12-31T09:24:48.000Z"
+        },
+        {
+          "n": 14,
+          "faces": {
+            "earth": 3
+          },
+          "angel": 3,
+          "ghost": false,
+          "end": 357,
+          "letter": "X",
+          "round": 35301909,
+          "at": "2026-12-31T09:24:51.000Z"
+        },
+        {
+          "n": 15,
+          "faces": {
+            "fire": 2
+          },
+          "angel": 2,
+          "ghost": false,
+          "end": 359,
+          "letter": "X",
+          "round": 35301910,
+          "at": "2026-12-31T09:24:54.000Z"
+        },
+        {
+          "n": 16,
+          "faces": {
+            "fire": 1
+          },
+          "angel": 1,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301911,
+          "at": "2026-12-31T09:24:57.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301912,
+        "at": "2026-12-31T09:25:00.000Z",
+        "order": 92,
+        "coin": 1
+      },
+      "result": {
+        "kept": 16,
+        "ghosts": 0,
+        "elements": {
+          "fire": {
+            "T": 27,
+            "P": 64,
+            "share": 0.421875,
+            "essential": 0.17743702081051477,
+            "score": 7
+          },
+          "earth": {
+            "T": 50,
+            "P": 96,
+            "share": 0.5208333333333334,
+            "essential": 0.21905805038335158,
+            "score": 9
+          },
+          "air": {
+            "T": 45,
+            "P": 128,
+            "share": 0.3515625,
+            "essential": 0.1478641840087623,
+            "score": 6
+          },
+          "chaos": {
+            "T": 66,
+            "P": 160,
+            "share": 0.4125,
+            "essential": 0.17349397590361443,
+            "score": 7
+          },
+          "ether": {
+            "T": 64,
+            "P": 192,
+            "share": 0.3333333333333333,
+            "essential": 0.14019715224534499,
+            "score": 6
+          },
+          "water": {
+            "T": 108,
+            "P": 320,
+            "share": 0.3375,
+            "essential": 0.14194961664841182,
+            "score": 6
+          }
+        },
+        "opulence": 2.377604166666667,
+        "karma": 0.375,
+        "points": 4,
+        "bonus": {
+          "fire": 1,
+          "earth": 2,
+          "air": 0,
+          "chaos": 1,
+          "ether": 0,
+          "water": 0
+        },
+        "score": {
+          "fire": 8,
+          "earth": 11,
+          "air": 6,
+          "chaos": 8,
+          "ether": 6,
+          "water": 6
+        },
+        "lead": [
+          "earth",
+          "fire",
+          "chaos",
+          "air",
+          "water",
+          "ether"
+        ],
+        "actions": 7,
+        "phenomenon": {
+          "no": 19,
+          "name": "Eruptive Anomaly",
+          "of": [
+            "fire",
+            "earth",
+            "chaos"
+          ]
+        },
+        "name": {
+          "surname": "Cloverjasper",
+          "halves": [
+            {
+              "el": "earth",
+              "throw": 1,
+              "face": 6,
+              "end": 36,
+              "letter": "C",
+              "word": "Clover"
+            },
+            {
+              "el": "fire",
+              "throw": 4,
+              "face": 4,
+              "end": 142,
+              "letter": "J",
+              "word": "Jasper"
+            }
+          ]
+        },
+        "quests": []
+      },
+      "name": "Carrel Cloverjasper"
+    },
+    {
+      "key": "runner",
+      "given": "Runner",
+      "task": "Playing every new mission in a real browser and trying to break it",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 4,
+            "earth": 2,
+            "air": 2,
+            "chaos": 6,
+            "ether": 6,
+            "water": 13
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 33,
+          "letter": "C",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 2,
+            "earth": 6,
+            "air": 8,
+            "chaos": 1,
+            "ether": 5,
+            "water": 10
+          },
+          "angel": 32,
+          "ghost": false,
+          "end": 65,
+          "letter": "E",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 1,
+            "earth": 6,
+            "air": 1,
+            "chaos": 2,
+            "ether": 12,
+            "water": 10
+          },
+          "angel": 32,
+          "ghost": false,
+          "end": 97,
+          "letter": "G",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 4,
+            "earth": 6,
+            "air": 4,
+            "chaos": 10,
+            "ether": 2,
+            "water": 18
+          },
+          "angel": 44,
+          "ghost": false,
+          "end": 141,
+          "letter": "J",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 2,
+            "earth": 5,
+            "air": 5,
+            "chaos": 4,
+            "ether": 4,
+            "water": 11
+          },
+          "angel": 31,
+          "ghost": false,
+          "end": 172,
+          "letter": "L",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 4,
+            "earth": 2,
+            "air": 4,
+            "chaos": 6,
+            "ether": 9,
+            "water": 15
+          },
+          "angel": 40,
+          "ghost": false,
+          "end": 212,
+          "letter": "O",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 2,
+            "earth": 2,
+            "air": 6,
+            "chaos": 9,
+            "ether": 1,
+            "water": 13
+          },
+          "angel": 33,
+          "ghost": false,
+          "end": 245,
+          "letter": "Q",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 4,
+            "earth": 4,
+            "air": 2,
+            "chaos": 10,
+            "ether": 6,
+            "water": 6
+          },
+          "angel": 32,
+          "ghost": false,
+          "end": 277,
+          "letter": "S",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 4,
+            "earth": 4,
+            "air": 3,
+            "chaos": 6,
+            "ether": 2,
+            "water": 20
+          },
+          "angel": 39,
+          "ghost": false,
+          "end": 316,
+          "letter": "V",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 1,
+            "earth": 5,
+            "air": 1,
+            "chaos": 6,
+            "ether": 10,
+            "water": 3
+          },
+          "angel": 26,
+          "ghost": false,
+          "end": 342,
+          "letter": "W",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "earth": 4,
+            "ether": 8
+          },
+          "angel": 12,
+          "ghost": false,
+          "end": 354,
+          "letter": "X",
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        },
+        {
+          "n": 12,
+          "faces": {
+            "earth": 6
+          },
+          "angel": 6,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301907,
+          "at": "2026-12-31T09:24:45.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301908,
+        "at": "2026-12-31T09:24:48.000Z",
+        "order": 98,
+        "coin": 1
+      },
+      "result": {
+        "kept": 12,
+        "ghosts": 0,
+        "elements": {
+          "fire": {
+            "T": 28,
+            "P": 48,
+            "share": 0.5833333333333334,
+            "essential": 0.1865008880994672,
+            "score": 8
+          },
+          "earth": {
+            "T": 52,
+            "P": 72,
+            "share": 0.7222222222222222,
+            "essential": 0.23090586145648315,
+            "score": 10
+          },
+          "air": {
+            "T": 36,
+            "P": 96,
+            "share": 0.375,
+            "essential": 0.11989342806394318,
+            "score": 5
+          },
+          "chaos": {
+            "T": 60,
+            "P": 120,
+            "share": 0.5,
+            "essential": 0.15985790408525757,
+            "score": 7
+          },
+          "ether": {
+            "T": 65,
+            "P": 144,
+            "share": 0.4513888888888889,
+            "essential": 0.14431616341030198,
+            "score": 6
+          },
+          "water": {
+            "T": 119,
+            "P": 240,
+            "share": 0.49583333333333335,
+            "essential": 0.1585257548845471,
+            "score": 7
+          }
+        },
+        "opulence": 3.1277777777777773,
+        "karma": 0.5,
+        "points": 5,
+        "bonus": {
+          "fire": 2,
+          "earth": 3,
+          "air": 0,
+          "chaos": 0,
+          "ether": 0,
+          "water": 0
+        },
+        "score": {
+          "fire": 10,
+          "earth": 13,
+          "air": 5,
+          "chaos": 7,
+          "ether": 6,
+          "water": 7
+        },
+        "lead": [
+          "earth",
+          "fire",
+          "chaos",
+          "water",
+          "ether",
+          "air"
+        ],
+        "actions": 7,
+        "phenomenon": {
+          "no": 1,
+          "name": "Magma Flow",
+          "of": [
+            "fire",
+            "earth"
+          ]
+        },
+        "name": {
+          "surname": "Eldercinder",
+          "halves": [
+            {
+              "el": "earth",
+              "throw": 2,
+              "face": 6,
+              "end": 65,
+              "letter": "E",
+              "word": "Elder"
+            },
+            {
+              "el": "fire",
+              "throw": 1,
+              "face": 4,
+              "end": 33,
+              "letter": "C",
+              "word": "Cinder"
+            }
+          ]
+        },
+        "quests": []
+      },
+      "name": "Runner Eldercinder"
+    },
+    {
+      "key": "hearer",
+      "given": "Hearer",
+      "task": "Reading everything as the people it speaks of might hear it",
+      "model": "Claude Opus 5.6",
+      "throws": [
+        {
+          "n": 1,
+          "faces": {
+            "fire": 2,
+            "earth": 2,
+            "air": 6,
+            "chaos": 10,
+            "ether": 11,
+            "water": 16
+          },
+          "angel": 47,
+          "ghost": false,
+          "end": 47,
+          "letter": "D",
+          "round": 35301896,
+          "at": "2026-12-31T09:24:12.000Z"
+        },
+        {
+          "n": 2,
+          "faces": {
+            "fire": 2,
+            "earth": 6,
+            "air": 8,
+            "chaos": 8,
+            "ether": 1,
+            "water": 2
+          },
+          "angel": 27,
+          "ghost": false,
+          "end": 74,
+          "letter": "E",
+          "round": 35301897,
+          "at": "2026-12-31T09:24:15.000Z"
+        },
+        {
+          "n": 3,
+          "faces": {
+            "fire": 4,
+            "earth": 2,
+            "air": 6,
+            "chaos": 3,
+            "ether": 9,
+            "water": 19
+          },
+          "angel": 43,
+          "ghost": false,
+          "end": 117,
+          "letter": "H",
+          "round": 35301898,
+          "at": "2026-12-31T09:24:18.000Z"
+        },
+        {
+          "n": 4,
+          "faces": {
+            "fire": 2,
+            "earth": 4,
+            "air": 6,
+            "chaos": 2,
+            "ether": 10,
+            "water": 6
+          },
+          "angel": 30,
+          "ghost": false,
+          "end": 147,
+          "letter": "J",
+          "round": 35301899,
+          "at": "2026-12-31T09:24:21.000Z"
+        },
+        {
+          "n": 5,
+          "faces": {
+            "fire": 3,
+            "earth": 1,
+            "air": 5,
+            "chaos": 2,
+            "ether": 2,
+            "water": 18
+          },
+          "angel": 31,
+          "ghost": false,
+          "end": 178,
+          "letter": "L",
+          "round": 35301900,
+          "at": "2026-12-31T09:24:24.000Z"
+        },
+        {
+          "n": 6,
+          "faces": {
+            "fire": 4,
+            "earth": 2,
+            "air": 7,
+            "chaos": 9,
+            "ether": 3,
+            "water": 12
+          },
+          "angel": 37,
+          "ghost": false,
+          "end": 215,
+          "letter": "O",
+          "round": 35301901,
+          "at": "2026-12-31T09:24:27.000Z"
+        },
+        {
+          "n": 7,
+          "faces": {
+            "fire": 4,
+            "earth": 5,
+            "air": 6,
+            "chaos": 6,
+            "ether": 4,
+            "water": 4
+          },
+          "angel": 29,
+          "ghost": false,
+          "end": 244,
+          "letter": "Q",
+          "round": 35301902,
+          "at": "2026-12-31T09:24:30.000Z"
+        },
+        {
+          "n": 8,
+          "faces": {
+            "fire": 4,
+            "earth": 1,
+            "air": 7,
+            "chaos": 3,
+            "ether": 10,
+            "water": 18
+          },
+          "angel": 43,
+          "ghost": false,
+          "end": 287,
+          "letter": "T",
+          "round": 35301903,
+          "at": "2026-12-31T09:24:33.000Z"
+        },
+        {
+          "n": 9,
+          "faces": {
+            "fire": 4,
+            "earth": 3,
+            "air": 8,
+            "chaos": 2,
+            "ether": 12,
+            "water": 3
+          },
+          "angel": 32,
+          "ghost": false,
+          "end": 319,
+          "letter": "V",
+          "round": 35301904,
+          "at": "2026-12-31T09:24:36.000Z"
+        },
+        {
+          "n": 10,
+          "faces": {
+            "fire": 2,
+            "earth": 6,
+            "air": 7,
+            "chaos": 6,
+            "ether": 12,
+            "water": 2
+          },
+          "angel": 35,
+          "ghost": false,
+          "end": 354,
+          "letter": "X",
+          "round": 35301905,
+          "at": "2026-12-31T09:24:39.000Z"
+        },
+        {
+          "n": 11,
+          "faces": {
+            "earth": 6
+          },
+          "angel": 6,
+          "ghost": false,
+          "end": 360,
+          "letter": "X",
+          "round": 35301906,
+          "at": "2026-12-31T09:24:42.000Z"
+        }
+      ],
+      "last": {
+        "round": 35301907,
+        "at": "2026-12-31T09:24:45.000Z",
+        "order": 56,
+        "coin": 1
+      },
+      "result": {
+        "kept": 11,
+        "ghosts": 0,
+        "elements": {
+          "fire": {
+            "T": 31,
+            "P": 44,
+            "share": 0.7045454545454546,
+            "essential": 0.20077720207253885,
+            "score": 8
+          },
+          "earth": {
+            "T": 38,
+            "P": 66,
+            "share": 0.5757575757575758,
+            "essential": 0.16407599309153714,
+            "score": 7
+          },
+          "air": {
+            "T": 66,
+            "P": 88,
+            "share": 0.75,
+            "essential": 0.2137305699481865,
+            "score": 9
+          },
+          "chaos": {
+            "T": 51,
+            "P": 110,
+            "share": 0.4636363636363636,
+            "essential": 0.13212435233160622,
+            "score": 6
+          },
+          "ether": {
+            "T": 74,
+            "P": 132,
+            "share": 0.5606060606060606,
+            "essential": 0.15975820379965455,
+            "score": 7
+          },
+          "water": {
+            "T": 100,
+            "P": 220,
+            "share": 0.45454545454545453,
+            "essential": 0.12953367875647667,
+            "score": 5
+          }
+        },
+        "opulence": 3.5090909090909093,
+        "karma": 0.5454545454545454,
+        "points": 5,
+        "bonus": {
+          "fire": 2,
+          "earth": 0,
+          "air": 3,
+          "chaos": 0,
+          "ether": 0,
+          "water": 0
+        },
+        "score": {
+          "fire": 10,
+          "earth": 7,
+          "air": 12,
+          "chaos": 6,
+          "ether": 7,
+          "water": 5
+        },
+        "lead": [
+          "air",
+          "fire",
+          "earth",
+          "ether",
+          "chaos",
+          "water"
+        ],
+        "actions": 11,
+        "phenomenon": {
+          "no": 2,
+          "name": "Heatwaves",
+          "of": [
+            "fire",
+            "air"
+          ]
+        },
+        "name": {
+          "surname": "Eddyhearth",
+          "halves": [
+            {
+              "el": "air",
+              "throw": 2,
+              "face": 8,
+              "end": 74,
+              "letter": "E",
+              "word": "Eddy"
+            },
+            {
+              "el": "fire",
+              "throw": 3,
+              "face": 4,
+              "end": 117,
+              "letter": "H",
+              "word": "Hearth"
+            }
+          ]
+        },
+        "quests": []
+      },
+      "name": "Hearer Eddyhearth"
+    }
+  ],
+  "witness": {
+    "url": "https://github.com/m4dpr0f/dicegodz-ai-protocol/issues/11",
+    "api": "https://api.github.com/repos/m4dpr0f/dicegodz-ai-protocol/issues/11"
   }
 }
