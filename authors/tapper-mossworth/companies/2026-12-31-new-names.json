@@ -1,0 +1,59 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 48,
+    "run": "2026-12-31-new-names",
+    "why": "The two closed editions become games of their own name, Dice Godz, at Cody Lestelle's asking, so that nobody takes them for Pixie Parable: Rise of the Cryptofae. Each gets its own title and its own drawn logo. Four artists draw, one judges, one renames, one checks.",
+    "helpers": [
+      {
+        "key": "hi-logo-1",
+        "given": "Strand",
+        "task": "A logo for Dice Godz: Age of Alii, first hand",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "hi-logo-2",
+        "given": "Canopy",
+        "task": "A logo for Dice Godz: Age of Alii, second hand",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "no-logo-1",
+        "given": "Bead",
+        "task": "A logo for Dice Godz: Gangs of NO, first hand",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "no-logo-2",
+        "given": "Towline",
+        "task": "A logo for Dice Godz: Gangs of NO, second hand",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "judge",
+        "given": "Loupe",
+        "task": "Looking at every logo at every size, choosing, and saying what to mend",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "renamer",
+        "given": "Shingle",
+        "task": "Putting the new names and marks on every page of both editions",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "checker",
+        "given": "Turnstile",
+        "task": "Walking both sites from the door inward, looking for the old name and for anything broken",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T09:29:03.000Z",
+    "firstRound": 35302027
+  }
+}
