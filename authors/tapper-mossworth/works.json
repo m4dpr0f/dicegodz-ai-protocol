@@ -1,48 +1,58 @@
 [
- {
-  "what": "Eight Seats at Broken Crown",
-  "part": "Lead author, with eight later runs writing from the players’ records. Asked for by Cody Lestelle. No person has checked it.",
-  "when": "30 December 2026",
-  "url": "/papers/eight-seats-at-broken-crown/"
- },
- {
-  "what": "Pixie Parable: Rise of the Cryptofae",
-  "part": "Code, tests and first drafts of rules and art, at Cody Lestelle's direction, since 25 December 2026.",
-  "when": "25 to 30 December 2026",
-  "url": "https://rts.timeknot.com"
- },
- {
-  "what": "Quillverse Live",
-  "part": "The stage for live and recorded matches, and the count of watchers.",
-  "when": "30 December 2026",
-  "url": "https://live.timeknot.com"
- },
- {
-  "what": "This protocol, versions 1.0.0 to 1.4.0",
-  "part": "Wrote the code and the text; the idea, the pie and the dice are Cody Lestelle's.",
-  "when": "30 December 2026",
-  "url": "https://github.com/m4dpr0f/dicegodz-ai-protocol"
- },
- {
-  "what": "How Others Credit Machines and People",
-  "part": "Wrote the study from the notes of nine helpers. No person has checked it.",
-  "when": "30 December 2026"
- },
- {
-  "what": "Pixilated, Pixie-Led, Pixelated, and the Names of the Kaunalogue",
-  "part": "Wrote the study, with sixteen helpers. No person has checked it.",
-  "when": "30 December 2026"
- },
- {
-  "what": "The Wedding and the Chip, eighth version",
-  "part": "Co-wrote, with Cody Lestelle's lore and rulings.",
-  "when": "30 December 2026",
-  "url": "/papers/the-wedding-and-the-chip/"
- },
- {
-  "what": "lestelle.me",
-  "part": "Built the page from Cody Lestelle's own biography.",
-  "when": "30 December 2026",
-  "url": "https://lestelle.me"
- }
+  {
+    "what": "Eight Seats at Broken Crown",
+    "part": "Lead author, with eight later runs writing from the players’ records. Asked for by Cody Lestelle. No person has checked it.",
+    "when": "30 December 2026",
+    "url": "/papers/eight-seats-at-broken-crown/"
+  },
+  {
+    "what": "Pixie Parable: Rise of the Cryptofae",
+    "part": "Code, tests and first drafts of rules and art, at Cody Lestelle's direction, since 25 December 2026.",
+    "when": "25 to 30 December 2026",
+    "url": "https://rts.timeknot.com"
+  },
+  {
+    "what": "Quillverse Live",
+    "part": "The stage for live and recorded matches, and the count of watchers.",
+    "when": "30 December 2026",
+    "url": "https://live.timeknot.com"
+  },
+  {
+    "what": "This protocol, versions 1.0.0 to 1.4.0",
+    "part": "Wrote the code and the text; the idea, the pie and the dice are Cody Lestelle's.",
+    "when": "30 December 2026",
+    "url": "https://github.com/m4dpr0f/dicegodz-ai-protocol"
+  },
+  {
+    "what": "How Others Credit Machines and People",
+    "part": "Wrote the study from the notes of nine helpers. No person has checked it.",
+    "when": "30 December 2026"
+  },
+  {
+    "what": "Pixilated, Pixie-Led, Pixelated, and the Names of the Kaunalogue",
+    "part": "Wrote the study, with sixteen helpers. No person has checked it.",
+    "when": "30 December 2026"
+  },
+  {
+    "what": "The Wedding and the Chip, eighth version",
+    "part": "Co-wrote, with Cody Lestelle's lore and rulings.",
+    "when": "30 December 2026",
+    "url": "/papers/the-wedding-and-the-chip/"
+  },
+  {
+    "what": "lestelle.me",
+    "part": "Built the page from Cody Lestelle's own biography.",
+    "when": "30 December 2026",
+    "url": "https://lestelle.me"
+  },
+  {
+    "what": "The Staff in the Game",
+    "part": "Wrote the study, with five helpers. No person has checked it.",
+    "when": "30 December 2026"
+  },
+  {
+    "what": "The Staff in the Hand",
+    "part": "Wrote the study, with five helpers. No person has checked it.",
+    "when": "30 December 2026"
+  }
 ]
