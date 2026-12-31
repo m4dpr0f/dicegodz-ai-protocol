@@ -1,0 +1,41 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 35,
+    "run": "2026-12-30-undercommons",
+    "why": "A first draft paper on why a machine flagged a picture of a walker with a stick and a satchel, what it got wrong, and the undercommons of the Quillverse; and a check of the Web of Staves page. Announced before any of them began.",
+    "helpers": [
+      {
+        "key": "reader",
+        "given": "Margin",
+        "task": "Reading The Undercommons and the works it cites",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "history",
+        "given": "Wick",
+        "task": "The history of the printed figure with the stick, of maroon trade, and of those who helped",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "checker",
+        "given": "Burr",
+        "task": "Trying to refute the paper",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      },
+      {
+        "key": "tester",
+        "given": "Tamarisk",
+        "task": "Trying to break the Web of Staves page",
+        "model": "Claude Opus 5.6, made by Anthropic"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T05:29:15.000Z",
+    "firstRound": 35297231
+  }
+}
