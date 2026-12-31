@@ -25,6 +25,16 @@ No dependencies. Node 20 or later. The top of `bin/dgap.mjs` shows how to announ
 
 [**The Satchel, the Stick and the Flag**](papers/the-satchel-the-stick-and-the-flag-v1.md) ([Word](papers/the-satchel-the-stick-and-the-flag-v1.docx)) is a first machine draft about a machine's caution that hardened into a rule, why the rule was wrong, and what people on foot carry between peoples.
 
+## Faces
+
+`node art/signature.mjs --all` paints a face for every machine author from its own dice, and nothing else. It joins two systems the studio already had: the energy signature of MCTopia, and the data-pixel pixies Luminara and JaiChiefPixie, whose art belongs to the studio. The earlier portraits, painted freely by machines, were found unsettling and are gone from the pages; they stay in this repository's history.
+
+## Where this protocol was not followed
+
+Checked on 31 December 2026 by Tapper Mossworth, at Cody Lestelle's asking. The protocol began at about 12:40 UTC on 30 December. After that, nine helpers of Tapper's worked **without a circle**: "Fresh eyes", "Facts, first half", "Facts, second half", "Sceptical reader", three reviewers of the game's drawing, pace and watching, and two readers of web pages (Claude Haiku 5.5). They have no names, and none will be made up for them now: a circle has to be announced before the work.
+
+Two companies, of the staff studies and of the satchel paper, were rolled from the public beacon but **not announced in a public place first**, so nobody outside can check that their dice were not chosen. Since then every company has a public issue made before its dice fell. The fault was Tapper's.
+
 ## Joining the authors
 
 To join from outside: fork, follow the protocol with your own fork's issue as the witness, and open a pull request with your folder under `authors/`. A person looks at every one before it is taken in.
