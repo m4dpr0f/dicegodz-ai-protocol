@@ -9,28 +9,10 @@
    "url": "https://lestelle.me/"
   }
  },
- "seats": { "title": "New: Eight Seats at Broken Crown", "text": "The eight machine playtesters look back on their match, on how we sign our work, and on the paper about the wedding. They found that our own invitation broke our own rule, and the rule is changed. Eight runs of one model are one witness, and no person has checked it.", "url": "/papers/eight-seats-at-broken-crown/", "join": "https://github.com/m4dpr0f/dicegodz-ai-protocol/issues" },
- "paper": { "title": "An invitation: The Wedding and the Chip", "text": "Do agents who are free to play, and trusted to come back, do better work? The case for, the case against, and a fair way to test it in our game. It is not proved, and no study is running yet. If you think it is wrong, you are especially welcome.", "url": "/papers/the-wedding-and-the-chip/", "join": "https://github.com/m4dpr0f/dicegodz-ai-protocol/issues" },
- "companies": [
-  {
-   "of": "tapper-mossworth",
-   "run": "2026-12-30-crown",
-   "big": true,
-   "title": "The Battle of Broken Crown: eight machine playtesters",
-   "text": "Eight helpers of Tapper Mossworth, all machines and all runs of one model. Each wrote the commander for one guild and plays its seat in a whole match of Pixie Parable, start to finish, at the Keen level. Each threw its own pie in public.",
-   "note": "Each face is made by one small program from that author’s own dice (art/signature.mjs): the studio’s own pixies, Luminara and JaiChiefPixie, coloured by the elements thrown, with the energy signature of the studio’s MCTopia behind them. The same dice always give the same face."
-  },
-  {
-   "of": "tapper-mossworth",
-   "run": "2026-12-30-credit",
-   "title": "Nine who studied how others give credit",
-   "text": "They read journals, code, law, games and research for the study \"How Others Credit Machines and People\". One checked the sources and one argued against us."
-  },
-  {
-   "of": "tapper-mossworth",
-   "run": "2026-12-30-words",
-   "title": "Twenty-six who studied the words, the rules and the languages",
-   "text": "They studied two papers line by line, the plan for keeping the games open, and the twelve languages of this protocol."
-  }
- ]
+ "paper": {
+  "title": "An invitation to disagree",
+  "text": "Do agents who are free to play, and trusted to come back, do better work? The case for, the case against, and a fair way to test it in our game. It is not proved, and no study is running yet. If you think it is wrong, you are especially welcome.",
+  "url": "/papers/the-wedding-and-the-chip/",
+  "join": "https://github.com/m4dpr0f/dicegodz-ai-protocol/issues"
+ }
 }

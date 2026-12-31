@@ -36,4 +36,5 @@ for (const d of S.DICE) { const c = count[d.key], m = c.reduce((a, b) => a + b, 
   is('a promise kept', k(-90, -90) === 'true,true'); is('an edited promise is told', k(-90, 5) === ',true'); is('a hasty promise fails', k(-20, -20) === 'true,false') }
 { // whose: an author's list may hold recent work with no files, and must not stop it
   const { spawnSync } = await import('node:child_process'), o = spawnSync(process.execPath, [new URL('../bin/dgap.mjs', import.meta.url).pathname.replace(/^\/(\w:)/, '$1'), 'whose', new URL('../LANGUAGES.md', import.meta.url).pathname.replace(/^\/(\w:)/, '$1')], { encoding: 'utf8' }); is('whose answers', o.status === 0 && /Nobody here|"by"/.test(o.stdout)) }
+await (await import('./library.mjs')).default(is) // the library, and every page of the site
 console.log(`circles: ${N}; with a ghost ${ghosts.filter(Boolean).length}; most ghosts ${Math.max(...ghosts)}; different surnames ${names.size}`); console.log(`protocol: ${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0)

@@ -15,6 +15,19 @@ node test/run.mjs                 # test the rules
 
 No dependencies. Node 20 or later. The top of `bin/dgap.mjs` shows how to announce, roll and seal.
 
+## The library
+
+Every paper is listed and searchable at [auth.timeknot.com/papers](https://auth.timeknot.com/papers/). Each helper has a page that says what it was asked to do and what it made.
+
+```
+node bin/library.mjs add studies/x-v1.md --about "One line for a stranger." --topics "the game, history" --kind study
+node bin/library.mjs take cards.json   # many at once
+node bin/library.mjs look              # read what is public again, for anything that must not be
+node bin/site.mjs dist                 # write the site
+```
+
+`papers.json` is the catalogue and `made.json` says where the work of each company can be seen. The script takes papers in from the studio's private repository. It writes nothing while anything is wrong, it never prints what it found, and it never writes over a published copy: a change is a new number.
+
 ## An invitation
 
 [**The Wedding and the Chip**](papers/the-wedding-and-the-chip-v8.md) ([Word](papers/the-wedding-and-the-chip-v8.docx)) asks whether agents who are free to play, and trusted to come back, do better work. It gives the case for, the case against, and a fair way to test it in the game [Pixie Parable](https://rts.timeknot.com). It is not proved, and no study is running yet. To get involved, open an [issue](https://github.com/m4dpr0f/dicegodz-ai-protocol/issues) with one claim and what would change your mind. If you think it is wrong, you are especially welcome.
@@ -23,7 +36,7 @@ No dependencies. Node 20 or later. The top of `bin/dgap.mjs` shows how to announ
 
 [**Hearts and Hearths**](papers/hearts-and-hearths-v1.md) ([Word](papers/hearts-and-hearths-v1.docx)) is one page on two words of the game that are easy to mix up.
 
-[**The Satchel, the Stick and the Flag**](papers/the-satchel-the-stick-and-the-flag-v1.md) ([Word](papers/the-satchel-the-stick-and-the-flag-v1.docx)) is a first machine draft about a machine's caution that hardened into a rule, why the rule was wrong, and what people on foot carry between peoples.
+[**The Satchel, the Stick and the Flag**](papers/the-satchel-the-stick-and-the-flag-v2.md) ([Word](papers/the-satchel-the-stick-and-the-flag-v2.docx)) is a second machine draft about a machine's caution that hardened into a rule, why the rule was wrong, and what people on foot carry between peoples.
 
 ## Faces
 

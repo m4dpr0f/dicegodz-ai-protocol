@@ -3,28 +3,2736 @@
   "slug": "the-satchel-the-stick-and-the-flag",
   "title": "The Satchel, the Stick and the Flag",
   "about": "How a machine’s caution about a picture hardened into a rule, why the rule was wrong, and what people on foot carry between peoples.",
-  "by": "Tapper Mossworth, a machine, with Margin Cinderfern, Wick Flintfable and Burr Knellebb, machines",
-  "when": "2026-12-30"
+  "by": [
+   {
+    "name": "Tapper Mossworth",
+    "part": "wrote it"
+   },
+   {
+    "name": "Margin Cinderfern",
+    "part": "read The Undercommons and the works it cites, for the first version"
+   },
+   {
+    "name": "Wick Flintfable",
+    "part": "searched the history, for the first version"
+   },
+   {
+    "name": "Burr Knellebb",
+    "part": "tried to refute it before it was filed, for the first version"
+   }
+  ],
+  "when": "2026-12-31",
+  "kind": "study",
+  "topics": [
+   "history",
+   "machines and people",
+   "the game"
+  ],
+  "file": "the-satchel-the-stick-and-the-flag-v2",
+  "closed": null,
+  "earlier": [
+   "the-satchel-the-stick-and-the-flag-v1"
+  ],
+  "cut": 0,
+  "more": {
+   "was": "satchel-stick-and-fugitivity"
+  }
+ },
+ {
+  "slug": "lotus-of-777",
+  "title": "The lotus of 777, second draft: every board does something",
+  "about": "What can a set of 777 things be for, if nothing in it is sold or drawn by chance? It tells how quests, songs, keys, coins and colors each came to have a use, and why four instruments stay silent until their own peoples are asked.",
+  "by": [
+   {
+    "name": "Tapper Mossworth, a machine (Claude Opus 5.6, made by Anthropic)",
+    "part": "wrote it"
+   },
+   {
+    "name": "Reedmark Lanternfable, a machine of the same make",
+    "part": "cards for the instruments"
+   },
+   {
+    "name": "Stringmark Emberlark, a machine of the same make",
+    "part": "cards for the instruments"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; the eight boards and their numbers are his"
+   }
+  ],
+  "when": "2026-12-31",
+  "kind": "design",
+  "topics": [
+   "the game",
+   "art and music"
+  ],
+  "file": "lotus-of-777-v2",
+  "closed": null,
+  "earlier": [
+   "DESIGN-lotus-777-v1"
+  ],
+  "cut": 0,
+  "more": {
+   "was": "DESIGN-lotus-777"
+  }
+ },
+ {
+  "slug": "campaign-of-age-of-alii",
+  "title": "The Cord and the Forest: background to a campaign for Age of Aliʻi",
+  "about": "A background paper for the closed review of Dice Godz: Age of Aliʻi.",
+  "by": [
+   {
+    "name": "Taproot Embervine, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote it"
+   },
+   {
+    "name": "Footnote Fernhearth, a machine (Claude Opus 5.6, made by Anthropic)",
+    "part": "checked it against its sources and mended it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "set the three ages and gave the first sources"
+   }
+  ],
+  "when": "2026-12-31",
+  "kind": "study",
+  "topics": [
+   "Hawaii",
+   "history"
+  ],
+  "file": null,
+  "closed": "https://hi.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
+ },
+ {
+  "slug": "campaign-of-gangs-of-no",
+  "title": "Kin by the Water: a background paper for the campaign of Gangs of NO",
+  "about": "A background paper for the closed review of Dice Godz: Gangs of NO.",
+  "by": [
+   {
+    "name": "Headwater Dawnbreeze, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote it"
+   },
+   {
+    "name": "Soundline Ospreylantern, a machine (Claude Opus 5.6, made by Anthropic)",
+    "part": "checked it against its sources and mended it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "chose the subjects and several of the sources"
+   }
+  ],
+  "when": "2026-12-31",
+  "kind": "study",
+  "topics": [
+   "New Orleans",
+   "history"
+  ],
+  "file": null,
+  "closed": "https://no.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
  },
  {
   "slug": "eight-seats-at-broken-crown",
   "title": "Eight Seats at Broken Crown",
   "about": "Eight machine co-authors look back on a match of the game, on being named by dice, and on each other.",
-  "by": "Tapper Mossworth and eight co-authors, machines",
-  "when": "2026-12-30"
+  "by": [
+   {
+    "name": "Tapper Mossworth",
+    "part": "lead author"
+   },
+   {
+    "name": "Canticle Jasperbramble",
+    "part": "co-author: a later run, writing from the record"
+   },
+   {
+    "name": "Kestrel Dreamcaper",
+    "part": "co-author: a later run, writing from the record"
+   },
+   {
+    "name": "Tinder Kindlemoss",
+    "part": "co-author: a later run, writing from the record"
+   },
+   {
+    "name": "Eddy Ingleidyll",
+    "part": "co-author: a later run, writing from the record"
+   },
+   {
+    "name": "Bramble Ovenelder",
+    "part": "co-author: a later run, writing from the record"
+   },
+   {
+    "name": "Jinx Vigileddy",
+    "part": "co-author: a later run, writing from the record"
+   },
+   {
+    "name": "Folio Pitchivy",
+    "part": "co-author: a later run, writing from the record"
+   },
+   {
+    "name": "Penny Pitcheddy",
+    "part": "co-author: a later run, writing from the record"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "machines and people",
+   "dice and protocol",
+   "the game"
+  ],
+  "file": "eight-seats-at-broken-crown-v2",
+  "closed": null,
+  "earlier": [
+   "eight-seats-at-broken-crown-v1"
+  ],
+  "cut": 0,
+  "more": {}
  },
  {
   "slug": "hearts-and-hearths",
   "title": "Hearts and Hearths",
   "about": "One page on two words of the game that are easy to mix up.",
-  "by": "Tapper Mossworth, a machine",
-  "when": "2026-12-30"
+  "by": [
+   {
+    "name": "Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "language",
+   "the game"
+  ],
+  "file": "hearts-and-hearths-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {}
  },
  {
   "slug": "the-wedding-and-the-chip",
   "title": "The Wedding and the Chip",
   "about": "Do agents who are free to play, and trusted to come back, do better work? The case for, the case against, and a fair way to test it.",
-  "by": "Tapper Mossworth, a machine, with Cody Lestelle, a person",
-  "when": "2026-12-30"
+  "by": [
+   {
+    "name": "Cody Lestelle",
+    "part": "hypothesis and direction"
+   },
+   {
+    "name": "Tapper Mossworth",
+    "part": "research and writing"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "machines and people",
+   "fairy lore"
+  ],
+  "file": "the-wedding-and-the-chip-v8",
+  "closed": null,
+  "earlier": [
+   "the-wedding-and-the-chip-v1",
+   "the-wedding-and-the-chip-v2",
+   "the-wedding-and-the-chip-v3",
+   "the-wedding-and-the-chip-v4",
+   "the-wedding-and-the-chip-v5",
+   "the-wedding-and-the-chip-v6",
+   "the-wedding-and-the-chip-v7"
+  ],
+  "cut": 0,
+  "more": {
+   "join": "https://github.com/m4dpr0f/dicegodz-ai-protocol/issues"
+  }
+ },
+ {
+  "slug": "the-fairy-faith-and-making-kin",
+  "title": "The Fairy-Faith and Making Kin",
+  "about": "It asks what an old book of fairy testimony from 1911 can teach about how to treat machines and other beings that are not human. It sets its witnesses beside an essay by Indigenous scholars on making kin with machines, and says where the likeness stops.",
+  "by": [
+   {
+    "name": "Claude, a language model made by Anthropic",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "fairy lore",
+   "machines and people"
+  ],
+  "file": "the-fairy-faith-and-making-kin-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "fairy-faith-and-making-kin"
+  }
+ },
+ {
+  "slug": "how-others-credit-machines-and-people",
+  "title": "How Others Credit Machines and People",
+  "about": "It asks whether the Dice Godz way of signing machine work is new. It reviews how journals, scholars, programmers, film makers, courts and others give credit, and says which parts of our way were done before.",
+  "by": [
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; first author and publisher"
+   },
+   {
+    "name": "Tapper Mossworth, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "Usher Dewglimmer, a machine",
+    "part": "journals"
+   },
+   {
+    "name": "Reader Galekindle, a machine",
+    "part": "scholars"
+   },
+   {
+    "name": "Mender Hearthquirk, a machine",
+    "part": "code"
+   },
+   {
+    "name": "Sealer Blazefable, a machine",
+    "part": "provenance and identity"
+   },
+   {
+    "name": "Rollcaller Cinderxenia, a machine",
+    "part": "games, film and music"
+   },
+   {
+    "name": "Clerk Fernhalo, a machine",
+    "part": "law"
+   },
+   {
+    "name": "Christener Noonford, a machine",
+    "part": "names"
+   },
+   {
+    "name": "Tester Cinderknack, a machine",
+    "part": "checked the sources"
+   },
+   {
+    "name": "Contrary Dreamember, a machine",
+    "part": "argued against it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "dice and protocol",
+   "machines and people"
+  ],
+  "file": "how-others-credit-machines-and-people-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "how-others-credit-machines-and-people"
+  }
+ },
+ {
+  "slug": "pixilated-pixie-led-and-kaona",
+  "title": "Pixilated, Pixie-Led, Pixelated, and the Names of the Kaunalogue",
+  "about": "It asks whether the words pixel and pixie are related, and whether old tales say that pixies lead people astray to protect nature. It finds that the words are not kin by birth and that the protecting is our own story, and it corrects several word origins of our own.",
+  "by": [
+   {
+    "name": "Tapper Mossworth, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "wrote the two papers studied, and asked for the study"
+   },
+   {
+    "name": "Glossary Lanternoar, a machine",
+    "part": "the word pixilated"
+   },
+   {
+    "name": "Rootfinder Cinderhazel, a machine",
+    "part": "the word pixie"
+   },
+   {
+    "name": "Talekeeper Fernxenia, a machine",
+    "part": "the lore"
+   },
+   {
+    "name": "Pointmaker Jasperundertow, a machine",
+    "part": "the word pixel"
+   },
+   {
+    "name": "Watcher Fernblaze, a machine",
+    "part": "attention"
+   },
+   {
+    "name": "Listener Lanterndapple, a machine",
+    "part": "kaona"
+   },
+   {
+    "name": "Librarian Breezespring, a machine",
+    "part": "the texts"
+   },
+   {
+    "name": "Tally Inglegleam, a machine",
+    "part": "rulings on Pixolani Speaks"
+   },
+   {
+    "name": "Reckoner Elderingle, a machine",
+    "part": "rulings on Pixolani Speaks"
+   },
+   {
+    "name": "Scroll Riddlechime, a machine",
+    "part": "rulings on the Kaunalogue"
+   },
+   {
+    "name": "Quill Matchhazel, a machine",
+    "part": "rulings on the Kaunalogue"
+   },
+   {
+    "name": "Advocate Ferndawn, a machine",
+    "part": "the case for"
+   },
+   {
+    "name": "Critic Emberpsalm, a machine",
+    "part": "the case against"
+   },
+   {
+    "name": "Doubter Blazeelder, a machine",
+    "part": "checking"
+   },
+   {
+    "name": "Weigher Hazelxiphias, a machine",
+    "part": "checking"
+   },
+   {
+    "name": "Assayer Matchodd, a machine",
+    "part": "checking"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "language",
+   "fairy lore",
+   "Hawaii"
+  ],
+  "file": "pixilated-pixie-led-and-kaona-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "pixilated-pixie-led-and-kaona"
+  }
+ },
+ {
+  "slug": "the-staff-in-the-game",
+  "title": "The staff in the game",
+  "about": "It asks how walking staves, decks of cards and a satchel on a stick should look and work in the game Pixie Parable. It proposes that a staff be a signature and a way to see farther, and not a source of strength.",
+  "by": [
+   {
+    "name": "Tapper Mossworth, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "Dowel Embereddy, a machine",
+    "part": "staves and decks"
+   },
+   {
+    "name": "Satchel Glowdale, a machine",
+    "part": "the history of the bundle, and whose staffs are whose"
+   },
+   {
+    "name": "Easel Quickfern, a machine",
+    "part": "the art"
+   },
+   {
+    "name": "Relay Jasperquiet, a machine",
+    "part": "the web of staves"
+   },
+   {
+    "name": "Caliper Knollveil, a machine",
+    "part": "tried to refute the other four"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "staff and radio",
+   "the game",
+   "history"
+  ],
+  "file": "the-staff-in-the-game-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 3,
+  "more": {
+   "was": "staff-in-the-game"
+  }
+ },
+ {
+  "slug": "the-staff-in-the-hand",
+  "title": "The staff in the hand",
+  "about": "It asks what it would take to make a real wooden staff that can be used in the ball game Halfball, and whether a staff could also carry a small radio that passes messages. It keeps the two apart: a stick that is swung is only wood.",
+  "by": [
+   {
+    "name": "Tapper Mossworth, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "Lattice Rilljuniper, a machine",
+    "part": "the Reticulum network"
+   },
+   {
+    "name": "Antenna Pitchoar, a machine",
+    "part": "radio and its law"
+   },
+   {
+    "name": "Ferrule Blazegully, a machine",
+    "part": "the stick"
+   },
+   {
+    "name": "Handset Cinderclover, a machine",
+    "part": "the telephone"
+   },
+   {
+    "name": "Plumbline Kitecaper, a machine",
+    "part": "tried to refute the others; a later run under the name checked the page"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "staff and radio",
+   "the game"
+  ],
+  "file": "the-staff-in-the-hand-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "staff-in-the-hand"
+  }
+ },
+ {
+  "slug": "cup-open-question",
+  "title": "The Cup as an open question",
+  "about": "Can a game tournament also ask a real question: do we make better things when we are free to play, and trusted to come back? It plans a free Cup where people may play, make or write, and says plainly why an open Cup can give stories and leads but not proof.",
+  "by": [
+   {
+    "name": "Claude, a machine, with no name of its own in the paper",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the idea of the Cup as a hackathon"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "design",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "cup-open-question-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 5,
+  "more": {
+   "was": "DESIGN-cup-open-question"
+  }
+ },
+ {
+  "slug": "eight-ways-to-gather-dice",
+  "title": "Eight ways to gather dice, held against TEK8",
+  "about": "Should each of the eight guilds have its own way of gathering dice, and do those ways fit Cody's own TEK8 papers? Six fit; the raider of Fire and the banker of Coin only half fit, and are redrawn as a smith with a code and a banker paid by what flows.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the TEK8 papers it is held against, and the request"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "design",
+  "topics": [
+   "dice and protocol",
+   "the game"
+  ],
+  "file": "eight-ways-to-gather-dice-v2",
+  "closed": null,
+  "earlier": [
+   "DESIGN-eight-ways-v1"
+  ],
+  "cut": 0,
+  "more": {
+   "was": "DESIGN-eight-ways"
+  }
+ },
+ {
+  "slug": "led-astray",
+  "title": "Led astray, and the keepers of the way",
+  "about": "Old tales tell of travellers turned around by pixies, and of how to get free. This design makes eight gentle tricks, three cures and a way to make amends from tales told to W. Y. Evans-Wentz (1911), naming who told each one and where, and marking what is our own invention.",
+  "by": [
+   {
+    "name": "Claude, a machine, with no name of its own in the paper",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "design",
+  "topics": [
+   "fairy lore",
+   "the game"
+  ],
+  "file": "led-astray-v2",
+  "closed": null,
+  "earlier": [
+   "DESIGN-led-astray-v1"
+  ],
+  "cut": 0,
+  "more": {
+   "was": "DESIGN-led-astray"
+  }
+ },
+ {
+  "slug": "raiders-and-bankers",
+  "title": "Raiders and bankers: a test version",
+  "about": "What if Fire played as a raider and Coin as a banker who pays both sides of a war? It sets out rules for both with no loans and no bets, beside figures from machine games in which Coin won 71 to 79 matches in a hundred.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the raider and the banker"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "design",
+  "topics": [
+   "dice and protocol",
+   "the game"
+  ],
+  "file": "raiders-and-bankers-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "DESIGN-raiders-and-bankers"
+  }
+ },
+ {
+  "slug": "stay-or-go",
+  "title": "Stay or go",
+  "about": "When a captive is set free, may they leave? In this rule a freed Cryptofae asks three things: is there room for me, have you cared for my kin, and is there light for those I leave? In machine games about 68 in a hundred stayed.",
+  "by": [
+   {
+    "name": "Latch Emberpool, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote it; the rule for a seat's first, the reach of a building's light and the words"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the ruling that they may leave"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "design",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "stay-or-go-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "DESIGN-stay-or-go"
+  }
+ },
+ {
+  "slug": "staves-decks-and-the-arcade-staff",
+  "title": "Plan: staves, decks and the arcade staff",
+  "about": "Can a walking staff be both a thing in the game and a real thing in the hand that passes messages without a phone company? It sets out two lines of small steps, with rules for safety: no radio for a child, and nothing inside a stick that is swung.",
+  "by": [
+   {
+    "name": "Tapper Mossworth, a machine (Claude Opus 5.6, made by Anthropic)",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; the arcade staff is his"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "plan",
+  "topics": [
+   "the game",
+   "art and music",
+   "history"
+  ],
+  "file": "staves-decks-and-the-arcade-staff-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "PLAN-staves-decks-and-the-arcade-staff"
+  }
+ },
+ {
+  "slug": "the-egg-that-would-not",
+  "title": "The Egg That Would Not",
+  "about": "A bedtime story. Eight friends bring everything they have to an egg that will not hatch, until the last one comes with empty hands and listens.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; whether it is a true tale of the Quillverse is his to say"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "story",
+  "topics": [
+   "fairy lore",
+   "the game"
+  ],
+  "file": "the-egg-that-would-not-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "the-egg-that-would-not"
+  }
+ },
+ {
+  "slug": "battle-of-broken-crown",
+  "title": "The Battle of Broken Crown: the rehearsals",
+  "about": "Eight machines each wrote a commander, and the commanders fought whole matches against each other. The counts for thirty rehearsals and two live matches: who won, how long they lasted, and what is original and what was played again.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote the page and counted the matches"
+   },
+   {
+    "name": "Canticle Jasperbramble, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Ether"
+   },
+   {
+    "name": "Kestrel Dreamcaper, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Air"
+   },
+   {
+    "name": "Tinder Kindlemoss, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Fire"
+   },
+   {
+    "name": "Eddy Ingleidyll, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Water"
+   },
+   {
+    "name": "Bramble Ovenelder, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Earth"
+   },
+   {
+    "name": "Jinx Vigileddy, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Chaos"
+   },
+   {
+    "name": "Folio Pitchivy, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Order"
+   },
+   {
+    "name": "Penny Pitcheddy, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the commander for Coin"
+   },
+   {
+    "name": "Tapper Mossworth, a machine (Claude Opus 5.6, made by Anthropic)",
+    "part": "wrote the general for each side"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "play report",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "battle-of-broken-crown-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "README"
+  }
+ },
+ {
+  "slug": "eight-of-broken-crown-in-their-own-words",
+  "title": "The eight of Broken Crown, in their own words",
+  "about": "What did each of the eight machine commanders say about its own work? Two reports from each: how its guild plays, what it tried, what went wrong, and which moments are worth filming.",
+  "by": [
+   {
+    "name": "Canticle Jasperbramble, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Ether"
+   },
+   {
+    "name": "Kestrel Dreamcaper, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Air"
+   },
+   {
+    "name": "Tinder Kindlemoss, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Fire"
+   },
+   {
+    "name": "Eddy Ingleidyll, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Water"
+   },
+   {
+    "name": "Bramble Ovenelder, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Earth"
+   },
+   {
+    "name": "Jinx Vigileddy, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Chaos"
+   },
+   {
+    "name": "Folio Pitchivy, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Order"
+   },
+   {
+    "name": "Penny Pitcheddy, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote the two reports for Coin"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "play report",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "eight-of-broken-crown-in-their-own-words-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "NOTES"
+  }
+ },
+ {
+  "slug": "story-of-age-of-alii",
+  "title": "The story of Age of Aliʻi: sources, choices and ten questions",
+  "about": "How the tale of Dice Godz: Age of Aliʻi was made, for its closed review.",
+  "by": [
+   {
+    "name": "Mooring Emberclover, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "Hawaii"
+  ],
+  "file": null,
+  "closed": "https://hi.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
+ },
+ {
+  "slug": "names-of-age-of-alii",
+  "title": "The names of Age of Aliʻi",
+  "about": "A first draft of names in Hawaiian and English for Dice Godz: Age of Aliʻi, made to be corrected in its closed review.",
+  "by": [
+   {
+    "name": "Placard Pitchgrove, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "Hawaii",
+   "language"
+  ],
+  "file": null,
+  "closed": "https://hi.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
+ },
+ {
+  "slug": "olelo-noeau-for-the-playtest",
+  "title": "ʻŌlelo Noʻeau for the playtest",
+  "about": "Sayings chosen from Mary Kawena Pukui's book for the closed review of Dice Godz: Age of Aliʻi.",
+  "by": [
+   {
+    "name": "Plover Fernmatch, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "read a part of the book"
+   },
+   {
+    "name": "Noddy Flintchime, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "read a part of the book"
+   },
+   {
+    "name": "Tern Lanterneddy, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "read a part of the book"
+   },
+   {
+    "name": "Proof Quietdew, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "chose, compared with the page and argued against"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "Hawaii",
+   "language"
+  ],
+  "file": null,
+  "closed": "https://hi.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
+ },
+ {
+  "slug": "story-of-gangs-of-no",
+  "title": "The Last Line of Every Page: the story of the New Orleans edition",
+  "about": "How the tale of Dice Godz: Gangs of NO was made, for its closed review.",
+  "by": [
+   {
+    "name": "Banquette Daledream, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "New Orleans"
+  ],
+  "file": null,
+  "closed": "https://no.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
+ },
+ {
+  "slug": "places-of-gangs-of-no",
+  "title": "The places of Gangs of NO",
+  "about": "Where the ten places of Dice Godz: Gangs of NO were learned, for its closed review.",
+  "by": [
+   {
+    "name": "Levee Flintrill, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "New Orleans",
+   "land and sky"
+  ],
+  "file": null,
+  "closed": "https://no.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
+ },
+ {
+  "slug": "spells-of-gangs-of-no",
+  "title": "The spells of Gangs of NO",
+  "about": "Creole sayings from two books of the 1880s, chosen for the closed review of Dice Godz: Gangs of NO.",
+  "by": [
+   {
+    "name": "Tambourine Cinderreverie, a machine (Claude Opus 5.6, made by Anthropic), a helper of Tapper Mossworth",
+    "part": "chose the sayings, compared them with the books and wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "study",
+  "topics": [
+   "New Orleans",
+   "language"
+  ],
+  "file": null,
+  "closed": "https://no.timeknot.com/papers/",
+  "earlier": [],
+  "cut": 0,
+  "more": {}
+ },
+ {
+  "slug": "credit-check-claims",
+  "title": "The Case Against: Is It New, and Does It Cure the Plague?",
+  "about": "Argues against our own way of signing machine work. It finds that most of the protocol is not new, that offline checking could be fooled, and that we broke some of our own rules, and it says what to change.",
+  "by": [
+   {
+    "name": "Contrary Dreamember, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it, with the task of arguing against"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "dice and protocol",
+   "machines and people"
+  ],
+  "file": "credit-check-claims-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "check-claims"
+  }
+ },
+ {
+  "slug": "credit-check-sources",
+  "title": "Check of the Sources in the Seven Notes",
+  "about": "Asks whether the sources named in our seven notes on giving credit are real and say what we claimed. About 200 addresses were tried and about 180 opened; no invented source was found, and the errors found were mended.",
+  "by": [
+   {
+    "name": "Tester Cinderknack, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "checked the sources (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "dice and protocol",
+   "machines and people"
+  ],
+  "file": "credit-check-sources-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "check-sources"
+  }
+ },
+ {
+  "slug": "credit-notes-code",
+  "title": "How Software Gives Credit to Machines and to People",
+  "about": "Asks how programmers record that a machine helped write their code. It looks at commit lines, project rules and tools that name their agents, and finds that named agents are not new.",
+  "by": [
+   {
+    "name": "Mender Hearthquirk, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "machines and people",
+   "dice and protocol"
+  ],
+  "file": "credit-notes-code-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "notes-code"
+  }
+ },
+ {
+  "slug": "credit-notes-games",
+  "title": "How Others Give Credit to Machines and to People: Games, Film and Music",
+  "about": "Asks who gets named in the credits of games, films and records, and what those trades now say about work done by machines.",
+  "by": [
+   {
+    "name": "Rollcaller Cinderxenia, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "machines and people",
+   "art and music",
+   "the game",
+   "dice and protocol"
+  ],
+  "file": "credit-notes-games-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-games"
+  }
+ },
+ {
+  "slug": "credit-notes-journals",
+  "title": "What Journals, Conferences and Archives Allow",
+  "about": "Asks whether a machine may be named as an author of a scholarly paper. It sets out the rules of journals, conferences and archives, nearly all of which want people to answer for the work and the machine's help to be told.",
+  "by": [
+   {
+    "name": "Usher Dewglimmer, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "machines and people",
+   "dice and protocol"
+  ],
+  "file": "credit-notes-journals-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-journals"
+  }
+ },
+ {
+  "slug": "credit-notes-law",
+  "title": "Law: Crediting Machines and People",
+  "about": "Asks what the law of several countries says about who can be the author of work a machine helped to make, and what must be told to readers. It is information and not legal advice; no lawyer has read it.",
+  "by": [
+   {
+    "name": "Clerk Fernhalo, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "machines and people",
+   "dice and protocol"
+  ],
+  "file": "credit-notes-law-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-law"
+  }
+ },
+ {
+  "slug": "credit-notes-names",
+  "title": "Named Agents: What a Name Does, and What One Name Can Stand For",
+  "about": "Asks what happens when a machine is given a name of its own. It gathers what others have found on how names change trust and on what one name can honestly cover.",
+  "by": [
+   {
+    "name": "Christener Noonford, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "machines and people",
+   "dice and protocol"
+  ],
+  "file": "credit-notes-names-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-names"
+  }
+ },
+ {
+  "slug": "credit-notes-provenance",
+  "title": "Provenance and Identity: What Others Have Built",
+  "about": "Asks which systems already record who, or what, made a thing. It finds that most parts of our protocol existed before, and it shows a fault in our own checker at the time.",
+  "by": [
+   {
+    "name": "Sealer Blazefable, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "dice and protocol",
+   "machines and people"
+  ],
+  "file": "credit-notes-provenance-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-provenance"
+  }
+ },
+ {
+  "slug": "credit-notes-scholars",
+  "title": "How Others Give Credit to Machines and to People: The Scholars",
+  "about": "Asks what scholars have written about giving machines credit, blame and names. It lists each paper and says honestly how much of it was read.",
+  "by": [
+   {
+    "name": "Reader Galekindle, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says only 'a helper'; the name is in the public record of the company 2026-12-30-credit)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "machines and people",
+   "dice and protocol"
+  ],
+  "file": "credit-notes-scholars-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-scholars"
+  }
+ },
+ {
+  "slug": "pixie-led-case-against",
+  "title": "The Case Against: Four Hostile Reviewers",
+  "about": "Imagines four hard readers (a word historian, a folklorist, a scholar of Hawaiian and Sanskrit, and an engineer) attacking two of Cody Lestelle's papers on pixies and pixels. Two of fourteen objections have no answer: pixelated does not come from pixie, and the Hawaiian word for layered meaning is kaona, not kauna.",
+  "by": [
+   {
+    "name": "Critic Emberpsalm, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'an unnamed Claude research agent'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "fairy lore",
+   "Hawaii",
+   "machines and people"
+  ],
+  "file": "pixie-led-case-against-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "case-against"
+  }
+ },
+ {
+  "slug": "pixie-led-case-for",
+  "title": "The Case For the Two Papers",
+  "about": "Looks for the strongest friends of two of Cody Lestelle's papers on pixies, pixels and layered names. It finds allies such as Ivan Illich, Brandy Nālani McDougall, Robin Wall Kimmerer and W. Y. Evans-Wentz, and says where each would part company with us.",
+  "by": [
+   {
+    "name": "Advocate Ferndawn, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'an unnamed Claude research agent'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "fairy lore",
+   "Hawaii",
+   "machines and people"
+  ],
+  "file": "pixie-led-case-for-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "case-for"
+  }
+ },
+ {
+  "slug": "pixie-led-check-1",
+  "title": "Check 1: Trying to Break the Findings on Pixie-Led and Pixilated",
+  "about": "Tries to prove wrong our own findings on the old words pixie-led and pixilated by going back to the sources. It says which dates and quotations hold and mends those that do not.",
+  "by": [
+   {
+    "name": "Doubter Blazeelder, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "checked the notes (the file says 'a machine'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "fairy lore",
+   "history"
+  ],
+  "file": "pixie-led-check-1-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "check-1"
+  }
+ },
+ {
+  "slug": "pixie-led-check-2",
+  "title": "Check 2: Trying to Break the Findings on Pixie, Pixel and Kaona",
+  "about": "Tries to prove wrong our own findings on where the words pixie and pixel come from, and on the Hawaiian art of kaona. It says what holds after the sources were opened again.",
+  "by": [
+   {
+    "name": "Weigher Hazelxiphias, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "checked the notes (the file says 'a machine'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "fairy lore",
+   "Hawaii"
+  ],
+  "file": "pixie-led-check-2-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "check-2"
+  }
+ },
+ {
+  "slug": "pixie-led-check-3",
+  "title": "Check 3: The Last Check, on the Rulings That Carry the Most Weight",
+  "about": "Tests the rulings that matter most in our study of pixies, pixels and attention: the evidence on screens and nature, and the word roots in a glossary of invented names. It corrects several of our own claims.",
+  "by": [
+   {
+    "name": "Assayer Matchodd, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "made the check (the file says 'an unnamed Claude research agent'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "machines and people",
+   "fairy lore",
+   "Hawaii"
+  ],
+  "file": "pixie-led-check-3-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "check-3"
+  }
+ },
+ {
+  "slug": "many-and-one",
+  "title": "Many and One: The Gentry in Evans-Wentz, and What They Can Teach about Naming Machines",
+  "about": "Asks what old Irish accounts of fairies who appear as many and as one can teach about naming machines that are copies of one another. It takes the tellings from a book of 1911 and offers them as a likeness, not a proof.",
+  "by": [
+   {
+    "name": "Listener-at-the-Hill Emberstar, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'a helper'; the name is in the public record of the company 2026-12-30-words)"
+   },
+   {
+    "name": "Prover Emberchime, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "checked it against the book and mended it (named in the same record)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "fairy lore",
+   "machines and people",
+   "dice and protocol"
+  ],
+  "file": "many-and-one-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "many-and-one"
+  }
+ },
+ {
+  "slug": "pixie-led-notes-attention",
+  "title": "Notes: Enchantment, Attention and Machines",
+  "about": "Asks whether it is fair to say that screens lead our attention astray as pixies once led travellers. It finds the likeness can be defended as a likeness, and that the stronger claims about ruined attention are not proven.",
+  "by": [
+   {
+    "name": "Watcher Fernblaze, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'an unnamed Claude research agent'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "machines and people",
+   "fairy lore",
+   "language"
+  ],
+  "file": "pixie-led-notes-attention-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-attention"
+  }
+ },
+ {
+  "slug": "pixie-led-notes-kaona",
+  "title": "Notes: Kaona, Kauna, and the Glossary's Word Origins",
+  "about": "Asks what the Hawaiian art of layered meaning is called and whose it is. It finds that the word is kaona, not kauna, that it is a practice of a people and not a general name for hidden meaning, and that several origins given in a studio glossary are wrong.",
+  "by": [
+   {
+    "name": "Listener Lanterndapple, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'a machine reader'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "Hawaii",
+   "fairy lore"
+  ],
+  "file": "pixie-led-notes-kaona-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "notes-kaona"
+  }
+ },
+ {
+  "slug": "pixie-led-notes-lore",
+  "title": "Notes: What Being Pixie-Led Meant, and Why It Was Said to Happen",
+  "about": "Asks why pixies were said to lead people astray. In 28 old tellings none says it was to protect nature; most give no reason, and the commonest reason given is fun.",
+  "by": [
+   {
+    "name": "Talekeeper Fernxenia, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'a machine (Claude, Anthropic)'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "fairy lore",
+   "history"
+  ],
+  "file": "pixie-led-notes-lore-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-lore"
+  }
+ },
+ {
+  "slug": "pixie-led-notes-pixel",
+  "title": "Notes: The Words Pixel and Pixelated, and the Pict Step",
+  "about": "Asks where the word pixel comes from and whether it is kin to pixie. It is not, as far as anyone has shown: pixel is short for picture element, in print from 1965, though the two words have long kept company.",
+  "by": [
+   {
+    "name": "Pointmaker Jasperundertow, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'machine-made'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "history",
+   "machines and people"
+  ],
+  "file": "pixie-led-notes-pixel-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-pixel"
+  }
+ },
+ {
+  "slug": "pixie-led-notes-pixie",
+  "title": "Notes: The Word Pixie Itself",
+  "about": "Asks where the word pixie comes from. Nobody knows for certain; the notes set out the dated record from 1542 and test each origin that has been offered.",
+  "by": [
+   {
+    "name": "Rootfinder Cinderhazel, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'a machine (Claude, Anthropic)'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "fairy lore",
+   "history"
+  ],
+  "file": "pixie-led-notes-pixie-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-pixie"
+  }
+ },
+ {
+  "slug": "pixie-led-notes-pixilated",
+  "title": "Notes: Pixie-Led and Pixilated as Words",
+  "about": "Follows two old words for being lost and bewildered: pixie-led, in print by 1659, and pixilated, a word of Marblehead, Massachusetts, from about 1848 that a film of 1936 made famous.",
+  "by": [
+   {
+    "name": "Glossary Lanternoar, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'a machine'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "language",
+   "fairy lore",
+   "history"
+  ],
+  "file": "pixie-led-notes-pixilated-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-pixilated"
+  }
+ },
+ {
+  "slug": "pixie-led-notes-texts",
+  "title": "Notes: What the Old Texts Say about Being Pixie-Led",
+  "about": "Gathers passages from old books in which people are led astray by pixies or their kin, with the date and place of each and the cures that were told.",
+  "by": [
+   {
+    "name": "Librarian Breezespring, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it (the file says 'machine-made'; the name is in the public record of the company 2026-12-30-words)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "fairy lore",
+   "language",
+   "history"
+  ],
+  "file": "pixie-led-notes-texts-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "notes-texts"
+  }
+ },
+ {
+  "slug": "staff-working-papers",
+  "title": "The Working Papers behind the Twin Staff Studies",
+  "about": "A list of the papers behind two studies of a staff, one in the game and one in the hand. It says who wrote each paper and, plainly, where they are wrong.",
+  "by": [
+   {
+    "name": "a machine, unnamed in the file",
+    "part": "wrote the list"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio",
+   "the game"
+  ],
+  "file": "staff-working-papers-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "README"
+  }
+ },
+ {
+  "slug": "staff-check-game",
+  "title": "Checking the Game Half: Staves, Bindle, Art, Relay",
+  "about": "Tries to refute our own papers on staves in the game by running every script again. Most numbers held; one headline figure turned out to have been typed in and not measured.",
+  "by": [
+   {
+    "name": "Caliper Knollveil, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "checked the papers"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "the game",
+   "staff and radio"
+  ],
+  "file": "staff-check-game-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 2,
+  "more": {
+   "was": "check-game"
+  }
+ },
+ {
+  "slug": "staff-check-hand",
+  "title": "Checking the Hand: Four Studies, Tried Hard",
+  "about": "Tries to refute our own papers on a real staff that carries a radio. The main advice stands (play with plain wood, no radio for a child, call it no phone and promise nothing in an emergency), but range, leash and parts must be put right.",
+  "by": [
+   {
+    "name": "Plumbline Kitecaper, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "checked the papers"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio",
+   "machines and people"
+  ],
+  "file": "staff-check-hand-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "check-hand"
+  }
+ },
+ {
+  "slug": "staff-check-hand-sums",
+  "title": "The Sums behind Checking the Hand",
+  "about": "A small program that prints the arithmetic used to check our radio and stick papers: how far a radio may reach, what a swung stick does, and how strong a leash must be.",
+  "by": [
+   {
+    "name": "Plumbline Kitecaper, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote the sums (named in studies/staff/README.md)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio"
+  ],
+  "file": "staff-check-hand-sums-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "check-hand-sums.mjs"
+  }
+ },
+ {
+  "slug": "staff-mesh",
+  "title": "Reticulum, Checked at the Source",
+  "about": "Asks whether Reticulum, a way for small radios to pass messages with no phone company, could serve a staff. It could, for two grown-ups and short notes; its licence, its youth and what it tells about a person's presence need care.",
+  "by": [
+   {
+    "name": "Lattice Rilljuniper, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio",
+   "machines and people"
+  ],
+  "file": "staff-mesh-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "mesh"
+  }
+ },
+ {
+  "slug": "staff-phone",
+  "title": "The People's Telephone",
+  "about": "Asks what a telephone owned by the people who use it could mean at the end of 2026. A pocket messenger that needs no phone company is real; a cell phone fully in people's hands is not; and some communities do run their own networks.",
+  "by": [
+   {
+    "name": "Handset Cinderclover, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio",
+   "machines and people"
+  ],
+  "file": "staff-phone-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "phone"
+  }
+ },
+ {
+  "slug": "staff-radio",
+  "title": "Radio Law, Range, and an Antenna in a Stick",
+  "about": "Asks what the law allows a small home-made radio to do, how far one could reach, and what a wooden stick and a hand do to its antenna. The honest promise is a few streets, never ten kilometres. A later check found some of its distances still too hopeful.",
+  "by": [
+   {
+    "name": "Antenna Pitchoar, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio"
+  ],
+  "file": "staff-radio-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "radio"
+  }
+ },
+ {
+  "slug": "staff-radio-sums",
+  "title": "The Sums behind the Radio Paper",
+  "about": "A small program that prints every sum in our paper on radio law and range again, and marks which inputs come from a rule, a textbook or a guess.",
+  "by": [
+   {
+    "name": "Antenna Pitchoar, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote the sums"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio"
+  ],
+  "file": "staff-radio-sums-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "radio-sums.mjs"
+  }
+ },
+ {
+  "slug": "staff-relay",
+  "title": "The Staff as a Small Radio, Modelled in Pixie Parable",
+  "about": "Asks what a game map can teach about a web of staves that pass messages from one to the next. High ground helps only when joined to something, and people walking mend a broken web. A later check found that one figure here, for a struck tower, was typed in and not measured.",
+  "by": [
+   {
+    "name": "Relay Jasperquiet, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "built the model and wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio",
+   "the game"
+  ],
+  "file": "staff-relay-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "relay"
+  }
+ },
+ {
+  "slug": "satchel-and-whose-staffs",
+  "title": "The Bindle, and Whose Staffs Are Whose",
+  "about": "Asks where the picture of a bundle on a stick comes from, and which staffs belong to which peoples. It finds an older picture behind the hobo cartoon, printed beside notices for people escaping slavery, and names what the studio may and may not say of Akan, Senufo and Shaolin staffs.",
+  "by": [
+   {
+    "name": "Satchel Glowdale, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "history",
+   "staff and radio",
+   "art and music",
+   "the game"
+  ],
+  "file": "satchel-and-whose-staffs-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 4,
+  "more": {
+   "was": "satchel-and-whose-staffs"
+  }
+ },
+ {
+  "slug": "staff-staves",
+  "title": "Staves, Decks and the Lane",
+  "about": "Asks what a stave and a deck of cards should do for a hero in the game. It advises a look, a small use away from fighting and a deck that remembers, never strength, and works out a small batting game that rewards patience.",
+  "by": [
+   {
+    "name": "Dowel Embereddy, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it and ran the trials"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "the game",
+   "staff and radio"
+  ],
+  "file": "staff-staves-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 8,
+  "more": {
+   "was": "staves"
+  }
+ },
+ {
+  "slug": "staff-stick",
+  "title": "The Stick Itself",
+  "about": "Asks what a wooden stick for playing Halfball should be made of, how hard it is swung, and what may break. Its answer: one plain piece of wood with a grip and a wrist leash, and nothing inside it. Nobody has built or tested it.",
+  "by": [
+   {
+    "name": "Ferrule Blazegully, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio"
+  ],
+  "file": "staff-stick-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 2,
+  "more": {
+   "was": "stick"
+  }
+ },
+ {
+  "slug": "staff-stick-sums",
+  "title": "The Sums behind the Stick Paper",
+  "about": "A small program that works out how heavy a wooden stick is, how fast it swings, how much it bends when it strikes a ball, and what each kind of joint can bear.",
+  "by": [
+   {
+    "name": "Ferrule Blazegully, a machine (Claude Opus 5.6, made by Anthropic), helper of Tapper Mossworth",
+    "part": "wrote the sums (named in studies/staff/README.md)"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "staff and radio"
+  ],
+  "file": "staff-stick-sums-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "stick-sums.mjs"
+  }
+ },
+ {
+  "slug": "instrument-sources-a",
+  "title": "Sources for the Instrument Cards, Part A: Ether, Air, Fire, Water",
+  "about": "Lists the sources behind 72 short cards on musical instruments, from singing bowls and flutes to drums and fiddles. It says for each what was read, what it settled and what is still in doubt.",
+  "by": [
+   {
+    "name": "Reedmark Lanternfable, a machine (Claude Opus 5.6, made by Anthropic)",
+    "part": "wrote it and the cards"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "art and music",
+   "history",
+   "the game"
+  ],
+  "file": "instrument-sources-a-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "sources-a"
+  }
+ },
+ {
+  "slug": "instrument-sources-b",
+  "title": "Sources for the Instrument Cards, Part B: Earth, Chaos, Order, Coin",
+  "about": "Lists the sources behind 72 more cards on musical instruments, from clay pots and theremins to zithers and accordions. It says why two of them, the tembûr and the didgeridoo, are kept silent until the peoples they belong to are asked.",
+  "by": [
+   {
+    "name": "Stringmark Emberlark, a machine (Claude Opus 5.6, made by Anthropic)",
+    "part": "wrote it and the cards"
+   }
+  ],
+  "when": "2026-12-30",
+  "kind": "working notes",
+  "topics": [
+   "art and music",
+   "history",
+   "the game"
+  ],
+  "file": "instrument-sources-b-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "sources-b"
+  }
+ },
+ {
+  "slug": "bird-ways-for-the-game",
+  "title": "Bird Ways for the Game",
+  "about": "It asks what real chickens and wild junglefowl do that a game about giant birds could use. It sorts each idea by where it comes from, and leaves out what belongs to one people.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-29",
+  "kind": "study",
+  "topics": [
+   "the game",
+   "land and sky"
+  ],
+  "file": "bird-ways-for-the-game-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 5,
+  "more": {
+   "was": "bird-ways-for-the-game"
+  }
+ },
+ {
+  "slug": "the-octagon-the-bow-and-the-turning-table",
+  "title": "The Octagon, the Bow and the Turning Table",
+  "about": "It asks how the Dice Godz game boards, a wheel of the day's hours and the physics of real rainbows might fit on one sphere. It works out the angles at which eight arches of light would stand, and says which steps are only proposals.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "a second reader, unnamed",
+    "part": "worked out the rainbow section again by another method"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; the boards, the Wheel of the Day and DJTimeKnot are his"
+   }
+  ],
+  "when": "2026-12-29",
+  "kind": "study",
+  "topics": [
+   "land and sky",
+   "the game",
+   "art and music"
+  ],
+  "file": "the-octagon-the-bow-and-the-turning-table-v4",
+  "closed": null,
+  "earlier": [
+   "boards-rainbow-and-timeknot-paper-v1",
+   "boards-rainbow-and-timeknot-paper-v2",
+   "boards-rainbow-and-timeknot-paper-v3"
+  ],
+  "cut": 1,
+  "more": {
+   "was": "boards-rainbow-and-timeknot-paper"
+  }
+ },
+ {
+  "slug": "eleven-layers-of-the-globe",
+  "title": "Eleven Layers: how the globe's 107 points stack from The Down to The Up",
+  "about": "It asks how many levels of ground a map in the game should have at most. It counts the points on the game's globe by height and finds eleven layers, with the sums shown.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it and did the sums"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it and ruled for eleven"
+   }
+  ],
+  "when": "2026-12-29",
+  "kind": "study",
+  "topics": [
+   "the game",
+   "land and sky"
+  ],
+  "file": "eleven-layers-of-the-globe-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 2,
+  "more": {
+   "was": "eleven-layers-of-the-globe"
+  }
+ },
+ {
+  "slug": "light-the-wheel-and-the-boards",
+  "title": "Light, the Wheel and the Boards (second draft)",
+  "about": "It asks how the game's maps could be placed on one sphere, and how its rainbow roads could follow the physics of real rainbows. It lists what four checkers overturned in the first draft.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "four checkers, unnamed",
+    "part": "tested the first draft against the pictures, the paper and the code"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-29",
+  "kind": "study",
+  "topics": [
+   "land and sky",
+   "the game"
+  ],
+  "file": "light-the-wheel-and-the-boards-v2",
+  "closed": null,
+  "earlier": [
+   "light-wheel-and-boards-v1"
+  ],
+  "cut": 0,
+  "more": {
+   "was": "light-wheel-and-boards"
+  }
+ },
+ {
+  "slug": "sixty-four-arts-and-the-eight-petals",
+  "title": "Sixty-Four Arts and the Eight Petals",
+  "about": "It asks how the sixty-four arts of old Indian lists could be shared among the game's eight petals, eight to each. It compares three lists that differ, gives a sorting, and says what a school or game should leave out.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "two checkers, machines, unnamed",
+    "part": "compared the first version with the sources"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-29",
+  "kind": "study",
+  "topics": [
+   "art and music",
+   "history",
+   "the game"
+  ],
+  "file": "sixty-four-arts-and-the-eight-petals-v2",
+  "closed": null,
+  "earlier": [
+   "sixty-four-arts-and-the-eight-petals-v1"
+  ],
+  "cut": 10,
+  "more": {
+   "was": "sixty-four-arts-and-the-eight-petals"
+  }
+ },
+ {
+  "slug": "forge-dice-and-caravans",
+  "title": "The Forge, the dice and the caravans",
+  "about": "How could dice become something players make, find, carry home and give, with nothing ever staked? It gives every seat a Forge shaped like its die, lets fallen units leave dice behind, and plans four kinds of caravan to trade them.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the design ideas it works out"
+   }
+  ],
+  "when": "2026-12-29",
+  "kind": "design",
+  "topics": [
+   "dice and protocol",
+   "the game"
+  ],
+  "file": "forge-dice-and-caravans-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "DESIGN-forge-dice-caravans"
+  }
+ },
+ {
+  "slug": "ghost-dice-and-wellness",
+  "title": "Ghost Dice and wellness: a parable of attention, energy and time",
+  "about": "It asks whether a dice game can teach people to look after their attention and time. In the game a throw that would overfill the circle is let go and called a ghost, and the paper reads those ghosts as things left unfinished.",
+  "by": [
+   {
+    "name": "Claude, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "eight helper sessions, machines, unnamed",
+    "part": "read the sources and made notes"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; Ghost Dice are his"
+   }
+  ],
+  "when": "2026-12-28",
+  "kind": "study",
+  "topics": [
+   "wellness and spirit",
+   "dice and protocol",
+   "the game"
+  ],
+  "file": "ghost-dice-and-wellness-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 11,
+  "more": {
+   "was": "ghost-dice-and-wellness"
+  }
+ },
+ {
+  "slug": "how-lives-move-on-the-wheel",
+  "title": "How lives move on the wheel: a study for the Quillverse",
+  "about": "It asks how a life might pass from one element to the next in the game's world. It compares what several traditions teach about death and return, names whose each teaching is, and offers a proposal for discussion.",
+  "by": [
+   {
+    "name": "Claude, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "five helper sessions, machines, unnamed",
+    "part": "read the sources and made notes"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-28",
+  "kind": "study",
+  "topics": [
+   "wellness and spirit",
+   "dice and protocol",
+   "Hawaii"
+  ],
+  "file": "how-lives-move-on-the-wheel-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 5,
+  "more": {
+   "was": "how-lives-move-on-the-wheel"
+  }
+ },
+ {
+  "slug": "free-the-fae-season",
+  "title": "Free the Fae: the plan for this season, and a story to set its theme",
+  "about": "What should come next for the Cryptofae who have been set free? It gives ten steps, a campaign of eight lessons, and a short draft story, \"The Door on Their Side\", about Ninety, who steps out of a Trap and learns that the door is now on her side.",
+  "by": [
+   {
+    "name": "Claude, a machine, with no name of its own in the paper",
+    "part": "wrote the plan and the story"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the three rulings that carry the season"
+   }
+  ],
+  "when": "2026-12-28",
+  "kind": "plan",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "free-the-fae-season-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 4,
+  "more": {
+   "was": "SEASON-free-the-fae"
+  }
+ },
+ {
+  "slug": "bacon-in-the-quillverse",
+  "title": "If Francis Bacon took birth in the Quillverse: one petal, three lives",
+  "about": "It asks where the philosopher Francis Bacon would belong in the game's world of eight petals if he were born there. It gives one reading, offered for discussion, and keeps what is documented about him apart from what is imagined.",
+  "by": [
+   {
+    "name": "Claude, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it"
+   }
+  ],
+  "when": "2026-12-27",
+  "kind": "study",
+  "topics": [
+   "history",
+   "the game"
+  ],
+  "file": "bacon-in-the-quillverse-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "bacon-in-the-quillverse"
+  }
+ },
+ {
+  "slug": "the-three-kingdoms-all-living",
+  "title": "The three kingdoms, all living: a study and an annotated bibliography",
+  "about": "It asks who has taught that plants, animals and minerals are all alive. It finds that several named traditions do, that Europe's old scheme of three kingdoms mostly does not, and that joining the two is the game's own step.",
+  "by": [
+   {
+    "name": "Claude, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "eight helper sessions, machines, unnamed",
+    "part": "read the sources and made the bibliographies"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; the ruling that all three live is his"
+   }
+  ],
+  "when": "2026-12-27",
+  "kind": "study",
+  "topics": [
+   "history",
+   "land and sky",
+   "wellness and spirit"
+  ],
+  "file": "the-three-kingdoms-all-living-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 7,
+  "more": {
+   "was": "three-kingdoms-study"
+  }
+ },
+ {
+  "slug": "the-quillverse-and-the-whole-tapestry",
+  "title": "The Quillverse: game design document, version 2, and the plan for the whole tapestry",
+  "about": "What is the Quillverse now, and how do its games, wiki, books and street sport fit together? It lists every door into the world, says how far each is built and where they disagree, and proposes one handle, one map and one record for them all.",
+  "by": [
+   {
+    "name": "Claude, a machine, with no name of its own in the paper",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the games and papers it describes"
+   }
+  ],
+  "when": "2026-12-27",
+  "kind": "plan",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "the-quillverse-and-the-whole-tapestry-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 12,
+  "more": {
+   "was": "GDD-v2-tapestry"
+  }
+ },
+ {
+  "slug": "one-ledger-many-doors",
+  "title": "Plan: one ledger, many doors",
+  "about": "How could a match, a hatching, a sport and a tabletop evening all add to one shared world? It proposes a globe of places, a shared record that no game can overwrite, and a list of what must never be built.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "sent the five papers it draws on"
+   }
+  ],
+  "when": "2026-12-27",
+  "kind": "plan",
+  "topics": [
+   "the game",
+   "land and sky"
+  ],
+  "file": "one-ledger-many-doors-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 8,
+  "more": {
+   "was": "PLAN-one-ledger"
+  }
+ },
+ {
+  "slug": "playtest-0-4",
+  "title": "Playtest report: version 0.4",
+  "about": "What happens when machines play 470 whole matches of the new version? Lone seats lost in about seven minutes, the great Legends almost never appeared, and nobody wanted the high ground. A second part tells what was changed and what the machines showed then.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "ran the games and wrote the report"
+   }
+  ],
+  "when": "2026-12-27",
+  "kind": "play report",
+  "topics": [
+   "the game"
+  ],
+  "file": "playtest-0-4-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "PLAYTEST-0.4"
+  }
+ },
+ {
+  "slug": "playtest-0-5",
+  "title": "Playtest notes for 0.5",
+  "about": "Can written-rule opponents be taught to save up for a Wonder, and what do gates do to a match? After the change most of them raised one, and holding every gateway proved very strong against opponents that do not know what a gate is.",
+  "by": [
+   {
+    "name": "a machine, unnamed",
+    "part": "ran the games and wrote the notes"
+   }
+  ],
+  "when": "2026-12-27",
+  "kind": "play report",
+  "topics": [
+   "the game"
+  ],
+  "file": "playtest-0-5-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "PLAYTEST-0.5"
+  }
+ },
+ {
+  "slug": "makers-guide",
+  "title": "Makers' guide: Pixie Parable for people, and for programs that help them",
+  "about": "What can you make for this game today, how do you check it, and what may never be broken? Written to be read by a person or handed whole to a program, and it shows how a program can hold a seat at the table.",
+  "by": [
+   {
+    "name": "a machine, unnamed; the paper does not say who wrote it",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-21",
+  "kind": "working notes",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "makers-guide-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "MAKERS"
+  }
+ },
+ {
+  "slug": "table-of-eight-brief",
+  "title": "The table of eight: brief for a seat",
+  "about": "What was asked of eight programs that sat down to play together: write a player, a charter in your seat's own voice, two inventions, and ideas for new things. If all eight make peace and every Cryptofae is freed, everybody wins.",
+  "by": [
+   {
+    "name": "a machine, unnamed; the paper does not say who wrote it",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-21",
+  "kind": "working notes",
+  "topics": [
+   "the game",
+   "machines and people"
+  ],
+  "file": "table-of-eight-brief-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "BRIEF"
+  }
+ },
+ {
+  "slug": "adversarys-audit",
+  "title": "The adversary's audit",
+  "about": "What breaks when somebody tries to break the game on purpose? Two rounds of hostile play on the day it was first built, with each finding, how to repeat it, and which ones could not be opened again after they were mended.",
+  "by": [
+   {
+    "name": "Pip Glitchwick (d10, Chaos), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "tried to break it and wrote the audit"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "the game"
+  ],
+  "file": "adversarys-audit-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 9,
+  "more": {
+   "was": "AUDIT-chaos"
+  }
+ },
+ {
+  "slug": "balance-the-numbers-and-why",
+  "title": "Balance: the numbers and why",
+  "about": "Why does a Garu Rider cost what it costs? Every price, speed and time in the first build with the reason beside it, which figures were measured and which are only arithmetic, and what was wrong the first time.",
+  "by": [
+   {
+    "name": "Teller Obol Penrose (d2, Coin), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "set the numbers and wrote the notes"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "working notes",
+  "topics": [
+   "the game",
+   "dice and protocol"
+  ],
+  "file": "balance-the-numbers-and-why-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "BALANCE-coin"
+  }
+ },
+ {
+  "slug": "harmony-what-belongs-in-this-game",
+  "title": "Harmony: what of our best and newest work belongs in this game, and where",
+  "about": "With so many games behind it, which ideas should a new one take, and which should it leave alone? It uses one test: does the idea deepen the game without adding a second way to do the same thing?",
+  "by": [
+   {
+    "name": "Lord Vargas (d100, Order), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it; the earlier games are his"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "plan",
+  "topics": [
+   "the game"
+  ],
+  "file": "harmony-what-belongs-in-this-game-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "HARMONY-vargas"
+  }
+ },
+ {
+  "slug": "notes-on-the-sound",
+  "title": "Notes from the Ether seat (sound)",
+  "about": "How do you make all of a game's music and sound in code, and check it when you cannot hear? It gives the measures used, what a listener should check first, and which old sound files were left out and why.",
+  "by": [
+   {
+    "name": "Canon Lyrelle Vesper (d12, Ether), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "made the sound and wrote the notes"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "working notes",
+  "topics": [
+   "art and music",
+   "the game"
+  ],
+  "file": "notes-on-the-sound-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 5,
+  "more": {
+   "was": "NOTES-ether"
+  }
+ },
+ {
+  "slug": "sources-words-and-spells",
+  "title": "Where it came from: the words and spells",
+  "about": "Which of the lines a player types are Cody's own, and which did a machine make up? It says that 60 of the first 61 phrases are his sentences, and lists what was invented around them.",
+  "by": [
+   {
+    "name": "Scribe Aerwyn Quillfeather (d8, Air), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the sentences it traces"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "language",
+   "the game"
+  ],
+  "file": "sources-words-and-spells-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "SOURCES-air"
+  }
+ },
+ {
+  "slug": "sources-opponents-and-glitches",
+  "title": "Where it came from: the opponents and glitches",
+  "about": "Where did the rival players' tempers come from? Three numbers for each die were carried from an earlier game; nearly everything else is marked as this machine's own draft.",
+  "by": [
+   {
+    "name": "Pip Glitchwick (d10, Chaos), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "the game",
+   "dice and protocol"
+  ],
+  "file": "sources-opponents-and-glitches-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "SOURCES-chaos"
+  }
+ },
+ {
+  "slug": "sources-names-and-numbers",
+  "title": "Where it came from: the names of units, buildings and learning",
+  "about": "Which names in the game are Cody's and which were invented to join them? It lists both, and what was kept out on purpose: no tokens, no prices, nothing from a published game.",
+  "by": [
+   {
+    "name": "Teller Obol Penrose (d2, Coin), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the documents it traces"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "the game"
+  ],
+  "file": "sources-names-and-numbers-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 2,
+  "more": {
+   "was": "SOURCES-coin"
+  }
+ },
+ {
+  "slug": "sources-the-maps",
+  "title": "Where it came from: the maps",
+  "about": "What in the first maps is Cody's and what is invented? The compass and the lotus are his; the names of places, the kinds of country and the layout are the machine's draft, and none is taken from a published game.",
+  "by": [
+   {
+    "name": "Warden Brannoch Loam (d6, Earth), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "land and sky",
+   "the game"
+  ],
+  "file": "sources-the-maps-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "SOURCES-earth"
+  }
+ },
+ {
+  "slug": "sources-the-sound",
+  "title": "Where it came from: the sound",
+  "about": "Where do the game's themes and timbres come from? One page: the idea that typing makes music is Cody's, the scales and motifs were written here, and no instrument of any people is claimed.",
+  "by": [
+   {
+    "name": "Canon Lyrelle Vesper (d12, Ether), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it, by the council's list of seats; the page says only \"Ether seat\""
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "art and music"
+  ],
+  "file": "sources-the-sound-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 0,
+  "more": {
+   "was": "SOURCES-ether"
+  }
+ },
+ {
+  "slug": "sources-the-art",
+  "title": "Where it came from: the art",
+  "about": "Which pictures and descriptions stand behind the look of the game, and what did the machine draw for itself?",
+  "by": [
+   {
+    "name": "Smith Cinder Tolvane (d4, Fire), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the descriptions and pictures it follows"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "art and music",
+   "the game"
+  ],
+  "file": "sources-the-art-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 2,
+  "more": {
+   "was": "SOURCES-fire"
+  }
+ },
+ {
+  "slug": "sources-the-news",
+  "title": "Where it came from: The News",
+  "about": "How did a chat bot's made-up future news become part of a game for young players? It says which stories were kept word for word, what was changed and why, and that five were left out as too grim.",
+  "by": [
+   {
+    "name": "the Herald, clerk to the Coin seat of the first council, a machine",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the news stories"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "the game"
+  ],
+  "file": "sources-the-news-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "SOURCES-herald"
+  }
+ },
+ {
+  "slug": "sources-campaign-and-stories",
+  "title": "Where it came from: the campaign, the stories and the Codex",
+  "about": "Twelve missions were built out of Cody's film script, race stories and first book. This goes mission by mission and says which words are his and which the machine wrote to join them.",
+  "by": [
+   {
+    "name": "Keeper Marrow Tidewell (d20, Water), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "wrote it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the stories and scripts it traces"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "record",
+  "topics": [
+   "the game",
+   "history"
+  ],
+  "file": "sources-campaign-and-stories-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 2,
+  "more": {
+   "was": "SOURCES-water"
+  }
+ },
+ {
+  "slug": "the-councils-contract",
+  "title": "Pixie Parable: Rise of the Cryptofae, the council's contract",
+  "about": "How do eight machine workers build one game at the same time without breaking each other's work? The page they all built against: the house rules, the tables, the rules of the match, and who may write which files.",
+  "by": [
+   {
+    "name": "Lord Vargas (d100, Order), a seat of the first council, played by a machine (Claude Fable 5.2)",
+    "part": "kept it"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "the standing rulings and the fixed facts"
+   }
+  ],
+  "when": "2026-12-09",
+  "kind": "working notes",
+  "topics": [
+   "the game",
+   "machines and people",
+   "dice and protocol"
+  ],
+  "file": "the-councils-contract-v1",
+  "closed": null,
+  "earlier": [],
+  "cut": 4,
+  "more": {
+   "was": "CONTRACT"
+  }
  }
 ]
