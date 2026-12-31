@@ -1,0 +1,35 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.5.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 56,
+    "run": "2026-12-31-seedomes",
+    "why": "The Legend of Halfball: Cody Lestelle asked for the Seedomes. In the world, halfballs that rot into the soil and carry seed are being prototyped, so that a game of Halfball plants a food forest. In the peaceful form of the strategy game a hit Seedome now sows what it was loaded with, people grow hungry, harvests come in and food festivals are held; and staves are crafted, wood, grip and tip.",
+    "helpers": [
+      {
+        "key": "dibble",
+        "given": "Dibble",
+        "task": "What is true of seed balls, food forests, soils, guild planting and stick-making woods, with sources, and what the game must not claim",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "thresher",
+        "given": "Thresher",
+        "task": "Trying to break the rules of the Seedomes, hunger, harvest, festivals and stave crafting: loops, unfairness, dead ends, games that differ between two devices",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "basket",
+        "given": "Basket",
+        "task": "Coming to the new screens as a stranger, on a desk and on a phone, and saying what cannot be understood or done",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T21:45:38.000Z",
+    "firstRound": 35316785
+  }
+}
