@@ -1,0 +1,71 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 37,
+    "run": "2026-12-30-kakou",
+    "why": "Making ready for the first playtest with Hawaiian reviewers: a second reading of Mary Kawena Pukui's sayings for ten themes, a card for each of 144 instruments saying whose it is, the songs, keys and coins of the lotus of 777, and a choice for each freed Cryptofae to stay or to go.",
+    "helpers": [
+      {
+        "key": "reader-1",
+        "given": "Plover",
+        "task": "Reading sayings 1 to 980 for ten themes",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "reader-2",
+        "given": "Noddy",
+        "task": "Reading sayings 981 to 1960 for ten themes",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "reader-3",
+        "given": "Tern",
+        "task": "Reading sayings 1961 to 2942 for ten themes",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "proof",
+        "given": "Proof",
+        "task": "Comparing every chosen saying with the page it stands on, and arguing against its use",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "edition",
+        "given": "Threshold",
+        "task": "Bringing the chosen sayings into the review edition",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "cards-1",
+        "given": "Reedmark",
+        "task": "Cards for 72 instruments: Ether, Air, Fire, Water",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "cards-2",
+        "given": "Stringmark",
+        "task": "Cards for 72 instruments: Earth, Chaos, Order, Coin",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "fae",
+        "given": "Latch",
+        "task": "The rule by which a freed Cryptofae stays or goes",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "sieve",
+        "given": "Sieve",
+        "task": "Trying to break the lotus of 777 and the new rule",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T06:34:32.000Z",
+    "firstRound": 35298553
+  }
+}
