@@ -1,0 +1,71 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 48,
+    "run": "2026-12-31-halfball",
+    "why": "Dice Godz: The Legend of Halfball, a fourth form of the game, at Cody Lestelle's asking: crews that write their own articles and choose their own captains, and settle things with half a ball and a stick. The rules of Halfball are by Thomas Cosmo Harper and Cody Lestelle. The company studies where the game comes from, builds a lane to play in, a voyage from port to port, and a name and a mark for it, and then tries to break it.",
+    "helpers": [
+      {
+        "key": "history",
+        "given": "Slipway",
+        "task": "The background study: Halfball from below, and what crews at sea really wrote in their articles",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "history-check",
+        "given": "Keelson",
+        "task": "Checking every claim and quotation of that study against its source",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "lane",
+        "given": "Chalkline",
+        "task": "The rules of the lane: every pitch, count, card and out, and the machine that plays the other side",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "page",
+        "given": "Pennant",
+        "task": "The lane as people see and play it, on a phone, a desk and by keyboard alone",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "crews",
+        "given": "Capstan",
+        "task": "The crews, their articles, their captains and the voyage from port to port",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "mark",
+        "given": "Burgee",
+        "task": "The logo, the icons and the picture behind the door",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "game",
+        "given": "Gangway",
+        "task": "The strategy game in this form: its names, its ports as maps, its front page",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "umpire",
+        "given": "Umpire",
+        "task": "Holding the lane against the rulebook line by line, and playing it",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "stranger",
+        "given": "Leadline",
+        "task": "Coming to the whole site as a stranger, from the front page inward",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T10:14:40.000Z",
+    "firstRound": 35302956
+  }
+}
