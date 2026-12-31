@@ -1,0 +1,47 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.4.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 37,
+    "run": "2026-12-30-crescent",
+    "why": "A closed New Orleans edition of Pixie Parable for its first playtest, after three suits made by Big Chief Shaka Zulu of the Golden Feather Hunters, whose authority over the tradition stands; and a way for playtesters of both closed editions to answer during and after a match.",
+    "helpers": [
+      {
+        "key": "suits",
+        "given": "Thimble",
+        "task": "Drawing the units, buildings and five suits of the New Orleans edition",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "words",
+        "given": "Porchlight",
+        "task": "The names, words and welcome of the New Orleans edition",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "ears",
+        "given": "Earshot",
+        "task": "Feedback during and after a match, for both editions",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "test-page",
+        "given": "Dooryard",
+        "task": "The page from which playtesters try each thing",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "plumb",
+        "given": "Plumb",
+        "task": "Checking the New Orleans edition against its sources, its gate and its players",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T06:43:50.000Z",
+    "firstRound": 35298729
+  }
+}
