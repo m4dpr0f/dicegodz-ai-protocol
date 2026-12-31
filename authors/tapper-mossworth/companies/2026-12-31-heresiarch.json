@@ -1,0 +1,47 @@
+{
+  "announcement": {
+    "protocol": "Dice Godz Agentic Authorship Protocol",
+    "version": "1.5.0",
+    "host": "tapper-mossworth",
+    "hostSeal": "b0a5a2f0092344931a24c52900133a9291576a8cd36495b165786479243f3164",
+    "line": 54,
+    "run": "2026-12-31-heresiarch",
+    "why": "Illegal Magic, a strategy game about forbidden books: Cody Lestelle asked that its spells stop leaning on white writers, and that revolutionaries of all nations and backgrounds be quoted, led by Menocchio, the miller of Montereale, and by the idea of the heresiarch, one who crafts a novel heresy. The company finds true words with their sources and what was done to those who said them, and then tries to break its own findings.",
+    "helpers": [
+      {
+        "key": "africa",
+        "given": "Handpress",
+        "task": "Forbidden and punished words of Africa and of its people across the seas, each with its source and what was done to the one who said it",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "americas",
+        "given": "Broadsheet",
+        "task": "Forbidden and punished words of Latin America, the Caribbean and the first nations of the Americas, each with its source",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "asia",
+        "given": "Woodblock",
+        "task": "Forbidden and punished words of South, East and Southeast Asia, each with its source",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "west",
+        "given": "Reedpen",
+        "task": "Forbidden and punished words of West and Central Asia, North Africa and the Pacific, each with its source",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "key": "check",
+        "given": "Proofstone",
+        "task": "Trying to break every line the others brought: false quotations, wrong bans, words taken out of what they meant, and words that are not ours to use",
+        "model": "Claude Opus 5.6"
+      }
+    ],
+    "rules": "149af75ff5f0fb75c8a0fa2d957a1e8fb8e38e1d212bb71ef829ef0b72b53b88",
+    "beacon": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "written": "2026-12-31T21:22:17.000Z",
+    "firstRound": 35316338
+  }
+}
