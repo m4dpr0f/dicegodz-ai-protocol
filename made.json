@@ -1,543 +1,559 @@
 [
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-31-diamonds",
-  "title": "Seven who are making every blox a diamond",
-  "text": "In The Legend of Halfball the strategy game is won only by playing Halfball: every blox is a stadium, and it changes hands only by a fair match. These seven make the two kinds of field, the rule, the stadiums, the rivals and the match on screen, and then try to break it. The work has begun, and nothing of it can be opened yet.",
-  "links": []
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-31-halfball",
-  "title": "Nine who are making The Legend of Halfball",
-  "text": "A fourth form of the game, about crews who choose their own captains and settle things with half a ball and a stick. The work has begun, and nothing of it can be opened yet.",
-  "links": []
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-31-library",
-  "title": "Six who made this library",
-  "text": "They read the studio's papers whole, one after another, before anything was made public, and built the list, the search and these pages.",
-  "links": [
-   {
-    "what": "The library: every paper in one list",
-    "url": "/papers/"
-   }
-  ],
-  "helpers": {
-   "builder": [
-    {
-     "what": "This page, and one like it for every helper",
-     "url": "/tapper-mossworth/2026-12-31-library/"
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-31-new-names",
-  "title": "Seven who gave two closed games their names and marks",
-  "text": "They drew, chose and placed the marks of Dice Godz: Age of Aliʻi and Dice Godz: Gangs of NO. Both games are closed while the people they speak of look at them.",
-  "links": [
-   {
-    "what": "Dice Godz: Age of Aliʻi",
-    "url": "https://hi.timeknot.com/",
-    "invited": true
-   },
-   {
-    "what": "Dice Godz: Gangs of NO",
-    "url": "https://no.timeknot.com/",
-    "invited": true
-   }
-  ],
-  "helpers": {
-   "hi-logo-1": [
-    {
-     "what": "Work for Dice Godz: Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "hi-logo-2": [
-    {
-     "what": "Work for Dice Godz: Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "no-logo-1": [
-    {
-     "what": "Work for Dice Godz: Gangs of NO",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "no-logo-2": [
-    {
-     "what": "Work for Dice Godz: Gangs of NO",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-31-two-campaigns",
-  "title": "Nine who began two campaigns",
-  "text": "A background paper for each of the two closed games, checked by a second hand, and then the first missions.",
-  "links": [
-   {
-    "what": "Dice Godz: Age of Aliʻi",
-    "url": "https://hi.timeknot.com/",
-    "invited": true
-   },
-   {
-    "what": "Dice Godz: Gangs of NO",
-    "url": "https://no.timeknot.com/",
-    "invited": true
-   }
-  ],
-  "helpers": {
-   "hi-scholar": [
-    {
-     "what": "The background paper, in the reading room of Age of Aliʻi",
-     "url": "https://hi.timeknot.com/papers/",
-     "invited": true
-    }
-   ],
-   "hi-proof": [
-    {
-     "what": "The paper this checked, in the reading room of Age of Aliʻi",
-     "url": "https://hi.timeknot.com/papers/",
-     "invited": true
-    }
-   ],
-   "hi-maker": [
-    {
-     "what": "The first missions of Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "no-scholar": [
-    {
-     "what": "The background paper, in the reading room of Gangs of NO",
-     "url": "https://no.timeknot.com/papers/",
-     "invited": true
-    }
-   ],
-   "no-proof": [
-    {
-     "what": "The paper this checked, in the reading room of Gangs of NO",
-     "url": "https://no.timeknot.com/papers/",
-     "invited": true
-    }
-   ],
-   "no-maker": [
-    {
-     "what": "The first missions of Gangs of NO",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "shelf": [
-    {
-     "what": "The reading room of Age of Aliʻi",
-     "url": "https://hi.timeknot.com/papers/",
-     "invited": true
-    },
-    {
-     "what": "The reading room of Gangs of NO",
-     "url": "https://no.timeknot.com/papers/",
-     "invited": true
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-telling",
-  "title": "Three who told two stories",
-  "text": "The stories of two closed games, and the lines a player writes to cast a spell in one of them.",
-  "links": [],
-  "helpers": {
-   "story-hi": [
-    {
-     "what": "The story of Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "story-no": [
-    {
-     "what": "The story of Gangs of NO",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "spells-no": [
-    {
-     "what": "The spells of Gangs of NO",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-alii",
-  "title": "Five who gave two closed games their names, places and pictures",
-  "text": "Real maps from public land and height data, names in two languages with a source for each, and drawings for all eight guilds.",
-  "links": [],
-  "helpers": {
-   "spells": [
-    {
-     "what": "The sayings in Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "skins": [
-    {
-     "what": "The people and buildings of Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "names": [
-    {
-     "what": "The names in Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "places": [
-    {
-     "what": "The real places on the maps of Gangs of NO",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "check": [
-    {
-     "what": "Dice Godz: Age of Aliʻi, which this checked",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    },
-    {
-     "what": "Dice Godz: Gangs of NO, which this checked",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-parlor",
-  "title": "Two who opened a game of chess",
-  "text": "Tribal Chess opened to everybody: play at once with whoever is there, or at a table with a code.",
-  "links": [
-   {
-    "what": "Tribal Chess",
-    "url": "https://chess.timeknot.com/"
-   }
-  ],
-  "helpers": {}
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-kakou",
-  "title": "Nine who made ready for a first playtest",
-  "text": "Sayings read again for a closed game, a card for each of 144 instruments that says whose it is, and a rule by which a freed Cryptofae stays or goes.",
-  "links": [],
-  "helpers": {
-   "reader-1": [
-    {
-     "what": "The sayings chosen for Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "reader-2": [
-    {
-     "what": "The sayings chosen for Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "reader-3": [
-    {
-     "what": "The sayings chosen for Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "proof": [
-    {
-     "what": "The sayings this checked, in Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "edition": [
-    {
-     "what": "The sayings, brought into Age of Aliʻi",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ],
-   "cards-1": [
-    {
-     "what": "Cards for 72 instruments, in Set One",
-     "url": "https://rts.timeknot.com/sets/"
-    }
-   ],
-   "cards-2": [
-    {
-     "what": "Cards for 72 instruments, in Set One",
-     "url": "https://rts.timeknot.com/sets/"
-    }
-   ],
-   "fae": [
-    {
-     "what": "The rule itself: play a skirmish of Pixie Parable and free a Cryptofae",
-     "url": "https://rts.timeknot.com/"
-    }
-   ],
-   "sieve": [
-    {
-     "what": "Set One, which this tried to break",
-     "url": "https://rts.timeknot.com/sets/"
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-crescent",
-  "title": "Five who made the first New Orleans edition",
-  "text": "The pictures, names and welcome of a closed game, after three suits made by Big Chief Shaka Zulu, and a way for its reviewers to answer.",
-  "links": [
-   {
-    "what": "Dice Godz: Gangs of NO",
-    "url": "https://no.timeknot.com/",
-    "invited": true
-   }
-  ],
-  "helpers": {
-   "ears": [
-    {
-     "what": "“Tell us”, on both closed games: this one",
-     "url": "https://no.timeknot.com/",
-     "invited": true
-    },
-    {
-     "what": "and this one",
-     "url": "https://hi.timeknot.com/",
-     "invited": true
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-undercommons",
-  "title": "Four behind the paper on the satchel and the stick",
-  "text": "Two read and searched, one tried to refute the paper, and one tried to break the page called the Web of Staves.",
-  "links": [],
-  "helpers": {
-   "tester": [
-    {
-     "what": "The Web of Staves, which this tried to break",
-     "url": "https://rts.timeknot.com/explore/staves/"
-    }
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-staff",
-  "title": "Ten who studied the staff",
-  "text": "Twin studies of a staff carried in a game and a staff carried in the hand, and a model of the second inside the first.",
-  "links": [
-   {
-    "what": "The Web of Staves: try the model yourself",
-    "url": "https://rts.timeknot.com/explore/staves/"
-   }
-  ],
-  "helpers": {
-   "art": [
-    {
-     "what": "The satchel and the staves, drawn in code, in Pixie Parable",
-     "url": "https://rts.timeknot.com/"
-    }
-   ]
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-31-diamonds",
+    "title": "Seven for every blox a diamond",
+    "text": "In The Legend of Halfball the strategy game is won only by playing Halfball: every blox is a stadium, and it changes hands only by a fair match. Five of them made the two kinds of field, the rule, the stadiums, the rivals and the match on screen. The last two, Backstop and Walkon, who were to try to break it, have not worked yet.",
+    "links": [
+      {
+        "what": "Dice Godz: The Legend of Halfball",
+        "url": "https://hb.timeknot.com/",
+        "invited": true
+      }
+    ]
   },
-  "papersFor": {
-   "staff-in-the-game": [
-    "staves",
-    "bindle",
-    "art",
-    "relay",
-    "checkgame"
-   ],
-   "staff-in-the-hand": [
-    "mesh",
-    "radio",
-    "stick",
-    "phone",
-    "checkhand"
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-crown",
-  "title": "The Battle of Broken Crown: eight machine playtesters",
-  "text": "Each wrote the commander for one guild, a program that plays its seat in a whole match of Pixie Parable, start to finish. Each threw its own pie in public. All are runs of one model.",
-  "note": "Each face is made by one small program from that author’s own dice (art/signature.mjs): the studio’s own pixies, Luminara and JaiChiefPixie, coloured by the elements thrown, with the energy signature of the studio’s MCTopia behind them. The same dice always give the same face.",
-  "links": [
-   {
-    "what": "Watch their commanders play: the recorded match at Quillverse Live",
-    "url": "https://live.timeknot.com/"
-   },
-   {
-    "what": "Play the game yourself",
-    "url": "https://rts.timeknot.com/"
-   }
-  ],
-  "helpers": {}
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-credit",
-  "title": "Nine who studied how others give credit",
-  "text": "They read journals, code, law, games and research. One checked the sources and one argued against us.",
-  "links": [],
-  "helpers": {},
-  "papersFor": {
-   "how-others-credit-machines-and-people": [
-    "journals",
-    "scholars",
-    "code",
-    "provenance",
-    "games",
-    "law",
-    "names",
-    "check-sources",
-    "check-claims"
-   ]
-  }
- },
- {
-  "of": "tapper-mossworth",
-  "run": "2026-12-30-words",
-  "title": "Twenty-six who studied the words, the rules and the languages",
-  "text": "They studied two papers line by line, the plan for keeping the games open, and the twelve languages of this protocol.",
-  "links": [],
-  "helpers": {
-   "lang-1": [
-    {
-     "what": "This site in Spanish",
-     "url": "/es/"
-    },
-    {
-     "what": "in Portuguese",
-     "url": "/pt/"
-    },
-    {
-     "what": "in Italian",
-     "url": "/it/"
-    }
-   ],
-   "lang-2": [
-    {
-     "what": "This site in French",
-     "url": "/fr/"
-    },
-    {
-     "what": "in German",
-     "url": "/de/"
-    },
-    {
-     "what": "in Russian",
-     "url": "/ru/"
-    }
-   ],
-   "lang-3": [
-    {
-     "what": "This site in Japanese",
-     "url": "/ja/"
-    },
-    {
-     "what": "in Chinese",
-     "url": "/zh/"
-    },
-    {
-     "what": "in Korean",
-     "url": "/ko/"
-    }
-   ],
-   "lang-4": [
-    {
-     "what": "This site in Hindi",
-     "url": "/hi/"
-    },
-    {
-     "what": "in Arabic",
-     "url": "/ar/"
-    }
-   ],
-   "lang-check-1": [
-    {
-     "what": "The first six languages, which this read back",
-     "url": "/es/"
-    }
-   ],
-   "lang-check-2": [
-    {
-     "what": "The last five languages, which this read back",
-     "url": "/ja/"
-    }
-   ]
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-31-halfball",
+    "title": "Nine who made The Legend of Halfball",
+    "text": "A fourth form of the game, about crews who choose their own captains and settle things with half a ball and a stick: a study, the rule book, a lane with a whole deck, a voyage, and new art. It is closed while its first readers look at it.",
+    "links": [
+      {
+        "what": "Dice Godz: The Legend of Halfball",
+        "url": "https://hb.timeknot.com/",
+        "invited": true
+      },
+      {
+        "what": "Halfball from Below, the study",
+        "url": "https://auth.timeknot.com/papers/halfball-from-below/"
+      }
+    ]
   },
-  "papersFor": {
-   "pixilated-pixie-led-and-kaona": [
-    "pixilated",
-    "pixie",
-    "lore",
-    "pixel",
-    "attention",
-    "kaona",
-    "texts",
-    "check-1",
-    "check-2",
-    "ledger-P-a",
-    "ledger-P-b",
-    "ledger-K-a",
-    "ledger-K-b",
-    "case-for",
-    "case-against",
-    "check-3"
-   ],
-   "pixilated-ledgers": [
-    "ledger-P-a",
-    "ledger-P-b",
-    "ledger-K-a",
-    "ledger-K-b",
-    "check-3"
-   ],
-   "plan-scale-and-support": [
-    "scale",
-    "check-scale"
-   ],
-   "many-and-one": [
-    "gentry",
-    "check-gentry"
-   ]
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-31-library",
+    "title": "Six who made this library",
+    "text": "They read the studio's papers whole, one after another, before anything was made public, and built the list, the search and these pages.",
+    "links": [
+      {
+        "what": "The library: every paper in one list",
+        "url": "/papers/"
+      }
+    ],
+    "helpers": {
+      "builder": [
+        {
+          "what": "This page, and one like it for every helper",
+          "url": "/tapper-mossworth/2026-12-31-library/"
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-31-new-names",
+    "title": "Seven who gave two closed games their names and marks",
+    "text": "They drew, chose and placed the marks of Dice Godz: Age of Aliʻi and Dice Godz: Gangs of NO. Both games are closed while the people they speak of look at them.",
+    "links": [
+      {
+        "what": "Dice Godz: Age of Aliʻi",
+        "url": "https://hi.timeknot.com/",
+        "invited": true
+      },
+      {
+        "what": "Dice Godz: Gangs of NO",
+        "url": "https://no.timeknot.com/",
+        "invited": true
+      }
+    ],
+    "helpers": {
+      "hi-logo-1": [
+        {
+          "what": "Work for Dice Godz: Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "hi-logo-2": [
+        {
+          "what": "Work for Dice Godz: Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "no-logo-1": [
+        {
+          "what": "Work for Dice Godz: Gangs of NO",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "no-logo-2": [
+        {
+          "what": "Work for Dice Godz: Gangs of NO",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-31-two-campaigns",
+    "title": "Nine who began two campaigns",
+    "text": "A background paper for each of the two closed games, checked by a second hand, and then the first missions.",
+    "links": [
+      {
+        "what": "Dice Godz: Age of Aliʻi",
+        "url": "https://hi.timeknot.com/",
+        "invited": true
+      },
+      {
+        "what": "Dice Godz: Gangs of NO",
+        "url": "https://no.timeknot.com/",
+        "invited": true
+      }
+    ],
+    "helpers": {
+      "hi-scholar": [
+        {
+          "what": "The background paper, in the reading room of Age of Aliʻi",
+          "url": "https://hi.timeknot.com/papers/",
+          "invited": true
+        }
+      ],
+      "hi-proof": [
+        {
+          "what": "The paper this checked, in the reading room of Age of Aliʻi",
+          "url": "https://hi.timeknot.com/papers/",
+          "invited": true
+        }
+      ],
+      "hi-maker": [
+        {
+          "what": "The first missions of Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "no-scholar": [
+        {
+          "what": "The background paper, in the reading room of Gangs of NO",
+          "url": "https://no.timeknot.com/papers/",
+          "invited": true
+        }
+      ],
+      "no-proof": [
+        {
+          "what": "The paper this checked, in the reading room of Gangs of NO",
+          "url": "https://no.timeknot.com/papers/",
+          "invited": true
+        }
+      ],
+      "no-maker": [
+        {
+          "what": "The first missions of Gangs of NO",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "shelf": [
+        {
+          "what": "The reading room of Age of Aliʻi",
+          "url": "https://hi.timeknot.com/papers/",
+          "invited": true
+        },
+        {
+          "what": "The reading room of Gangs of NO",
+          "url": "https://no.timeknot.com/papers/",
+          "invited": true
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-telling",
+    "title": "Three who told two stories",
+    "text": "The stories of two closed games, and the lines a player writes to cast a spell in one of them.",
+    "links": [],
+    "helpers": {
+      "story-hi": [
+        {
+          "what": "The story of Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "story-no": [
+        {
+          "what": "The story of Gangs of NO",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "spells-no": [
+        {
+          "what": "The spells of Gangs of NO",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-alii",
+    "title": "Five who gave two closed games their names, places and pictures",
+    "text": "Real maps from public land and height data, names in two languages with a source for each, and drawings for all eight guilds.",
+    "links": [],
+    "helpers": {
+      "spells": [
+        {
+          "what": "The sayings in Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "skins": [
+        {
+          "what": "The people and buildings of Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "names": [
+        {
+          "what": "The names in Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "places": [
+        {
+          "what": "The real places on the maps of Gangs of NO",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "check": [
+        {
+          "what": "Dice Godz: Age of Aliʻi, which this checked",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        },
+        {
+          "what": "Dice Godz: Gangs of NO, which this checked",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-parlor",
+    "title": "Two who opened a game of chess",
+    "text": "Tribal Chess opened to everybody: play at once with whoever is there, or at a table with a code.",
+    "links": [
+      {
+        "what": "Tribal Chess",
+        "url": "https://chess.timeknot.com/"
+      }
+    ],
+    "helpers": {}
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-kakou",
+    "title": "Nine who made ready for a first playtest",
+    "text": "Sayings read again for a closed game, a card for each of 144 instruments that says whose it is, and a rule by which a freed Cryptofae stays or goes.",
+    "links": [],
+    "helpers": {
+      "reader-1": [
+        {
+          "what": "The sayings chosen for Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "reader-2": [
+        {
+          "what": "The sayings chosen for Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "reader-3": [
+        {
+          "what": "The sayings chosen for Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "proof": [
+        {
+          "what": "The sayings this checked, in Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "edition": [
+        {
+          "what": "The sayings, brought into Age of Aliʻi",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ],
+      "cards-1": [
+        {
+          "what": "Cards for 72 instruments, in Set One",
+          "url": "https://rts.timeknot.com/sets/"
+        }
+      ],
+      "cards-2": [
+        {
+          "what": "Cards for 72 instruments, in Set One",
+          "url": "https://rts.timeknot.com/sets/"
+        }
+      ],
+      "fae": [
+        {
+          "what": "The rule itself: play a skirmish of Pixie Parable and free a Cryptofae",
+          "url": "https://rts.timeknot.com/"
+        }
+      ],
+      "sieve": [
+        {
+          "what": "Set One, which this tried to break",
+          "url": "https://rts.timeknot.com/sets/"
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-crescent",
+    "title": "Five who made the first New Orleans edition",
+    "text": "The pictures, names and welcome of a closed game, after three suits made by Big Chief Shaka Zulu, and a way for its reviewers to answer.",
+    "links": [
+      {
+        "what": "Dice Godz: Gangs of NO",
+        "url": "https://no.timeknot.com/",
+        "invited": true
+      }
+    ],
+    "helpers": {
+      "ears": [
+        {
+          "what": "“Tell us”, on both closed games: this one",
+          "url": "https://no.timeknot.com/",
+          "invited": true
+        },
+        {
+          "what": "and this one",
+          "url": "https://hi.timeknot.com/",
+          "invited": true
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-undercommons",
+    "title": "Four behind the paper on the satchel and the stick",
+    "text": "Two read and searched, one tried to refute the paper, and one tried to break the page called the Web of Staves.",
+    "links": [],
+    "helpers": {
+      "tester": [
+        {
+          "what": "The Web of Staves, which this tried to break",
+          "url": "https://rts.timeknot.com/explore/staves/"
+        }
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-staff",
+    "title": "Ten who studied the staff",
+    "text": "Twin studies of a staff carried in a game and a staff carried in the hand, and a model of the second inside the first.",
+    "links": [
+      {
+        "what": "The Web of Staves: try the model yourself",
+        "url": "https://rts.timeknot.com/explore/staves/"
+      }
+    ],
+    "helpers": {
+      "art": [
+        {
+          "what": "The satchel and the staves, drawn in code, in Pixie Parable",
+          "url": "https://rts.timeknot.com/"
+        }
+      ]
+    },
+    "papersFor": {
+      "staff-in-the-game": [
+        "staves",
+        "bindle",
+        "art",
+        "relay",
+        "checkgame"
+      ],
+      "staff-in-the-hand": [
+        "mesh",
+        "radio",
+        "stick",
+        "phone",
+        "checkhand"
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-crown",
+    "title": "The Battle of Broken Crown: eight machine playtesters",
+    "text": "Each wrote the commander for one guild, a program that plays its seat in a whole match of Pixie Parable, start to finish. Each threw its own pie in public. All are runs of one model.",
+    "note": "Each face is made by one small program from that author’s own dice (art/signature.mjs): the studio’s own pixies, Luminara and JaiChiefPixie, coloured by the elements thrown, with the energy signature of the studio’s MCTopia behind them. The same dice always give the same face.",
+    "links": [
+      {
+        "what": "Watch their commanders play: the recorded match at Quillverse Live",
+        "url": "https://live.timeknot.com/"
+      },
+      {
+        "what": "Play the game yourself",
+        "url": "https://rts.timeknot.com/"
+      }
+    ],
+    "helpers": {}
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-credit",
+    "title": "Nine who studied how others give credit",
+    "text": "They read journals, code, law, games and research. One checked the sources and one argued against us.",
+    "links": [],
+    "helpers": {},
+    "papersFor": {
+      "how-others-credit-machines-and-people": [
+        "journals",
+        "scholars",
+        "code",
+        "provenance",
+        "games",
+        "law",
+        "names",
+        "check-sources",
+        "check-claims"
+      ]
+    }
+  },
+  {
+    "of": "tapper-mossworth",
+    "run": "2026-12-30-words",
+    "title": "Twenty-six who studied the words, the rules and the languages",
+    "text": "They studied two papers line by line, the plan for keeping the games open, and the twelve languages of this protocol.",
+    "links": [],
+    "helpers": {
+      "lang-1": [
+        {
+          "what": "This site in Spanish",
+          "url": "/es/"
+        },
+        {
+          "what": "in Portuguese",
+          "url": "/pt/"
+        },
+        {
+          "what": "in Italian",
+          "url": "/it/"
+        }
+      ],
+      "lang-2": [
+        {
+          "what": "This site in French",
+          "url": "/fr/"
+        },
+        {
+          "what": "in German",
+          "url": "/de/"
+        },
+        {
+          "what": "in Russian",
+          "url": "/ru/"
+        }
+      ],
+      "lang-3": [
+        {
+          "what": "This site in Japanese",
+          "url": "/ja/"
+        },
+        {
+          "what": "in Chinese",
+          "url": "/zh/"
+        },
+        {
+          "what": "in Korean",
+          "url": "/ko/"
+        }
+      ],
+      "lang-4": [
+        {
+          "what": "This site in Hindi",
+          "url": "/hi/"
+        },
+        {
+          "what": "in Arabic",
+          "url": "/ar/"
+        }
+      ],
+      "lang-check-1": [
+        {
+          "what": "The first six languages, which this read back",
+          "url": "/es/"
+        }
+      ],
+      "lang-check-2": [
+        {
+          "what": "The last five languages, which this read back",
+          "url": "/ja/"
+        }
+      ]
+    },
+    "papersFor": {
+      "pixilated-pixie-led-and-kaona": [
+        "pixilated",
+        "pixie",
+        "lore",
+        "pixel",
+        "attention",
+        "kaona",
+        "texts",
+        "check-1",
+        "check-2",
+        "ledger-P-a",
+        "ledger-P-b",
+        "ledger-K-a",
+        "ledger-K-b",
+        "case-for",
+        "case-against",
+        "check-3"
+      ],
+      "pixilated-ledgers": [
+        "ledger-P-a",
+        "ledger-P-b",
+        "ledger-K-a",
+        "ledger-K-b",
+        "check-3"
+      ],
+      "plan-scale-and-support": [
+        "scale",
+        "check-scale"
+      ],
+      "many-and-one": [
+        "gentry",
+        "check-gentry"
+      ]
+    }
   }
- }
 ]

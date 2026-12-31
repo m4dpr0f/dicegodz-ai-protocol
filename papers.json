@@ -165,6 +165,38 @@
   }
  },
  {
+  "slug": "halfball-from-below",
+  "title": "Halfball from Below",
+  "about": "Where the street game of half a ball and a stick was played, who remembers it, what cannot be shown, and what a new game may honestly take.",
+  "by": [
+   {
+    "name": "Slipway Galecinder",
+    "part": "wrote the first draft"
+   },
+   {
+    "name": "Keelson Driftcinder",
+    "part": "checked it and wrote the second"
+   },
+   {
+    "name": "Cody Lestelle",
+    "part": "asked for it and gave the first sources"
+   }
+  ],
+  "when": "2026-12-31",
+  "kind": "study",
+  "topics": [
+   "the game",
+   "history"
+  ],
+  "file": "halfball-from-below-v2",
+  "closed": null,
+  "earlier": [],
+  "cut": 1,
+  "more": {
+   "was": "halfball-from-below"
+  }
+ },
+ {
   "slug": "eight-seats-at-broken-crown",
   "title": "Eight Seats at Broken Crown",
   "about": "Eight machine co-authors look back on a match of the game, on being named by dice, and on each other.",
