@@ -4,6 +4,7 @@
 //   front.json     who stands first on the front page, and photos   lib/lang/    the words of the site in twelve languages
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
+import { createHash } from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 import { escape as e, figure } from '../lib/figure.js'
 import { D, KEYS } from '../lib/sphere.js'
@@ -15,7 +16,10 @@ import { LANGS, fill, nameIn, wordAt, coordinates } from '../lib/names.js'
 const hasFace = (slug, f, m) => existsSync(join(ROOT, 'authors', slug, 'companies', f.slice(0, -5), m.key + '.png'))
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'); { const l = allLacks(ROOT); if (l.length) { console.error('Not built. A step was missed:\n' + l.map(([w, x]) => '  ' + w + ' lacks: ' + x.join('; ')).join('\n')); process.exit(1) } } // no page is made while anyone lacks a step
 const OUT = process.argv[2] || join(ROOT, 'dist'), REPO = 'https://github.com/m4dpr0f/dicegodz-ai-protocol'
-const read = (p) => readFileSync(join(ROOT, p), 'utf8').replace(/\r\n/g, '\n'), put = (p, t) => { mkdirSync(dirname(join(OUT, p)), { recursive: true }); writeFileSync(join(OUT, p), t) }
+const read = (p) => readFileSync(join(ROOT, p), 'utf8').replace(/\r\n/g, '\n'), put = (p, t) => { mkdirSync(dirname(join(OUT, p)), { recursive: true }); writeFileSync(join(OUT, p), /\.js$/.test(p) ? marked(String(t)) : t) }
+// the domain lets a browser keep a script or a style for hours, so each address carries a mark of what all of them hold: changed words are a new address
+const MARK = createHash('sha256').update(['site', 'lib', 'lib/lang'].flatMap((d) => readdirSync(join(ROOT, d)).filter((f) => /\.(js|css)$/.test(f)).sort().map((f) => readFileSync(join(ROOT, d, f), 'utf8').replace(/\r/g, ''))).join('\0')).digest('hex').slice(0, 10)
+const marked = (t) => t.replace(/((?:\bfrom |\bimport |\bimport\()')((?:\/|\.\.?\/)[\w./-]+\.js)'/g, `$1$2?v=${MARK}'`)
 // a small Markdown reader: only what our own documents use, everything escaped first
 const inline = (t, base) => e(t).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/!\[([^\]]*)\]\(([\w./-]+)\)/g, `<img src="${base}$2" alt="$1">`).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+|[\w./-]+)\)/g, (_, a, b) => `<a href="${b.startsWith('https') ? b : REPO + '/blob/main/' + b}">${a}</a>`).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*]+)\*/g, '$1<em>$2</em>').replace(/(^|\s)(https:\/\/[^\s<]+[^\s<.])/g, '$1<a href="$2">$2</a>')
 function md(t, base = '') { const L = t.split('\n'), o = []; let i = 0
@@ -43,7 +47,7 @@ const page = (L, title, body, p, more = {}) => {
   if (!more.hidden && (only || L.code === 'en' || !/\/\d{4}-/.test(p))) MAP.push(here)
   return `<!doctype html><html lang="${L.code}" dir="${L.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${e(title)} · TimeKnot Games</title><meta name="description" content="${e(about)}">`
     + (more.hidden ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${here}">`) + `<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(about)}"><meta property="og:type" content="${only ? 'article' : 'website'}">`
-    + `<link rel="stylesheet" href="/style.css"><link rel="icon" href="/icon.svg" type="image/svg+xml">${only ? '' : TONGUES.map((X) => `<link rel="alternate" hreflang="${X.code}" href="${SITE}${at(X, p)}">`).join('')}${['site.js', ...(more.scripts || [])].map((x) => `<script type="module" src="/${x}"></script>`).join('')}</head>`
+    + `<link rel="stylesheet" href="/style.css?v=${MARK}"><link rel="icon" href="/icon.svg" type="image/svg+xml">${only ? '' : TONGUES.map((X) => `<link rel="alternate" hreflang="${X.code}" href="${SITE}${at(X, p)}">`).join('')}${['site.js', ...(more.scripts || [])].map((x) => `<script type="module" src="/${x}?v=${MARK}"></script>`).join('')}</head>`
     + `<body><header><nav><a href="${at(L, 'papers/')}"${now('papers/')}>${e(S.papers)}</a><a href="${at(L)}"${now('')}>${e(S.coauthors)}</a><a href="${at(L, 'verify/')}"${now('verify/')}>${e(S.check)}</a><a href="/protocol/">${e(S.protocol)}</a><a href="${REPO}">${e(S.code)}</a></nav>`
     + (only ? '' : `<details class="tongues"><summary>${e(S.language)}: ${e(L.name)} <span aria-hidden="true">(${L.code === 'en' ? 'Español · 中文 · العربية' : 'English'} …)</span></summary><nav aria-label="${e(S.language)}">${TONGUES.map((X) => `<a href="${at(X, p)}" hreflang="${X.code}" lang="${X.code}"${X === L ? ' aria-current="true"' : ''}>${e(X.name)}</a>`).join('')}</nav></details>`)
     + `</header>${L.code === 'en' ? '' : `<p class="draft">${e(S.draft)}</p>`}<main${more.cls ? ` class="${more.cls}"` : ''}>${body}</main><footer>Dice Godz © Cody Lestelle &amp; TimeKnot Games. ${e(fill(S.version, { v: VERSION }))}. ${e(S.footer)}</footer></body></html>\n` }
