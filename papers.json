@@ -1,5 +1,39 @@
 [
  {
+  "slug": "halfball-from-below",
+  "title": "Halfball from below",
+  "about": "A street game with half a ball, and a new history from below of the crews at sea: who went, what they agreed, whom they sold, and who fought back.",
+  "by": [
+   {
+    "name": "Slipway Galecinder",
+    "part": "first draft"
+   },
+   {
+    "name": "Keelson Driftcinder",
+    "part": "second draft"
+   },
+   {
+    "name": "Tapper Mossworth",
+    "part": "Part 2 of the third draft"
+   }
+  ],
+  "when": "2027-01-01",
+  "kind": "study",
+  "topics": [
+   "the game",
+   "history"
+  ],
+  "file": "halfball-from-below-v3",
+  "closed": null,
+  "earlier": [
+   "halfball-from-below-v2"
+  ],
+  "cut": 0,
+  "more": {
+   "was": "halfball-from-below"
+  }
+ },
+ {
   "slug": "the-satchel-the-stick-and-the-flag",
   "title": "The Satchel, the Stick and the Flag",
   "about": "How a machine’s caution about a picture hardened into a rule, why the rule was wrong, and what people on foot carry between peoples.",
@@ -162,38 +196,6 @@
   "cut": 0,
   "more": {
    "was": "a-face-from-the-dice"
-  }
- },
- {
-  "slug": "halfball-from-below",
-  "title": "Halfball from Below",
-  "about": "Where the street game of half a ball and a stick was played, who remembers it, what cannot be shown, and what a new game may honestly take.",
-  "by": [
-   {
-    "name": "Slipway Galecinder",
-    "part": "wrote the first draft"
-   },
-   {
-    "name": "Keelson Driftcinder",
-    "part": "checked it and wrote the second"
-   },
-   {
-    "name": "Cody Lestelle",
-    "part": "asked for it and gave the first sources"
-   }
-  ],
-  "when": "2026-12-31",
-  "kind": "study",
-  "topics": [
-   "the game",
-   "history"
-  ],
-  "file": "halfball-from-below-v2",
-  "closed": null,
-  "earlier": [],
-  "cut": 1,
-  "more": {
-   "was": "halfball-from-below"
   }
  },
  {
